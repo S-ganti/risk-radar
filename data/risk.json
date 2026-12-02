@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-01T03:39:28+00:00",
+ "generated": "2026-12-02T11:39:32+00:00",
  "engine_version": "1.0.0",
  "series": {
   "alum": {
    "id": "alum",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 3283.054285714286,
-   "ewma_sigma": 0.045825,
-   "ewma_sigma_annual": 0.1587,
-   "vol_percentile_5y": 60.0,
-   "skewness": -0.433,
-   "excess_kurtosis": 0.228,
+   "last_price": 3060.8809090909,
+   "ewma_sigma": 0.047705,
+   "ewma_sigma_annual": 0.1653,
+   "vol_percentile_5y": 69.2,
+   "skewness": -0.389,
+   "excess_kurtosis": 0.108,
    "normality_note": "Return distribution is close enough to normal that the three VaR estimators should broadly agree.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -24,27 +24,27 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.072927,
-      "es": 0.092075,
-      "mu": 0.002448,
-      "sigma": 0.045825,
+      "var": 0.077208,
+      "es": 0.097141,
+      "mu": 0.001259,
+      "sigma": 0.047705,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
       "df": 30.0,
-      "var": 0.072512,
-      "es": 0.093679,
+      "var": 0.076776,
+      "es": 0.098811,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.072512,
-      "max": 0.072927,
+      "min": 0.076776,
+      "max": 0.077208,
       "ratio": 1.006,
       "note": "estimators agree within 15%"
      }
@@ -55,50 +55,50 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.104156,
-      "es": 0.119685,
-      "mu": 0.002448,
-      "sigma": 0.045825,
+      "var": 0.109718,
+      "es": 0.125883,
+      "mu": 0.001259,
+      "sigma": 0.047705,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
       "df": 30.0,
-      "var": 0.107091,
-      "es": 0.125562,
+      "var": 0.112773,
+      "es": 0.132002,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.104156,
-      "max": 0.107091,
+      "min": 0.109718,
+      "max": 0.112773,
       "ratio": 1.028,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "coal": {
    "id": "coal",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 153.84,
-   "ewma_sigma": 0.067391,
-   "ewma_sigma_annual": 0.2334,
-   "vol_percentile_5y": 4.0,
-   "skewness": -0.939,
-   "excess_kurtosis": 3.456,
+   "last_price": 158.7953571,
+   "ewma_sigma": 0.064969,
+   "ewma_sigma_annual": 0.2251,
+   "vol_percentile_5y": 3.8,
+   "skewness": -0.958,
+   "excess_kurtosis": 3.561,
    "normality_note": "Excess kurtosis above 1 means a normal VaR understates the tail; the historical and EVT figures are the ones to quote.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -107,27 +107,27 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.114201,
-      "es": 0.142361,
-      "mu": -0.003353,
-      "sigma": 0.067391,
+      "var": 0.109642,
+      "es": 0.13679,
+      "mu": -0.002778,
+      "sigma": 0.064969,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
       "df": 5.7,
-      "var": 0.112738,
-      "es": 0.155112,
+      "var": 0.108269,
+      "es": 0.149026,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.112738,
-      "max": 0.114201,
+      "min": 0.108269,
+      "max": 0.109642,
       "ratio": 1.013,
       "note": "estimators agree within 15%"
      }
@@ -138,50 +138,50 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.160128,
-      "es": 0.182964,
-      "mu": -0.003353,
-      "sigma": 0.067391,
+      "var": 0.153918,
+      "es": 0.175934,
+      "mu": -0.002778,
+      "sigma": 0.064969,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
       "df": 5.7,
-      "var": 0.179187,
-      "es": 0.225898,
+      "var": 0.172221,
+      "es": 0.217525,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.160128,
-      "max": 0.179187,
+      "min": 0.153918,
+      "max": 0.172221,
       "ratio": 1.119,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "cocoa": {
    "id": "cocoa",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 5918.981427980948,
-   "ewma_sigma": 0.150947,
-   "ewma_sigma_annual": 0.5229,
-   "vol_percentile_5y": 96.0,
-   "skewness": 0.018,
-   "excess_kurtosis": 1.296,
+   "last_price": 5741.8164353153,
+   "ewma_sigma": 0.151113,
+   "ewma_sigma_annual": 0.5235,
+   "vol_percentile_5y": 100.0,
+   "skewness": 0.036,
+   "excess_kurtosis": 1.348,
    "normality_note": "Excess kurtosis above 1 means a normal VaR understates the tail; the historical and EVT figures are the ones to quote.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -190,28 +190,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.23427,
-      "es": 0.297344,
-      "mu": 0.014016,
-      "sigma": 0.150947,
+      "var": 0.235271,
+      "es": 0.298415,
+      "mu": 0.013289,
+      "sigma": 0.151113,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
-      "df": 8.6,
-      "var": 0.231431,
-      "es": 0.315718,
+      "df": 8.5,
+      "var": 0.231545,
+      "es": 0.317387,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.231431,
-      "max": 0.23427,
-      "ratio": 1.012,
+      "min": 0.231545,
+      "max": 0.235271,
+      "ratio": 1.016,
       "note": "estimators agree within 15%"
      }
     },
@@ -221,50 +221,50 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.337139,
-      "es": 0.38829,
-      "mu": 0.014016,
-      "sigma": 0.150947,
+      "var": 0.338253,
+      "es": 0.389461,
+      "mu": 0.013289,
+      "sigma": 0.151113,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
-      "df": 8.6,
-      "var": 0.365658,
-      "es": 0.446983,
+      "df": 8.5,
+      "var": 0.368346,
+      "es": 0.450137,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.337139,
-      "max": 0.365658,
-      "ratio": 1.085,
+      "min": 0.338253,
+      "max": 0.368346,
+      "ratio": 1.089,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "coffee": {
    "id": "coffee",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 330.1219047619048,
-   "ewma_sigma": 0.074311,
-   "ewma_sigma_annual": 0.2574,
-   "vol_percentile_5y": 100.0,
-   "skewness": 0.157,
-   "excess_kurtosis": -0.247,
+   "last_price": 335.1427272727,
+   "ewma_sigma": 0.074282,
+   "ewma_sigma_annual": 0.2573,
+   "vol_percentile_5y": 96.2,
+   "skewness": 0.151,
+   "excess_kurtosis": -0.204,
    "normality_note": "Return distribution is close enough to normal that the three VaR estimators should broadly agree.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -273,27 +273,27 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.115882,
-      "es": 0.146933,
-      "mu": 0.00635,
-      "sigma": 0.074311,
+      "var": 0.11569,
+      "es": 0.146729,
+      "mu": 0.006493,
+      "sigma": 0.074282,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
       "df": 30.0,
-      "var": 0.115209,
-      "es": 0.149534,
+      "var": 0.115017,
+      "es": 0.149328,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.115209,
-      "max": 0.115882,
+      "min": 0.115017,
+      "max": 0.11569,
       "ratio": 1.006,
       "note": "estimators agree within 15%"
      }
@@ -304,50 +304,50 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.166524,
-      "es": 0.191706,
-      "mu": 0.00635,
-      "sigma": 0.074311,
+      "var": 0.166312,
+      "es": 0.191484,
+      "mu": 0.006493,
+      "sigma": 0.074282,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
       "df": 30.0,
-      "var": 0.171283,
-      "es": 0.201237,
+      "var": 0.171069,
+      "es": 0.201011,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.166524,
-      "max": 0.171283,
+      "min": 0.166312,
+      "max": 0.171069,
       "ratio": 1.029,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "copper": {
    "id": "copper",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 14473.05590909091,
-   "ewma_sigma": 0.040724,
-   "ewma_sigma_annual": 0.1411,
-   "vol_percentile_5y": 40.0,
-   "skewness": -1.041,
-   "excess_kurtosis": 3.526,
+   "last_price": 14507.9736363636,
+   "ewma_sigma": 0.039615,
+   "ewma_sigma_annual": 0.1372,
+   "vol_percentile_5y": 23.1,
+   "skewness": -1.043,
+   "excess_kurtosis": 3.62,
    "normality_note": "Excess kurtosis above 1 means a normal VaR understates the tail; the historical and EVT figures are the ones to quote.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -356,28 +356,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.059657,
-      "es": 0.076674,
-      "mu": 0.007327,
-      "sigma": 0.040724,
+      "var": 0.057914,
+      "es": 0.074468,
+      "mu": 0.007246,
+      "sigma": 0.039615,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
       "df": 5.7,
-      "var": 0.05877,
-      "es": 0.084312,
+      "var": 0.057213,
+      "es": 0.082078,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.05877,
-      "max": 0.059657,
-      "ratio": 1.015,
+      "min": 0.057213,
+      "max": 0.057914,
+      "ratio": 1.012,
       "note": "estimators agree within 15%"
      }
     },
@@ -387,34 +387,34 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.08741,
-      "es": 0.10121,
-      "mu": 0.007327,
-      "sigma": 0.040724,
+      "var": 0.084912,
+      "es": 0.098336,
+      "mu": 0.007246,
+      "sigma": 0.039615,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
       "df": 5.7,
-      "var": 0.09879,
-      "es": 0.127215,
+      "var": 0.096143,
+      "es": 0.124068,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.08741,
-      "max": 0.09879,
-      "ratio": 1.13,
+      "min": 0.084912,
+      "max": 0.096143,
+      "ratio": 1.132,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "crude": {
@@ -816,37 +816,37 @@
   },
   "gold": {
    "id": "gold",
-   "n_returns": 1278,
-   "asof": "2026-12-01",
+   "n_returns": 1279,
+   "asof": "2026-12-02",
    "frequency": "daily",
-   "last_price": 3641.2,
-   "ewma_sigma": 0.019055,
-   "ewma_sigma_annual": 0.3025,
-   "vol_percentile_5y": 93.8,
+   "last_price": 3659.6,
+   "ewma_sigma": 0.018696,
+   "ewma_sigma_annual": 0.2968,
+   "vol_percentile_5y": 93.4,
    "skewness": -0.878,
-   "excess_kurtosis": 7.657,
+   "excess_kurtosis": 7.652,
    "normality_note": "Excess kurtosis above 1 means a normal VaR understates the tail; the historical and EVT figures are the ones to quote.",
    "garch": {
     "model": "GARCH(1,1)-normal",
-    "omega": 2.317634095121258e-06,
-    "alpha": 0.072741,
-    "beta": 0.914813,
-    "persistence": 0.987554,
-    "mu": 0.00055589,
-    "half_life_periods": 55.3,
-    "sigma_uncond": 0.013646,
-    "sigma_next": 0.019027,
-    "loglik": 5094.473,
-    "aic": -10182.946,
-    "bic": -10167.487,
-    "n": 1278,
+    "omega": 2.329118837074142e-06,
+    "alpha": 0.072594,
+    "beta": 0.914799,
+    "persistence": 0.987393,
+    "mu": 0.0005594,
+    "half_life_periods": 54.6,
+    "sigma_uncond": 0.013592,
+    "sigma_next": 0.018504,
+    "loglik": 5098.239,
+    "aic": -10190.479,
+    "bic": -10175.017,
+    "n": 1279,
     "converged": true,
     "note": "Stationary; volatility mean-reverts to sigma_uncond."
    },
    "garch_forecast": {
     "horizon": 21,
-    "sigma": 0.084719,
-    "sigma_per_period": 0.018487,
+    "sigma": 0.082489,
+    "sigma_per_period": 0.018001,
     "method": "GARCH(1,1) variance-path aggregation"
    },
    "var": {
@@ -855,10 +855,10 @@
       "method": "historical-simulation",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.019438,
+      "var": 0.019427,
       "es": 0.02994,
-      "n": 1278,
-      "n_effective": 1278.0,
+      "n": 1279,
+      "n_effective": 1279.0,
       "n_tail": 64,
       "overlapping": false
      },
@@ -866,28 +866,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.030741,
-      "es": 0.038691,
-      "mu": 0.000556,
-      "sigma": 0.019027,
+      "var": 0.029877,
+      "es": 0.037609,
+      "mu": 0.000559,
+      "sigma": 0.018504,
       "sigma_source": "supplied",
-      "n": 1278
+      "n": 1279
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
       "df": 4.8,
-      "var": 0.029717,
-      "es": 0.042473,
+      "var": 0.028882,
+      "es": 0.041287,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.019438,
-      "max": 0.030741,
-      "ratio": 1.581,
+      "min": 0.019427,
+      "max": 0.029877,
+      "ratio": 1.538,
       "note": "estimators disagree materially \u2014 tail shape is doing the work; quote the historical number and show the range"
      }
     },
@@ -896,10 +896,10 @@
       "method": "historical-simulation",
       "alpha": 0.95,
       "horizon": 10,
-      "var": 0.051316,
-      "es": 0.076415,
-      "n": 1269,
-      "n_effective": 126.9,
+      "var": 0.0513,
+      "es": 0.076473,
+      "n": 1270,
+      "n_effective": 127.0,
       "n_tail": 64,
       "overlapping": true
      },
@@ -907,29 +907,29 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 10,
-      "var": 0.058569,
-      "es": 0.07486,
-      "mu": 0.005559,
-      "sigma": 0.038987,
+      "var": 0.058531,
+      "es": 0.074821,
+      "mu": 0.005594,
+      "sigma": 0.038985,
       "sigma_source": "sample",
-      "n": 1278
+      "n": 1279
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 10,
       "df": 4.8,
-      "var": 0.059534,
-      "es": 0.078733,
+      "var": 0.058207,
+      "es": 0.077334,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "sample"
      },
      "spread": {
-      "min": 0.051316,
-      "max": 0.059534,
-      "ratio": 1.16,
-      "note": "estimators disagree materially \u2014 tail shape is doing the work; quote the historical number and show the range"
+      "min": 0.0513,
+      "max": 0.058531,
+      "ratio": 1.141,
+      "note": "estimators agree within 15%"
      }
     },
     "95_21": {
@@ -937,10 +937,10 @@
       "method": "historical-simulation",
       "alpha": 0.95,
       "horizon": 21,
-      "var": 0.071313,
-      "es": 0.099264,
-      "n": 1258,
-      "n_effective": 59.9,
+      "var": 0.071677,
+      "es": 0.09936,
+      "n": 1259,
+      "n_effective": 60.0,
       "n_tail": 63,
       "overlapping": true
      },
@@ -948,28 +948,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 21,
-      "var": 0.081256,
-      "es": 0.104864,
-      "mu": 0.011674,
-      "sigma": 0.056497,
+      "var": 0.081178,
+      "es": 0.104785,
+      "mu": 0.011747,
+      "sigma": 0.056495,
       "sigma_source": "sample",
-      "n": 1278
+      "n": 1279
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 21,
       "df": 4.8,
-      "var": 0.081612,
-      "es": 0.107751,
+      "var": 0.081439,
+      "es": 0.107085,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "sample"
      },
      "spread": {
-      "min": 0.071313,
-      "max": 0.081612,
-      "ratio": 1.144,
+      "min": 0.071677,
+      "max": 0.081439,
+      "ratio": 1.136,
       "note": "estimators agree within 15%"
      }
     },
@@ -978,10 +978,10 @@
       "method": "historical-simulation",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.03463,
+      "var": 0.034623,
       "es": 0.047812,
-      "n": 1278,
-      "n_effective": 1278.0,
+      "n": 1279,
+      "n_effective": 1279.0,
       "n_tail": 13,
       "overlapping": false
      },
@@ -989,28 +989,28 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.043708,
-      "es": 0.050155,
-      "mu": 0.000556,
-      "sigma": 0.019027,
+      "var": 0.042487,
+      "es": 0.048758,
+      "mu": 0.000559,
+      "sigma": 0.018504,
       "sigma_source": "supplied",
-      "n": 1278
+      "n": 1279
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
       "df": 4.8,
-      "var": 0.049593,
-      "es": 0.063949,
+      "var": 0.048212,
+      "es": 0.062171,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.03463,
-      "max": 0.049593,
-      "ratio": 1.432,
+      "min": 0.034623,
+      "max": 0.048212,
+      "ratio": 1.392,
       "note": "estimators disagree materially \u2014 tail shape is doing the work; quote the historical number and show the range"
      }
     },
@@ -1019,10 +1019,10 @@
       "method": "historical-simulation",
       "alpha": 0.99,
       "horizon": 10,
-      "var": 0.092161,
+      "var": 0.092079,
       "es": 0.128432,
-      "n": 1269,
-      "n_effective": 126.9,
+      "n": 1270,
+      "n_effective": 127.0,
       "n_tail": 13,
       "overlapping": true
      },
@@ -1030,27 +1030,27 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 10,
-      "var": 0.085138,
-      "es": 0.098349,
-      "mu": 0.005559,
-      "sigma": 0.038987,
+      "var": 0.085099,
+      "es": 0.09831,
+      "mu": 0.005594,
+      "sigma": 0.038985,
       "sigma_source": "sample",
-      "n": 1278
+      "n": 1279
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 10,
       "df": 4.8,
-      "var": 0.090374,
-      "es": 0.108243,
+      "var": 0.088282,
+      "es": 0.107449,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "sample"
      },
      "spread": {
-      "min": 0.085138,
-      "max": 0.092161,
+      "min": 0.085099,
+      "max": 0.092079,
       "ratio": 1.082,
       "note": "estimators agree within 15%"
      }
@@ -1060,10 +1060,10 @@
       "method": "historical-simulation",
       "alpha": 0.99,
       "horizon": 21,
-      "var": 0.122803,
+      "var": 0.122755,
       "es": 0.142417,
-      "n": 1258,
-      "n_effective": 59.9,
+      "n": 1259,
+      "n_effective": 60.0,
       "n_tail": 13,
       "overlapping": true
      },
@@ -1071,28 +1071,28 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 21,
-      "var": 0.119759,
-      "es": 0.138904,
-      "mu": 0.011674,
-      "sigma": 0.056497,
+      "var": 0.119679,
+      "es": 0.138824,
+      "mu": 0.011747,
+      "sigma": 0.056495,
       "sigma_source": "sample",
-      "n": 1278
+      "n": 1279
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 21,
       "df": 4.8,
-      "var": 0.122971,
-      "es": 0.146489,
+      "var": 0.121361,
+      "es": 0.144092,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "sample"
      },
      "spread": {
-      "min": 0.119759,
-      "max": 0.122971,
-      "ratio": 1.027,
+      "min": 0.119679,
+      "max": 0.122755,
+      "ratio": 1.026,
       "note": "estimators agree within 15%"
      }
     }
@@ -1101,32 +1101,32 @@
     "alpha": 0.99,
     "window": 1000,
     "horizon": 1,
-    "tested": 278,
+    "tested": 279,
     "exceptions": 12,
     "kupiec": {
      "test": "kupiec-pof",
-     "n": 278,
+     "n": 279,
      "exceptions": 12,
-     "rate": 0.0432,
+     "rate": 0.043,
      "expected_rate": 0.01,
-     "lr": 16.971,
+     "lr": 16.903,
      "p_value": 0.0,
      "reject_5pct": true
     },
     "christoffersen": {
      "test": "christoffersen-independence",
-     "n": 278,
-     "n00": 253,
+     "n": 279,
+     "n00": 254,
      "n01": 12,
      "n10": 12,
      "n11": 0,
-     "lr": 1.087,
-     "p_value": 0.2971,
+     "lr": 1.083,
+     "p_value": 0.298,
      "reject_5pct": false
     },
     "conditional_coverage": {
      "test": "christoffersen-cc",
-     "lr": 18.058,
+     "lr": 17.986,
      "p_value": 0.0001,
      "reject_5pct": true
     },
@@ -1137,33 +1137,33 @@
     "alpha": 0.95,
     "window": 250,
     "horizon": 1,
-    "tested": 1028,
+    "tested": 1029,
     "exceptions": 60,
     "kupiec": {
      "test": "kupiec-pof",
-     "n": 1028,
+     "n": 1029,
      "exceptions": 60,
-     "rate": 0.0584,
+     "rate": 0.0583,
      "expected_rate": 0.05,
-     "lr": 1.441,
-     "p_value": 0.23,
+     "lr": 1.423,
+     "p_value": 0.2329,
      "reject_5pct": false
     },
     "christoffersen": {
      "test": "christoffersen-independence",
-     "n": 1028,
-     "n00": 909,
+     "n": 1029,
+     "n00": 910,
      "n01": 58,
      "n10": 58,
      "n11": 2,
-     "lr": 0.848,
-     "p_value": 0.3571,
+     "lr": 0.845,
+     "p_value": 0.358,
      "reject_5pct": false
     },
     "conditional_coverage": {
      "test": "christoffersen-cc",
-     "lr": 2.289,
-     "p_value": 0.3184,
+     "lr": 2.268,
+     "p_value": 0.3217,
      "reject_5pct": false
     },
     "estimation_window_tail_obs": 12.5,
@@ -1173,39 +1173,39 @@
     "model": "GPD peaks-over-threshold",
     "side": "loss",
     "threshold_q": 0.9,
-    "u": 0.012879,
-    "n": 1278,
+    "u": 0.012871,
+    "n": 1279,
     "n_exceedances": 128,
-    "exceedance_rate": 0.1002,
-    "xi": 0.1134,
-    "sigma": 0.008753,
+    "exceedance_rate": 0.1001,
+    "xi": 0.1119,
+    "sigma": 0.008776,
     "estimator": "probability-weighted moments",
-    "xi_mom": 0.1633,
-    "sigma_mom": 0.008261,
+    "xi_mom": 0.1627,
+    "sigma_mom": 0.008274,
     "tail_shape": "heavy-tailed (xi > 0): losses beyond the threshold decay as a power law, so the worst case is materially worse than a normal model implies",
     "tail_table": [
      {
       "confidence": 0.95,
-      "var": 0.019206,
-      "es": 0.029888,
+      "var": 0.019204,
+      "es": 0.029883,
       "extrapolated": false
      },
      {
       "confidence": 0.99,
-      "var": 0.035927,
-      "es": 0.048748,
+      "var": 0.035929,
+      "es": 0.048717,
       "extrapolated": false
      },
      {
       "confidence": 0.995,
-      "var": 0.044124,
-      "es": 0.057993,
+      "var": 0.044114,
+      "es": 0.057933,
       "extrapolated": false
      },
      {
       "confidence": 0.999,
-      "var": 0.065835,
-      "es": 0.082481,
+      "var": 0.065756,
+      "es": 0.082301,
       "extrapolated": false
      }
     ]
@@ -1213,18 +1213,18 @@
   },
   "ironore": {
    "id": "ironore",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 100.4409090909091,
-   "ewma_sigma": 0.051345,
-   "ewma_sigma_annual": 0.1779,
-   "vol_percentile_5y": 4.0,
-   "skewness": -0.087,
-   "excess_kurtosis": 1.534,
+   "last_price": 94.3136363636,
+   "ewma_sigma": 0.052229,
+   "ewma_sigma_annual": 0.1809,
+   "vol_percentile_5y": 7.7,
+   "skewness": -0.055,
+   "excess_kurtosis": 1.517,
    "normality_note": "Excess kurtosis above 1 means a normal VaR understates the tail; the historical and EVT figures are the ones to quote.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -1233,28 +1233,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.086524,
-      "es": 0.107979,
-      "mu": -0.002069,
-      "sigma": 0.051345,
+      "var": 0.088976,
+      "es": 0.1108,
+      "mu": -0.003067,
+      "sigma": 0.052229,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
-      "df": 7.9,
-      "var": 0.085309,
-      "es": 0.114758,
+      "df": 8.0,
+      "var": 0.087583,
+      "es": 0.117706,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.085309,
-      "max": 0.086524,
-      "ratio": 1.014,
+      "min": 0.087583,
+      "max": 0.088976,
+      "ratio": 1.016,
       "note": "estimators agree within 15%"
      }
     },
@@ -1264,34 +1264,34 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.121515,
-      "es": 0.138914,
-      "mu": -0.002069,
-      "sigma": 0.051345,
+      "var": 0.12457,
+      "es": 0.142268,
+      "mu": -0.003067,
+      "sigma": 0.052229,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
-      "df": 7.9,
-      "var": 0.131381,
-      "es": 0.160767,
+      "df": 8.0,
+      "var": 0.134781,
+      "es": 0.164512,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.121515,
-      "max": 0.131381,
-      "ratio": 1.081,
+      "min": 0.12457,
+      "max": 0.134781,
+      "ratio": 1.082,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "natgas": {
@@ -1694,18 +1694,18 @@
   },
   "natrub": {
    "id": "natrub",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 125.0750048275246,
-   "ewma_sigma": 0.069533,
-   "ewma_sigma_annual": 0.2409,
-   "vol_percentile_5y": 48.0,
-   "skewness": 0.144,
-   "excess_kurtosis": 0.694,
+   "last_price": 129.2760409751,
+   "ewma_sigma": 0.069527,
+   "ewma_sigma_annual": 0.2408,
+   "vol_percentile_5y": 46.2,
+   "skewness": 0.125,
+   "excess_kurtosis": 0.732,
    "normality_note": "Return distribution is close enough to normal that the three VaR estimators should broadly agree.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -1714,28 +1714,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.107176,
-      "es": 0.136231,
-      "mu": 0.007195,
-      "sigma": 0.069533,
+      "var": 0.106743,
+      "es": 0.135796,
+      "mu": 0.007619,
+      "sigma": 0.069527,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
-      "df": 12.6,
-      "var": 0.108206,
-      "es": 0.143916,
+      "df": 12.2,
+      "var": 0.10753,
+      "es": 0.143399,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.107176,
-      "max": 0.108206,
-      "ratio": 1.01,
+      "min": 0.106743,
+      "max": 0.10753,
+      "ratio": 1.007,
       "note": "estimators agree within 15%"
      }
     },
@@ -1745,50 +1745,50 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.154562,
-      "es": 0.178124,
-      "mu": 0.007195,
-      "sigma": 0.069533,
+      "var": 0.154125,
+      "es": 0.177686,
+      "mu": 0.007619,
+      "sigma": 0.069527,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
-      "df": 12.6,
-      "var": 0.164766,
-      "es": 0.197302,
+      "df": 12.2,
+      "var": 0.164218,
+      "es": 0.196652,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.154562,
-      "max": 0.164766,
-      "ratio": 1.066,
+      "min": 0.154125,
+      "max": 0.164218,
+      "ratio": 1.065,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "palm": {
    "id": "palm",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 1133.128854318491,
-   "ewma_sigma": 0.048608,
-   "ewma_sigma_annual": 0.1684,
-   "vol_percentile_5y": 4.0,
-   "skewness": -1.989,
+   "last_price": 1087.3633185446,
+   "ewma_sigma": 0.048911,
+   "ewma_sigma_annual": 0.1694,
+   "vol_percentile_5y": 7.7,
+   "skewness": -1.968,
    "excess_kurtosis": 7.677,
    "normality_note": "Excess kurtosis above 1 means a normal VaR understates the tail; the historical and EVT figures are the ones to quote.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -1797,27 +1797,27 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.079549,
-      "es": 0.09986,
-      "mu": 0.000404,
-      "sigma": 0.048608,
+      "var": 0.08073,
+      "es": 0.101168,
+      "mu": -0.000278,
+      "sigma": 0.048911,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
       "df": 4.8,
-      "var": 0.076927,
-      "es": 0.109522,
+      "var": 0.078092,
+      "es": 0.11089,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.076927,
-      "max": 0.079549,
+      "min": 0.078092,
+      "max": 0.08073,
       "ratio": 1.034,
       "note": "estimators agree within 15%"
      }
@@ -1828,50 +1828,50 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.112675,
-      "es": 0.129146,
-      "mu": 0.000404,
-      "sigma": 0.048608,
+      "var": 0.114062,
+      "es": 0.130637,
+      "mu": -0.000278,
+      "sigma": 0.048911,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
       "df": 4.8,
-      "var": 0.12771,
-      "es": 0.164397,
+      "var": 0.129191,
+      "es": 0.166108,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.112675,
-      "max": 0.12771,
+      "min": 0.114062,
+      "max": 0.129191,
       "ratio": 1.133,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "sugar": {
    "id": "sugar",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 17.93714285714286,
-   "ewma_sigma": 0.065223,
-   "ewma_sigma_annual": 0.2259,
-   "vol_percentile_5y": 40.0,
-   "skewness": -0.117,
-   "excess_kurtosis": 1.979,
+   "last_price": 20.2186363636,
+   "ewma_sigma": 0.068696,
+   "ewma_sigma_annual": 0.238,
+   "vol_percentile_5y": 100.0,
+   "skewness": -0.072,
+   "excess_kurtosis": 1.7,
    "normality_note": "Excess kurtosis above 1 means a normal VaR understates the tail; the historical and EVT figures are the ones to quote.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -1880,28 +1880,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.108473,
-      "es": 0.135727,
-      "mu": -0.00119,
-      "sigma": 0.065223,
+      "var": 0.112203,
+      "es": 0.140908,
+      "mu": 0.000793,
+      "sigma": 0.068696,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
-      "df": 7.0,
-      "var": 0.106614,
-      "es": 0.145383,
+      "df": 7.5,
+      "var": 0.110673,
+      "es": 0.150657,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.106614,
-      "max": 0.108473,
-      "ratio": 1.017,
+      "min": 0.110673,
+      "max": 0.112203,
+      "ratio": 1.014,
       "note": "estimators agree within 15%"
      }
     },
@@ -1911,69 +1911,69 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.152922,
-      "es": 0.175024,
-      "mu": -0.00119,
-      "sigma": 0.065223,
+      "var": 0.159019,
+      "es": 0.182298,
+      "mu": 0.000793,
+      "sigma": 0.068696,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
-      "df": 7.0,
-      "var": 0.167565,
-      "es": 0.207873,
+      "df": 7.5,
+      "var": 0.173266,
+      "es": 0.214259,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.152922,
-      "max": 0.167565,
-      "ratio": 1.096,
+      "min": 0.159019,
+      "max": 0.173266,
+      "ratio": 1.09,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "usdinr": {
    "id": "usdinr",
-   "n_returns": 1356,
-   "asof": "2026-11-30",
+   "n_returns": 1357,
+   "asof": "2026-12-01",
    "frequency": "daily",
-   "last_price": 92.31,
-   "ewma_sigma": 0.003927,
-   "ewma_sigma_annual": 0.0623,
-   "vol_percentile_5y": 93.1,
-   "skewness": -0.142,
+   "last_price": 92.5,
+   "ewma_sigma": 0.00384,
+   "ewma_sigma_annual": 0.061,
+   "vol_percentile_5y": 91.4,
+   "skewness": -0.144,
    "excess_kurtosis": 3.346,
    "normality_note": "Excess kurtosis above 1 means a normal VaR understates the tail; the historical and EVT figures are the ones to quote.",
    "garch": {
     "model": "GARCH(1,1)-normal",
-    "omega": 1.7411115965579096e-08,
-    "alpha": 0.048519,
-    "beta": 0.950981,
+    "omega": 1.7306660691176878e-08,
+    "alpha": 0.048343,
+    "beta": 0.951157,
     "persistence": 0.9995,
-    "mu": 0.00016087,
+    "mu": 0.00016227,
     "half_life_periods": 1385.9,
-    "sigma_uncond": 0.005901,
-    "sigma_next": 0.003831,
-    "loglik": 7562.06,
-    "aic": -15118.119,
-    "bic": -15102.483,
-    "n": 1356,
+    "sigma_uncond": 0.005883,
+    "sigma_next": 0.003759,
+    "loglik": 7567.47,
+    "aic": -15128.941,
+    "bic": -15113.302,
+    "n": 1357,
     "converged": true,
     "note": "Persistence at the boundary \u2014 behaves like EWMA with no mean reversion."
    },
    "garch_forecast": {
     "horizon": 21,
-    "sigma": 0.017616,
-    "sigma_per_period": 0.003844,
+    "sigma": 0.017288,
+    "sigma_per_period": 0.003773,
     "method": "GARCH(1,1) variance-path aggregation"
    },
    "var": {
@@ -1984,8 +1984,8 @@
       "horizon": 1,
       "var": 0.004073,
       "es": 0.006157,
-      "n": 1356,
-      "n_effective": 1356.0,
+      "n": 1357,
+      "n_effective": 1357.0,
       "n_tail": 68,
       "overlapping": false
      },
@@ -1993,28 +1993,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.006141,
-      "es": 0.007741,
-      "mu": 0.000161,
-      "sigma": 0.003831,
+      "var": 0.006021,
+      "es": 0.007591,
+      "mu": 0.000162,
+      "sigma": 0.003759,
       "sigma_source": "supplied",
-      "n": 1356
+      "n": 1357
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
       "df": 5.8,
-      "var": 0.006068,
-      "es": 0.008479,
+      "var": 0.00595,
+      "es": 0.008316,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
       "min": 0.004073,
-      "max": 0.006141,
-      "ratio": 1.508,
+      "max": 0.006021,
+      "ratio": 1.478,
       "note": "estimators disagree materially \u2014 tail shape is doing the work; quote the historical number and show the range"
      }
     },
@@ -2023,10 +2023,10 @@
       "method": "historical-simulation",
       "alpha": 0.95,
       "horizon": 10,
-      "var": 0.013263,
+      "var": 0.013261,
       "es": 0.016383,
-      "n": 1347,
-      "n_effective": 134.7,
+      "n": 1348,
+      "n_effective": 134.8,
       "n_tail": 68,
       "overlapping": true
      },
@@ -2034,28 +2034,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 10,
-      "var": 0.012034,
-      "es": 0.0155,
-      "mu": 0.001609,
-      "sigma": 0.008294,
+      "var": 0.012018,
+      "es": 0.015483,
+      "mu": 0.001623,
+      "sigma": 0.008293,
       "sigma_source": "sample",
-      "n": 1356
+      "n": 1357
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 10,
       "df": 5.8,
-      "var": 0.01201,
-      "es": 0.015976,
+      "var": 0.011993,
+      "es": 0.015959,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "sample"
      },
      "spread": {
-      "min": 0.01201,
-      "max": 0.013263,
-      "ratio": 1.104,
+      "min": 0.011993,
+      "max": 0.013261,
+      "ratio": 1.106,
       "note": "estimators agree within 15%"
      }
     },
@@ -2064,10 +2064,10 @@
       "method": "historical-simulation",
       "alpha": 0.95,
       "horizon": 21,
-      "var": 0.013896,
-      "es": 0.019308,
-      "n": 1336,
-      "n_effective": 63.6,
+      "var": 0.013985,
+      "es": 0.019483,
+      "n": 1337,
+      "n_effective": 63.7,
       "n_tail": 67,
       "overlapping": true
      },
@@ -2075,28 +2075,28 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 21,
-      "var": 0.016392,
-      "es": 0.021414,
-      "mu": 0.003378,
-      "sigma": 0.012019,
+      "var": 0.016359,
+      "es": 0.02138,
+      "mu": 0.003408,
+      "sigma": 0.012017,
       "sigma_source": "sample",
-      "n": 1356
+      "n": 1357
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 21,
       "df": 5.8,
-      "var": 0.016576,
-      "es": 0.02174,
+      "var": 0.016544,
+      "es": 0.021706,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "sample"
      },
      "spread": {
-      "min": 0.013896,
-      "max": 0.016576,
-      "ratio": 1.193,
+      "min": 0.013985,
+      "max": 0.016544,
+      "ratio": 1.183,
       "note": "estimators disagree materially \u2014 tail shape is doing the work; quote the historical number and show the range"
      }
     },
@@ -2107,8 +2107,8 @@
       "horizon": 1,
       "var": 0.007343,
       "es": 0.009422,
-      "n": 1356,
-      "n_effective": 1356.0,
+      "n": 1357,
+      "n_effective": 1357.0,
       "n_tail": 14,
       "overlapping": false
      },
@@ -2116,28 +2116,28 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.008751,
-      "es": 0.01005,
-      "mu": 0.000161,
-      "sigma": 0.003831,
+      "var": 0.008582,
+      "es": 0.009856,
+      "mu": 0.000162,
+      "sigma": 0.003759,
       "sigma_source": "supplied",
-      "n": 1356
+      "n": 1357
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
       "df": 5.8,
-      "var": 0.009836,
-      "es": 0.012524,
+      "var": 0.009647,
+      "es": 0.012284,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
       "min": 0.007343,
-      "max": 0.009836,
-      "ratio": 1.34,
+      "max": 0.009647,
+      "ratio": 1.314,
       "note": "estimators disagree materially \u2014 tail shape is doing the work; quote the historical number and show the range"
      }
     },
@@ -2148,8 +2148,8 @@
       "horizon": 10,
       "var": 0.018408,
       "es": 0.020752,
-      "n": 1347,
-      "n_effective": 134.7,
+      "n": 1348,
+      "n_effective": 134.8,
       "n_tail": 14,
       "overlapping": true
      },
@@ -2157,28 +2157,28 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 10,
-      "var": 0.017686,
-      "es": 0.020497,
-      "mu": 0.001609,
-      "sigma": 0.008294,
+      "var": 0.017669,
+      "es": 0.020479,
+      "mu": 0.001623,
+      "sigma": 0.008293,
       "sigma_source": "sample",
-      "n": 1356
+      "n": 1357
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 10,
       "df": 5.8,
-      "var": 0.018392,
-      "es": 0.021859,
+      "var": 0.018375,
+      "es": 0.021841,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "sample"
      },
      "spread": {
-      "min": 0.017686,
+      "min": 0.017669,
       "max": 0.018408,
-      "ratio": 1.041,
+      "ratio": 1.042,
       "note": "estimators agree within 15%"
      }
     },
@@ -2187,10 +2187,10 @@
       "method": "historical-simulation",
       "alpha": 0.99,
       "horizon": 21,
-      "var": 0.022696,
-      "es": 0.027161,
-      "n": 1336,
-      "n_effective": 63.6,
+      "var": 0.023281,
+      "es": 0.027367,
+      "n": 1337,
+      "n_effective": 63.7,
       "n_tail": 14,
       "overlapping": true
      },
@@ -2198,28 +2198,28 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 21,
-      "var": 0.024583,
-      "es": 0.028656,
-      "mu": 0.003378,
-      "sigma": 0.012019,
+      "var": 0.024549,
+      "es": 0.028621,
+      "mu": 0.003408,
+      "sigma": 0.012017,
       "sigma_source": "sample",
-      "n": 1356
+      "n": 1357
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 21,
       "df": 5.8,
-      "var": 0.024714,
-      "es": 0.029473,
+      "var": 0.024679,
+      "es": 0.029438,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "sample"
      },
      "spread": {
-      "min": 0.022696,
-      "max": 0.024714,
-      "ratio": 1.089,
+      "min": 0.023281,
+      "max": 0.024679,
+      "ratio": 1.06,
       "note": "estimators agree within 15%"
      }
     }
@@ -2228,33 +2228,33 @@
     "alpha": 0.99,
     "window": 1000,
     "horizon": 1,
-    "tested": 356,
+    "tested": 357,
     "exceptions": 10,
     "kupiec": {
      "test": "kupiec-pof",
-     "n": 356,
+     "n": 357,
      "exceptions": 10,
-     "rate": 0.0281,
+     "rate": 0.028,
      "expected_rate": 0.01,
-     "lr": 7.895,
-     "p_value": 0.005,
+     "lr": 7.858,
+     "p_value": 0.0051,
      "reject_5pct": true
     },
     "christoffersen": {
      "test": "christoffersen-independence",
-     "n": 356,
+     "n": 357,
      "n00": 336,
      "n01": 10,
-     "n10": 9,
+     "n10": 10,
      "n11": 0,
-     "lr": 0.521,
-     "p_value": 0.4704,
+     "lr": 0.578,
+     "p_value": 0.447,
      "reject_5pct": false
     },
     "conditional_coverage": {
      "test": "christoffersen-cc",
-     "lr": 8.416,
-     "p_value": 0.0149,
+     "lr": 8.436,
+     "p_value": 0.0147,
      "reject_5pct": true
     },
     "estimation_window_tail_obs": 10.0,
@@ -2264,33 +2264,33 @@
     "alpha": 0.95,
     "window": 250,
     "horizon": 1,
-    "tested": 1106,
+    "tested": 1107,
     "exceptions": 67,
     "kupiec": {
      "test": "kupiec-pof",
-     "n": 1106,
+     "n": 1107,
      "exceptions": 67,
-     "rate": 0.0606,
+     "rate": 0.0605,
      "expected_rate": 0.05,
-     "lr": 2.448,
-     "p_value": 0.1177,
+     "lr": 2.426,
+     "p_value": 0.1194,
      "reject_5pct": false
     },
     "christoffersen": {
      "test": "christoffersen-independence",
-     "n": 1106,
+     "n": 1107,
      "n00": 982,
      "n01": 57,
-     "n10": 56,
+     "n10": 57,
      "n11": 10,
-     "lr": 7.547,
-     "p_value": 0.006,
+     "lr": 7.346,
+     "p_value": 0.0067,
      "reject_5pct": true
     },
     "conditional_coverage": {
      "test": "christoffersen-cc",
-     "lr": 9.995,
-     "p_value": 0.0068,
+     "lr": 9.772,
+     "p_value": 0.0076,
      "reject_5pct": true
     },
     "estimation_window_tail_obs": 12.5,
@@ -2301,38 +2301,38 @@
     "side": "loss",
     "threshold_q": 0.9,
     "u": 0.002727,
-    "n": 1356,
+    "n": 1357,
     "n_exceedances": 136,
-    "exceedance_rate": 0.1003,
-    "xi": 0.083,
-    "sigma": 0.00183,
+    "exceedance_rate": 0.1002,
+    "xi": 0.0825,
+    "sigma": 0.001831,
     "estimator": "probability-weighted moments",
-    "xi_mom": 0.0402,
-    "sigma_mom": 0.001915,
+    "xi_mom": 0.0399,
+    "sigma_mom": 0.001916,
     "tail_shape": "heavy-tailed (xi > 0): losses beyond the threshold decay as a power law, so the worst case is materially worse than a normal model implies",
     "tail_table": [
      {
       "confidence": 0.95,
-      "var": 0.004038,
-      "es": 0.006153,
+      "var": 0.004037,
+      "es": 0.006151,
       "extrapolated": false
      },
      {
       "confidence": 0.99,
-      "var": 0.007377,
-      "es": 0.009793,
+      "var": 0.007375,
+      "es": 0.009789,
       "extrapolated": false
      },
      {
       "confidence": 0.995,
-      "var": 0.008958,
-      "es": 0.011517,
+      "var": 0.008955,
+      "es": 0.01151,
       "extrapolated": false
      },
      {
       "confidence": 0.999,
-      "var": 0.012999,
-      "es": 0.015925,
+      "var": 0.01299,
+      "es": 0.015909,
       "extrapolated": false
      }
     ]
@@ -2340,18 +2340,18 @@
   },
   "wheat": {
    "id": "wheat",
-   "n_returns": 60,
-   "asof": "2026-09-01",
+   "n_returns": 61,
+   "asof": "2026-10-01",
    "frequency": "monthly",
-   "last_price": 246.85180245,
-   "ewma_sigma": 0.065891,
-   "ewma_sigma_annual": 0.2283,
-   "vol_percentile_5y": 56.0,
-   "skewness": -0.411,
-   "excess_kurtosis": 0.212,
+   "last_price": 217.4910908317,
+   "ewma_sigma": 0.068614,
+   "ewma_sigma_annual": 0.2377,
+   "vol_percentile_5y": 73.1,
+   "skewness": -0.386,
+   "excess_kurtosis": 0.051,
    "normality_note": "Return distribution is close enough to normal that the three VaR estimators should broadly agree.",
    "garch": {
-    "error": "need >= 250 observations to identify GARCH(1,1), have 60"
+    "error": "need >= 250 observations to identify GARCH(1,1), have 61"
    },
    "var": {
     "95_1": {
@@ -2360,27 +2360,27 @@
       "method": "parametric-normal",
       "alpha": 0.95,
       "horizon": 1,
-      "var": 0.109858,
-      "es": 0.137391,
-      "mu": -0.001477,
-      "sigma": 0.065891,
+      "var": 0.116389,
+      "es": 0.14506,
+      "mu": -0.003529,
+      "sigma": 0.068614,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.95,
       "horizon": 1,
       "df": 30.0,
-      "var": 0.109262,
-      "es": 0.139697,
+      "var": 0.115768,
+      "es": 0.147461,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.109262,
-      "max": 0.109858,
+      "min": 0.115768,
+      "max": 0.116389,
       "ratio": 1.005,
       "note": "estimators agree within 15%"
      }
@@ -2391,34 +2391,34 @@
       "method": "parametric-normal",
       "alpha": 0.99,
       "horizon": 1,
-      "var": 0.154763,
-      "es": 0.177091,
-      "mu": -0.001477,
-      "sigma": 0.065891,
+      "var": 0.163149,
+      "es": 0.1864,
+      "mu": -0.003529,
+      "sigma": 0.068614,
       "sigma_source": "supplied",
-      "n": 60
+      "n": 61
      },
      "monte_carlo": {
       "method": "monte-carlo-t",
       "alpha": 0.99,
       "horizon": 1,
       "df": 30.0,
-      "var": 0.158982,
-      "es": 0.185541,
+      "var": 0.167543,
+      "es": 0.1952,
       "paths": 20000,
       "seed": 12345,
       "sigma_source": "supplied"
      },
      "spread": {
-      "min": 0.154763,
-      "max": 0.158982,
+      "min": 0.163149,
+      "max": 0.167543,
       "ratio": 1.027,
       "note": "estimators agree within 15%"
      }
     }
    },
    "evt": {
-    "error": "need >= 250 observations for a tail fit, have 60"
+    "error": "need >= 250 observations for a tail fit, have 61"
    }
   },
   "wti": {
@@ -2838,133 +2838,133 @@
    "wti"
   ],
   "pairs": {
-   "alum|coal": 0.3133,
-   "alum|cocoa": 0.0168,
-   "alum|coffee": -0.0414,
-   "alum|copper": 0.6004,
-   "alum|crude": 0.2955,
-   "alum|gold": 0.1797,
-   "alum|ironore": 0.5094,
-   "alum|natgas": 0.2279,
-   "alum|natrub": 0.2775,
-   "alum|palm": 0.4637,
-   "alum|sugar": 0.0799,
-   "alum|usdinr": 0.0493,
-   "alum|wheat": 0.2035,
-   "alum|wti": 0.3907,
-   "coal|cocoa": -0.1165,
-   "coal|coffee": -0.1791,
-   "coal|copper": 0.0555,
-   "coal|crude": 0.2693,
-   "coal|gold": -0.0994,
-   "coal|ironore": 0.2001,
-   "coal|natgas": 0.0292,
-   "coal|natrub": 0.1058,
-   "coal|palm": 0.1641,
-   "coal|sugar": -0.1374,
-   "coal|usdinr": 0.2208,
-   "coal|wheat": 0.1409,
-   "coal|wti": 0.325,
-   "cocoa|coffee": 0.3475,
-   "cocoa|copper": 0.0185,
-   "cocoa|crude": -0.0133,
-   "cocoa|gold": -0.1614,
-   "cocoa|ironore": 0.0033,
-   "cocoa|natgas": 0.0909,
-   "cocoa|natrub": 0.1593,
-   "cocoa|palm": 0.0921,
-   "cocoa|sugar": 0.0772,
-   "cocoa|usdinr": -0.0003,
-   "cocoa|wheat": -0.0102,
-   "cocoa|wti": 0.0144,
-   "coffee|copper": 0.0167,
-   "coffee|crude": 0.0503,
-   "coffee|gold": 0.0206,
-   "coffee|ironore": 0.0628,
-   "coffee|natgas": 0.1076,
-   "coffee|natrub": -0.0604,
-   "coffee|palm": 0.1339,
-   "coffee|sugar": 0.0146,
-   "coffee|usdinr": 0.1225,
-   "coffee|wheat": 0.1792,
-   "coffee|wti": -0.0352,
-   "copper|crude": -0.0367,
-   "copper|gold": 0.3348,
-   "copper|ironore": 0.4151,
-   "copper|natgas": 0.0335,
-   "copper|natrub": 0.1907,
-   "copper|palm": 0.4997,
-   "copper|sugar": -0.0055,
-   "copper|usdinr": -0.1511,
-   "copper|wheat": 0.3619,
-   "copper|wti": 0.049,
+   "alum|coal": 0.2926,
+   "alum|cocoa": 0.0246,
+   "alum|coffee": -0.0526,
+   "alum|copper": 0.5907,
+   "alum|crude": 0.282,
+   "alum|gold": 0.2133,
+   "alum|ironore": 0.5168,
+   "alum|natgas": 0.2418,
+   "alum|natrub": 0.2593,
+   "alum|palm": 0.4618,
+   "alum|sugar": 0.0301,
+   "alum|usdinr": 0.0748,
+   "alum|wheat": 0.2233,
+   "alum|wti": 0.3569,
+   "coal|cocoa": -0.1207,
+   "coal|coffee": -0.216,
+   "coal|copper": 0.0235,
+   "coal|crude": 0.2642,
+   "coal|gold": -0.1052,
+   "coal|ironore": 0.1979,
+   "coal|natgas": 0.0266,
+   "coal|natrub": 0.0877,
+   "coal|palm": 0.1207,
+   "coal|sugar": -0.1381,
+   "coal|usdinr": 0.2074,
+   "coal|wheat": 0.0922,
+   "coal|wti": 0.3086,
+   "cocoa|coffee": 0.3499,
+   "cocoa|copper": 0.0199,
+   "cocoa|crude": -0.0152,
+   "cocoa|gold": -0.1458,
+   "cocoa|ironore": 0.0078,
+   "cocoa|natgas": 0.0948,
+   "cocoa|natrub": 0.1578,
+   "cocoa|palm": 0.0974,
+   "cocoa|sugar": 0.063,
+   "cocoa|usdinr": 0.0077,
+   "cocoa|wheat": 0.0006,
+   "cocoa|wti": 0.0094,
+   "coffee|copper": 0.0019,
+   "coffee|crude": 0.0442,
+   "coffee|gold": 0.0154,
+   "coffee|ironore": 0.0593,
+   "coffee|natgas": 0.1061,
+   "coffee|natrub": -0.0708,
+   "coffee|palm": 0.1141,
+   "coffee|sugar": 0.0145,
+   "coffee|usdinr": 0.1136,
+   "coffee|wheat": 0.1552,
+   "coffee|wti": -0.0474,
+   "copper|crude": -0.045,
+   "copper|gold": 0.3289,
+   "copper|ironore": 0.4158,
+   "copper|natgas": 0.0352,
+   "copper|natrub": 0.1804,
+   "copper|palm": 0.4882,
+   "copper|sugar": -0.0136,
+   "copper|usdinr": -0.1528,
+   "copper|wheat": 0.3424,
+   "copper|wti": 0.0323,
    "crude|gold": -0.1497,
-   "crude|ironore": 0.2408,
+   "crude|ironore": 0.2361,
    "crude|natgas": -0.0125,
-   "crude|natrub": 0.1376,
-   "crude|palm": 0.243,
-   "crude|sugar": 0.1112,
+   "crude|natrub": 0.1345,
+   "crude|palm": 0.2341,
+   "crude|sugar": 0.1126,
    "crude|usdinr": 0.4323,
-   "crude|wheat": 0.2427,
+   "crude|wheat": 0.2238,
    "crude|wti": 0.9481,
-   "gold|ironore": 0.0246,
+   "gold|ironore": 0.05,
    "gold|natgas": -0.1222,
-   "gold|natrub": 0.0553,
-   "gold|palm": 0.2037,
-   "gold|sugar": -0.0974,
-   "gold|usdinr": -0.2127,
-   "gold|wheat": -0.0011,
+   "gold|natrub": 0.0414,
+   "gold|palm": 0.2124,
+   "gold|sugar": -0.1492,
+   "gold|usdinr": -0.207,
+   "gold|wheat": 0.0494,
    "gold|wti": -0.0944,
-   "ironore|natgas": -0.0719,
-   "ironore|natrub": 0.0107,
-   "ironore|palm": 0.2479,
-   "ironore|sugar": -0.0061,
-   "ironore|usdinr": 0.0033,
-   "ironore|wheat": 0.1641,
-   "ironore|wti": 0.3286,
-   "natgas|natrub": -0.1663,
-   "natgas|palm": 0.0582,
-   "natgas|sugar": 0.0463,
+   "ironore|natgas": -0.0607,
+   "ironore|natrub": 0.0041,
+   "ironore|palm": 0.2541,
+   "ironore|sugar": -0.0319,
+   "ironore|usdinr": 0.0205,
+   "ironore|wheat": 0.1813,
+   "ironore|wti": 0.3135,
+   "natgas|natrub": -0.1711,
+   "natgas|palm": 0.066,
+   "natgas|sugar": 0.018,
    "natgas|usdinr": -0.0471,
-   "natgas|wheat": -0.0568,
+   "natgas|wheat": -0.032,
    "natgas|wti": -0.0611,
-   "natrub|palm": 0.3487,
-   "natrub|sugar": 0.0801,
-   "natrub|usdinr": 0.0776,
-   "natrub|wheat": 0.1797,
-   "natrub|wti": 0.1912,
-   "palm|sugar": 0.2042,
-   "palm|usdinr": -0.088,
-   "palm|wheat": 0.3252,
-   "palm|wti": 0.2786,
-   "sugar|usdinr": 0.0653,
-   "sugar|wheat": 0.1301,
-   "sugar|wti": 0.0957,
-   "usdinr|wheat": 0.2232,
+   "natrub|palm": 0.3345,
+   "natrub|sugar": 0.0876,
+   "natrub|usdinr": 0.0636,
+   "natrub|wheat": 0.1514,
+   "natrub|wti": 0.187,
+   "palm|sugar": 0.1765,
+   "palm|usdinr": -0.0835,
+   "palm|wheat": 0.3106,
+   "palm|wti": 0.2526,
+   "sugar|usdinr": 0.0148,
+   "sugar|wheat": 0.0605,
+   "sugar|wti": 0.1177,
+   "usdinr|wheat": 0.251,
    "usdinr|wti": 0.3871,
-   "wheat|wti": 0.2293
+   "wheat|wti": 0.1805
   },
   "measured_pairs": 105,
   "total_pairs": 105,
   "t_copula": {
-   "df": 7.19,
+   "df": 7.21,
    "method": "moment matching on pooled excess kurtosis",
-   "excess_kurtosis": 1.881,
-   "n_pooled": 913
+   "excess_kurtosis": 1.872,
+   "n_pooled": 924
   },
   "psd_repaired": false,
-  "aligned_months": 58,
+  "aligned_months": 59,
   "top_tail_dependence": [],
-  "note": "A Gaussian copula implies zero tail dependence. Measured joint exceedance rates above zero are the reason the t copula with df=7.19 is used for joint stress."
+  "note": "A Gaussian copula implies zero tail dependence. Measured joint exceedance rates above zero are the reason the t copula with df=7.21 is used for joint stress."
  },
  "cfar": {
   "hindalco": {
    "confidence": 0.95,
    "horizon_months": 3,
-   "cfar_cr": 2650.2,
-   "expected_shortfall_cr": 3526.3,
-   "median_cr": 2.5,
-   "best_5pct_cr": -2608.7,
+   "cfar_cr": 2601.3,
+   "expected_shortfall_cr": 3564.6,
+   "median_cr": -1.3,
+   "best_5pct_cr": -2559.7,
    "cost_base_cr": 236847,
    "inputs_modelled": [
     "coal"
@@ -2974,13 +2974,13 @@
     "retained_cost_share": 0.4,
     "hedge_ratio": 0.0,
     "copula": "student-t",
-    "df": 7.19,
+    "df": 7.21,
     "paths": 12000,
     "psd_repaired": false
    },
    "ebitda_cr": 38097,
-   "cfar_pct_ebitda": 7.0,
-   "statement": "5% chance the input basket costs more than Rs 2,650 crore of EBITDA over 1 months \u2014 7.0% of the year's EBITDA.",
+   "cfar_pct_ebitda": 6.8,
+   "statement": "5% chance the input basket costs more than Rs 2,601 crore of EBITDA over 1 months \u2014 6.8% of the year's EBITDA.",
    "caveat": "Cost-base shares are estimates from segment disclosure and annual-report commentary, not the client's ledger. Confirming them is the first day of the engagement, not a prerequisite for the conversation.",
    "company": "hindalco",
    "name": "Hindalco",
@@ -3013,10 +3013,10 @@
   "hul": {
    "confidence": 0.95,
    "horizon_months": 3,
-   "cfar_cr": 353.0,
-   "expected_shortfall_cr": 479.6,
-   "median_cr": 5.3,
-   "best_5pct_cr": -350.9,
+   "cfar_cr": 359.0,
+   "expected_shortfall_cr": 487.6,
+   "median_cr": -0.4,
+   "best_5pct_cr": -361.2,
    "cost_base_cr": 48715,
    "inputs_modelled": [
     "palm"
@@ -3026,13 +3026,13 @@
     "retained_cost_share": 0.45,
     "hedge_ratio": 0.0,
     "copula": "student-t",
-    "df": 7.19,
+    "df": 7.21,
     "paths": 12000,
     "psd_repaired": false
    },
    "ebitda_cr": 15048,
-   "cfar_pct_ebitda": 2.3,
-   "statement": "5% chance the input basket costs more than Rs 353 crore of EBITDA over 1 months \u2014 2.3% of the year's EBITDA.",
+   "cfar_pct_ebitda": 2.4,
+   "statement": "5% chance the input basket costs more than Rs 359 crore of EBITDA over 1 months \u2014 2.4% of the year's EBITDA.",
    "caveat": "Cost-base shares are estimates from segment disclosure and annual-report commentary, not the client's ledger. Confirming them is the first day of the engagement, not a prerequisite for the conversation.",
    "company": "hul",
    "name": "Hindustan Unilever",
@@ -3062,10 +3062,10 @@
   "jswsteel": {
    "confidence": 0.95,
    "horizon_months": 3,
-   "cfar_cr": 1413.5,
-   "expected_shortfall_cr": 1937.8,
-   "median_cr": -9.5,
-   "best_5pct_cr": -1429.4,
+   "cfar_cr": 1466.3,
+   "expected_shortfall_cr": 2024.9,
+   "median_cr": 10.8,
+   "best_5pct_cr": -1477.4,
    "cost_base_cr": 153422,
    "inputs_modelled": [
     "ironore"
@@ -3075,13 +3075,13 @@
     "retained_cost_share": 0.3,
     "hedge_ratio": 0.0,
     "copula": "student-t",
-    "df": 7.19,
+    "df": 7.21,
     "paths": 12000,
     "psd_repaired": false
    },
    "ebitda_cr": 32048,
-   "cfar_pct_ebitda": 4.4,
-   "statement": "5% chance the input basket costs more than Rs 1,413 crore of EBITDA over 1 months \u2014 4.4% of the year's EBITDA.",
+   "cfar_pct_ebitda": 4.6,
+   "statement": "5% chance the input basket costs more than Rs 1,466 crore of EBITDA over 1 months \u2014 4.6% of the year's EBITDA.",
    "caveat": "Cost-base shares are estimates from segment disclosure and annual-report commentary, not the client's ledger. Confirming them is the first day of the engagement, not a prerequisite for the conversation.",
    "company": "jswsteel",
    "name": "JSW Steel",
@@ -3107,10 +3107,10 @@
   "maruti": {
    "confidence": 0.95,
    "horizon_months": 3,
-   "cfar_cr": 771.9,
-   "expected_shortfall_cr": 1066.4,
-   "median_cr": -8.5,
-   "best_5pct_cr": -775.7,
+   "cfar_cr": 780.3,
+   "expected_shortfall_cr": 1087.6,
+   "median_cr": -7.5,
+   "best_5pct_cr": -795.9,
    "cost_base_cr": 164589,
    "inputs_modelled": [
     "alum",
@@ -3122,13 +3122,13 @@
     "retained_cost_share": 0.5,
     "hedge_ratio": 0.0,
     "copula": "student-t",
-    "df": 7.19,
+    "df": 7.21,
     "paths": 12000,
     "psd_repaired": false
    },
    "ebitda_cr": 23084,
-   "cfar_pct_ebitda": 3.3,
-   "statement": "5% chance the input basket costs more than Rs 772 crore of EBITDA over 1 months \u2014 3.3% of the year's EBITDA.",
+   "cfar_pct_ebitda": 3.4,
+   "statement": "5% chance the input basket costs more than Rs 780 crore of EBITDA over 1 months \u2014 3.4% of the year's EBITDA.",
    "caveat": "Cost-base shares are estimates from segment disclosure and annual-report commentary, not the client's ledger. Confirming them is the first day of the engagement, not a prerequisite for the conversation.",
    "company": "maruti",
    "name": "Maruti Suzuki",
@@ -3161,30 +3161,30 @@
     {
      "input": "alum",
      "weight": 0.05,
-     "cfar_without_cr": 343.8,
-     "contribution_cr": 442.6
+     "cfar_without_cr": 336.4,
+     "contribution_cr": 461.5
     },
     {
      "input": "copper",
      "weight": 0.03,
-     "cfar_without_cr": 574.1,
-     "contribution_cr": 212.3
+     "cfar_without_cr": 593.0,
+     "contribution_cr": 204.9
     },
     {
      "input": "natrub",
      "weight": 0.01,
-     "cfar_without_cr": 716.1,
-     "contribution_cr": 70.3
+     "cfar_without_cr": 722.0,
+     "contribution_cr": 75.9
     }
    ]
   },
   "reliance": {
    "confidence": 0.95,
    "horizon_months": 3,
-   "cfar_cr": 69686.0,
-   "expected_shortfall_cr": 95532.9,
-   "median_cr": 740.1,
-   "best_5pct_cr": -69765.8,
+   "cfar_cr": 68132.8,
+   "expected_shortfall_cr": 92705.4,
+   "median_cr": 346.8,
+   "best_5pct_cr": -68914.7,
    "cost_base_cr": 968008,
    "inputs_modelled": [
     "crude",
@@ -3195,13 +3195,13 @@
     "retained_cost_share": 0.3,
     "hedge_ratio": 0.0,
     "copula": "student-t",
-    "df": 7.19,
+    "df": 7.21,
     "paths": 12000,
     "psd_repaired": false
    },
    "ebitda_cr": 207911,
-   "cfar_pct_ebitda": 33.5,
-   "statement": "5% chance the input basket costs more than Rs 69,686 crore of EBITDA over 1 months \u2014 33.5% of the year's EBITDA.",
+   "cfar_pct_ebitda": 32.8,
+   "statement": "5% chance the input basket costs more than Rs 68,133 crore of EBITDA over 1 months \u2014 32.8% of the year's EBITDA.",
    "caveat": "Cost-base shares are estimates from segment disclosure and annual-report commentary, not the client's ledger. Confirming them is the first day of the engagement, not a prerequisite for the conversation.",
    "company": "reliance",
    "name": "Reliance Industries",
@@ -3224,24 +3224,24 @@
     {
      "input": "crude",
      "weight": 0.5,
-     "cfar_without_cr": 21751.6,
-     "contribution_cr": 45768.5
+     "cfar_without_cr": 21764.0,
+     "contribution_cr": 45779.2
     },
     {
      "input": "natgas",
      "weight": 0.04,
-     "cfar_without_cr": 64305.2,
-     "contribution_cr": 3214.9
+     "cfar_without_cr": 64342.1,
+     "contribution_cr": 3201.1
     }
    ]
   },
   "tatasteel": {
    "confidence": 0.95,
    "horizon_months": 3,
-   "cfar_cr": 2248.8,
-   "expected_shortfall_cr": 3076.8,
-   "median_cr": 7.9,
-   "best_5pct_cr": -2252.5,
+   "cfar_cr": 2271.6,
+   "expected_shortfall_cr": 3075.8,
+   "median_cr": -12.8,
+   "best_5pct_cr": -2219.0,
    "cost_base_cr": 197292,
    "inputs_modelled": [
     "ironore",
@@ -3252,13 +3252,13 @@
     "retained_cost_share": 0.3,
     "hedge_ratio": 0.0,
     "copula": "student-t",
-    "df": 7.19,
+    "df": 7.21,
     "paths": 12000,
     "psd_repaired": false
    },
    "ebitda_cr": 34848,
    "cfar_pct_ebitda": 6.5,
-   "statement": "5% chance the input basket costs more than Rs 2,249 crore of EBITDA over 1 months \u2014 6.5% of the year's EBITDA.",
+   "statement": "5% chance the input basket costs more than Rs 2,272 crore of EBITDA over 1 months \u2014 6.5% of the year's EBITDA.",
    "caveat": "Cost-base shares are estimates from segment disclosure and annual-report commentary, not the client's ledger. Confirming them is the first day of the engagement, not a prerequisite for the conversation.",
    "company": "tatasteel",
    "name": "Tata Steel",
@@ -3285,24 +3285,24 @@
     {
      "input": "natgas",
      "weight": 0.02,
-     "cfar_without_cr": 418.0,
-     "contribution_cr": 1802.0
+     "cfar_without_cr": 425.4,
+     "contribution_cr": 1792.3
     },
     {
      "input": "ironore",
      "weight": 0.05,
-     "cfar_without_cr": 2216.6,
-     "contribution_cr": 3.4
+     "cfar_without_cr": 2217.9,
+     "contribution_cr": -0.2
     }
    ]
   },
   "ultratech": {
    "confidence": 0.95,
    "horizon_months": 3,
-   "cfar_cr": 867.1,
-   "expected_shortfall_cr": 1175.7,
-   "median_cr": 6.6,
-   "best_5pct_cr": -839.9,
+   "cfar_cr": 821.9,
+   "expected_shortfall_cr": 1122.5,
+   "median_cr": 7.0,
+   "best_5pct_cr": -824.3,
    "cost_base_cr": 69786,
    "inputs_modelled": [
     "coal"
@@ -3312,13 +3312,13 @@
     "retained_cost_share": 0.55,
     "hedge_ratio": 0.0,
     "copula": "student-t",
-    "df": 7.19,
+    "df": 7.21,
     "paths": 12000,
     "psd_repaired": false
    },
    "ebitda_cr": 17598,
-   "cfar_pct_ebitda": 4.9,
-   "statement": "5% chance the input basket costs more than Rs 867 crore of EBITDA over 1 months \u2014 4.9% of the year's EBITDA.",
+   "cfar_pct_ebitda": 4.7,
+   "statement": "5% chance the input basket costs more than Rs 822 crore of EBITDA over 1 months \u2014 4.7% of the year's EBITDA.",
    "caveat": "Cost-base shares are estimates from segment disclosure and annual-report commentary, not the client's ledger. Confirming them is the first day of the engagement, not a prerequisite for the conversation.",
    "company": "ultratech",
    "name": "UltraTech Cement",
@@ -3626,16 +3626,16 @@
   "companies_scored": 7,
   "companies_skipped": 68,
   "refused": [
-   "alum: need >= 250 observations for a tail fit, have 60",
-   "coal: need >= 250 observations for a tail fit, have 60",
-   "cocoa: need >= 250 observations for a tail fit, have 60",
-   "coffee: need >= 250 observations for a tail fit, have 60",
-   "copper: need >= 250 observations for a tail fit, have 60",
-   "ironore: need >= 250 observations for a tail fit, have 60",
-   "natrub: need >= 250 observations for a tail fit, have 60",
-   "palm: need >= 250 observations for a tail fit, have 60",
-   "sugar: need >= 250 observations for a tail fit, have 60",
-   "wheat: need >= 250 observations for a tail fit, have 60"
+   "alum: need >= 250 observations for a tail fit, have 61",
+   "coal: need >= 250 observations for a tail fit, have 61",
+   "cocoa: need >= 250 observations for a tail fit, have 61",
+   "coffee: need >= 250 observations for a tail fit, have 61",
+   "copper: need >= 250 observations for a tail fit, have 61",
+   "ironore: need >= 250 observations for a tail fit, have 61",
+   "natrub: need >= 250 observations for a tail fit, have 61",
+   "palm: need >= 250 observations for a tail fit, have 61",
+   "sugar: need >= 250 observations for a tail fit, have 61",
+   "wheat: need >= 250 observations for a tail fit, have 61"
   ],
   "method_notes": [
    "GARCH(1,1) fitted by maximum likelihood (Nelder-Mead) on log returns; stationarity enforced by parameterisation, not by clipping.",
