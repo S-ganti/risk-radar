@@ -1,34 +1,34 @@
 {
- "generated": "2026-12-03T15:42:15+00:00",
+ "generated": "2026-12-04T21:24:37+00:00",
  "spot": {
   "usdinr": {
-   "v": 93.08,
-   "asof": "2026-12-03",
+   "v": 93.09,
+   "asof": "2026-12-04",
    "src": "open.er-api.com"
   },
   "eurinr": {
-   "v": 100.97,
-   "asof": "2026-12-03",
+   "v": 100.73,
+   "asof": "2026-12-04",
    "src": "open.er-api.com"
   },
   "gbpinr": {
-   "v": 121.14,
-   "asof": "2026-12-03",
+   "v": 120.75,
+   "asof": "2026-12-04",
    "src": "open.er-api.com"
   },
   "jpyinr": {
    "v": 0.58,
-   "asof": "2026-12-03",
+   "asof": "2026-12-04",
    "src": "open.er-api.com"
   },
   "chfinr": {
-   "v": 109.63,
-   "asof": "2026-12-03",
+   "v": 109.37,
+   "asof": "2026-12-04",
    "src": "open.er-api.com"
   },
   "gold": {
-   "v": 3763.2,
-   "asof": "2026-12-03",
+   "v": 3784.2,
+   "asof": "2026-12-04",
    "src": "gold-api.com"
   },
   "brent": {
@@ -50,18 +50,18 @@
    "src": "EC official CBAM certificate price via cbamguide.com (manual mark)"
   },
   "gold_inr_10g": {
-   "v": 112617,
-   "asof": "2026-12-03",
+   "v": 113258,
+   "asof": "2026-12-04",
    "src": "derived: XAUUSD x USDINR (MCX feed TODO)"
   }
  },
  "vols": {
   "usdinr": {
    "freq": "D",
-   "monthly": 0.0175,
-   "annual": 0.0607,
-   "pct5y": 90.7,
-   "asof": "2026-12-03",
+   "monthly": 0.017,
+   "annual": 0.0588,
+   "pct5y": 88.6,
+   "asof": "2026-12-04",
    "n": 1358,
    "src": "USD/INR (ECB via frankfurter)",
    "method": "EWMA(0.94) daily"
@@ -70,9 +70,9 @@
    "freq": "D",
    "monthly": 0.1799,
    "annual": 0.6232,
-   "pct5y": 86.6,
+   "pct5y": 86.5,
    "asof": "2026-12-01",
-   "n": 1338,
+   "n": 1337,
    "src": "Brent (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -82,7 +82,7 @@
    "annual": 0.5392,
    "pct5y": 83.8,
    "asof": "2026-12-01",
-   "n": 1321,
+   "n": 1320,
    "src": "WTI (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -90,19 +90,19 @@
    "freq": "D",
    "monthly": 0.1855,
    "annual": 0.6426,
-   "pct5y": 8.6,
+   "pct5y": 8.4,
    "asof": "2026-12-01",
-   "n": 1321,
+   "n": 1320,
    "src": "Henry Hub (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
   "gold": {
    "freq": "D",
-   "monthly": 0.0896,
-   "annual": 0.3102,
-   "pct5y": 94.3,
-   "asof": "2026-12-03",
-   "n": 1280,
+   "monthly": 0.0864,
+   "annual": 0.2993,
+   "pct5y": 93.5,
+   "asof": "2026-12-04",
+   "n": 1281,
    "src": "COMEX gold front month (Yahoo)",
    "method": "EWMA(0.94) daily"
   },
@@ -208,11 +208,11 @@
   }
  },
  "moves": {
-  "usdinr": -1.6,
+  "usdinr": -1.0,
   "crude": -8.18,
   "wti": -13.33,
   "natgas": 23.62,
-  "gold": -8.03,
+  "gold": -6.52,
   "copper": 0.24,
   "alum": -6.61,
   "wheat": -11.89,
@@ -299,7 +299,7 @@
   "gold|natrub": 0.04,
   "gold|palm": 0.21,
   "gold|sugar": -0.15,
-  "gold|usdinr": -0.21,
+  "gold|usdinr": -0.2,
   "gold|wheat": 0.05,
   "gold|wti": -0.1,
   "ironore|natgas": -0.06,
@@ -332,23 +332,23 @@
   "wheat|wti": 0.18
  },
  "inr": {
-  "mom20": -1.6,
-  "mom60": -2.59
+  "mom20": -1.0,
+  "mom60": -2.7
  },
  "breadth": 53.3,
  "regime": {
   "label": "elevated",
-  "score": 45.7,
+  "score": 45.3,
   "components": {
-   "avg_vol_pct5y": 70.0,
+   "avg_vol_pct5y": 69.2,
    "inr_mom20_component": 0,
    "breadth": 53.3
   }
  },
  "velocity": {
   "oil": 55,
-  "gold": 54,
-  "usdinr": 40
+  "gold": 43,
+  "usdinr": 25
  },
  "history": {
   "dates": [
@@ -488,10 +488,12 @@
    "2026-11-29",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "scores": {
    "cbam": [
+    71,
     71,
     71,
     71,
@@ -767,9 +769,11 @@
     69,
     69,
     69,
+    69,
     69
    ],
    "coal": [
+    58,
     58,
     58,
     58,
@@ -1045,7 +1049,8 @@
     58,
     60,
     63,
-    61
+    61,
+    58
    ],
    "oil": [
     69,
@@ -1184,9 +1189,11 @@
     75,
     75,
     75,
+    66,
     66
    ],
    "rates": [
+    56,
     56,
     56,
     56,
@@ -1462,6 +1469,7 @@
     86,
     86,
     86,
+    86,
     86
    ],
    "usdinr": [
@@ -1601,7 +1609,8 @@
     73,
     77,
     75,
-    71
+    71,
+    68
    ]
   }
  },
