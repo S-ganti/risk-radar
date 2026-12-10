@@ -1,39 +1,39 @@
 {
- "generated": "2026-12-08T23:57:35+00:00",
+ "generated": "2026-12-10T03:58:55+00:00",
  "spot": {
   "usdinr": {
-   "v": 92.82,
-   "asof": "2026-12-08",
+   "v": 92.64,
+   "asof": "2026-12-10",
    "src": "open.er-api.com"
   },
   "eurinr": {
-   "v": 100.86,
-   "asof": "2026-12-08",
+   "v": 100.8,
+   "asof": "2026-12-10",
    "src": "open.er-api.com"
   },
   "gbpinr": {
-   "v": 120.61,
-   "asof": "2026-12-08",
+   "v": 120.83,
+   "asof": "2026-12-10",
    "src": "open.er-api.com"
   },
   "jpyinr": {
-   "v": 0.58,
-   "asof": "2026-12-08",
+   "v": 0.57,
+   "asof": "2026-12-10",
    "src": "open.er-api.com"
   },
   "chfinr": {
-   "v": 108.89,
-   "asof": "2026-12-08",
+   "v": 108.44,
+   "asof": "2026-12-10",
    "src": "open.er-api.com"
   },
   "gold": {
-   "v": 3755.2,
-   "asof": "2026-12-08",
+   "v": 3778.7,
+   "asof": "2026-12-10",
    "src": "gold-api.com"
   },
   "brent": {
-   "v": 98.28,
-   "asof": "2026-12-01",
+   "v": 101.36,
+   "asof": "2026-12-08",
    "src": "Brent (EIA via FRED)"
   },
   "eua": {
@@ -50,59 +50,59 @@
    "src": "EC official CBAM certificate price via cbamguide.com (manual mark)"
   },
   "gold_inr_10g": {
-   "v": 112064,
-   "asof": "2026-12-08",
+   "v": 112546,
+   "asof": "2026-12-10",
    "src": "derived: XAUUSD x USDINR (MCX feed TODO)"
   }
  },
  "vols": {
   "usdinr": {
    "freq": "D",
-   "monthly": 0.0164,
-   "annual": 0.0568,
-   "pct5y": 85.8,
-   "asof": "2026-12-08",
+   "monthly": 0.0159,
+   "annual": 0.0551,
+   "pct5y": 83.5,
+   "asof": "2026-12-09",
    "n": 1357,
    "src": "USD/INR (ECB via frankfurter)",
    "method": "EWMA(0.94) daily"
   },
   "crude": {
    "freq": "D",
-   "monthly": 0.1799,
-   "annual": 0.6232,
-   "pct5y": 86.5,
-   "asof": "2026-12-01",
-   "n": 1334,
+   "monthly": 0.1779,
+   "annual": 0.6164,
+   "pct5y": 85.6,
+   "asof": "2026-12-08",
+   "n": 1338,
    "src": "Brent (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
   "wti": {
    "freq": "D",
-   "monthly": 0.1557,
-   "annual": 0.5392,
-   "pct5y": 83.8,
-   "asof": "2026-12-01",
-   "n": 1317,
+   "monthly": 0.1392,
+   "annual": 0.4821,
+   "pct5y": 78.7,
+   "asof": "2026-12-08",
+   "n": 1321,
    "src": "WTI (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
   "natgas": {
    "freq": "D",
-   "monthly": 0.1855,
-   "annual": 0.6426,
-   "pct5y": 8.4,
-   "asof": "2026-12-01",
-   "n": 1317,
+   "monthly": 0.3094,
+   "annual": 1.0718,
+   "pct5y": 58.2,
+   "asof": "2026-12-08",
+   "n": 1321,
    "src": "Henry Hub (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
   "gold": {
    "freq": "D",
-   "monthly": 0.0806,
-   "annual": 0.2793,
-   "pct5y": 90.4,
-   "asof": "2026-12-08",
-   "n": 1283,
+   "monthly": 0.0759,
+   "annual": 0.2628,
+   "pct5y": 87.9,
+   "asof": "2026-12-10",
+   "n": 1285,
    "src": "COMEX gold front month (Yahoo)",
    "method": "EWMA(0.94) daily"
   },
@@ -208,11 +208,11 @@
   }
  },
  "moves": {
-  "usdinr": -1.48,
-  "crude": -8.18,
-  "wti": -13.33,
-  "natgas": 23.62,
-  "gold": -6.24,
+  "usdinr": -1.27,
+  "crude": 12.42,
+  "wti": -6.85,
+  "natgas": 6.92,
+  "gold": -2.0,
   "copper": 0.24,
   "alum": -6.61,
   "wheat": -11.89,
@@ -332,23 +332,23 @@
   "wheat|wti": 0.18
  },
  "inr": {
-  "mom20": -1.48,
-  "mom60": -3.56
+  "mom20": -1.27,
+  "mom60": -3.61
  },
- "breadth": 53.3,
+ "breadth": 46.7,
  "regime": {
-  "label": "normal",
-  "score": 44.5,
+  "label": "elevated",
+  "score": 48.7,
   "components": {
-   "avg_vol_pct5y": 67.8,
+   "avg_vol_pct5y": 78.8,
    "inr_mom20_component": 0,
-   "breadth": 53.3
+   "breadth": 46.7
   }
  },
  "velocity": {
-  "oil": 55,
-  "gold": 42,
-  "usdinr": 37
+  "oil": 83,
+  "gold": 13,
+  "usdinr": 32
  },
  "history": {
   "dates": [
@@ -492,10 +492,12 @@
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-10"
   ],
   "scores": {
    "cbam": [
+    71,
     71,
     71,
     71,
@@ -779,9 +781,11 @@
     69,
     69,
     69,
+    69,
     69
    ],
    "coal": [
+    58,
     58,
     58,
     58,
@@ -1065,7 +1069,8 @@
     58,
     59,
     59,
-    57
+    57,
+    52
    ],
    "oil": [
     69,
@@ -1208,9 +1213,11 @@
     66,
     66,
     66,
-    66
+    66,
+    72
    ],
    "rates": [
+    56,
     56,
     56,
     56,
@@ -1494,6 +1501,7 @@
     86,
     86,
     86,
+    86,
     86
    ],
    "usdinr": [
@@ -1637,6 +1645,7 @@
     68,
     68,
     68,
+    70,
     70
    ]
   }
