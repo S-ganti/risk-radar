@@ -1,34 +1,34 @@
 {
- "generated": "2026-12-13T05:08:15+00:00",
+ "generated": "2026-12-14T04:15:26+00:00",
  "spot": {
   "usdinr": {
    "v": 92.55,
-   "asof": "2026-12-13",
+   "asof": "2026-12-14",
    "src": "open.er-api.com"
   },
   "eurinr": {
-   "v": 99.9,
-   "asof": "2026-12-13",
+   "v": 99.85,
+   "asof": "2026-12-14",
    "src": "open.er-api.com"
   },
   "gbpinr": {
-   "v": 119.61,
-   "asof": "2026-12-13",
+   "v": 119.58,
+   "asof": "2026-12-14",
    "src": "open.er-api.com"
   },
   "jpyinr": {
    "v": 0.57,
-   "asof": "2026-12-13",
+   "asof": "2026-12-14",
    "src": "open.er-api.com"
   },
   "chfinr": {
-   "v": 107.33,
-   "asof": "2026-12-13",
+   "v": 107.32,
+   "asof": "2026-12-14",
    "src": "open.er-api.com"
   },
   "gold": {
-   "v": 3731.4,
-   "asof": "2026-12-13",
+   "v": 3704.9,
+   "asof": "2026-12-14",
    "src": "gold-api.com"
   },
   "brent": {
@@ -50,8 +50,8 @@
    "src": "EC official CBAM certificate price via cbamguide.com (manual mark)"
   },
   "gold_inr_10g": {
-   "v": 111030,
-   "asof": "2026-12-13",
+   "v": 110241,
+   "asof": "2026-12-14",
    "src": "derived: XAUUSD x USDINR (MCX feed TODO)"
   }
  },
@@ -62,7 +62,7 @@
    "annual": 0.0551,
    "pct5y": 83.6,
    "asof": "2026-12-11",
-   "n": 1356,
+   "n": 1355,
    "src": "USD/INR (ECB via frankfurter)",
    "method": "EWMA(0.94) daily"
   },
@@ -72,7 +72,7 @@
    "annual": 0.6164,
    "pct5y": 85.5,
    "asof": "2026-12-08",
-   "n": 1335,
+   "n": 1334,
    "src": "Brent (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -80,9 +80,9 @@
    "freq": "D",
    "monthly": 0.1392,
    "annual": 0.4821,
-   "pct5y": 78.7,
+   "pct5y": 78.6,
    "asof": "2026-12-08",
-   "n": 1318,
+   "n": 1317,
    "src": "WTI (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -92,17 +92,17 @@
    "annual": 1.0718,
    "pct5y": 58.1,
    "asof": "2026-12-08",
-   "n": 1318,
+   "n": 1317,
    "src": "Henry Hub (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
   "gold": {
    "freq": "D",
-   "monthly": 0.0753,
-   "annual": 0.2608,
-   "pct5y": 87.6,
-   "asof": "2026-12-11",
-   "n": 1286,
+   "monthly": 0.0732,
+   "annual": 0.2535,
+   "pct5y": 85.9,
+   "asof": "2026-12-14",
+   "n": 1287,
    "src": "COMEX gold front month (Yahoo)",
    "method": "EWMA(0.94) daily"
   },
@@ -212,7 +212,7 @@
   "crude": 12.42,
   "wti": -6.85,
   "natgas": 6.92,
-  "gold": -3.67,
+  "gold": -3.27,
   "copper": 0.24,
   "alum": -6.61,
   "wheat": -11.89,
@@ -338,16 +338,16 @@
  "breadth": 46.7,
  "regime": {
   "label": "elevated",
-  "score": 48.7,
+  "score": 48.5,
   "components": {
-   "avg_vol_pct5y": 78.7,
+   "avg_vol_pct5y": 78.3,
    "inr_mom20_component": 0,
    "breadth": 46.7
   }
  },
  "velocity": {
   "oil": 83,
-  "gold": 24,
+  "gold": 22,
   "usdinr": 48
  },
  "history": {
@@ -496,10 +496,12 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14"
   ],
   "scores": {
    "cbam": [
+    71,
     71,
     71,
     71,
@@ -791,9 +793,11 @@
     69,
     69,
     69,
+    69,
     69
    ],
    "coal": [
+    58,
     58,
     58,
     58,
@@ -1085,7 +1089,8 @@
     52,
     57,
     55,
-    55
+    55,
+    54
    ],
    "oil": [
     69,
@@ -1232,9 +1237,11 @@
     72,
     72,
     72,
+    72,
     72
    ],
    "rates": [
+    56,
     56,
     56,
     56,
@@ -1526,6 +1533,7 @@
     86,
     86,
     86,
+    86,
     86
    ],
    "usdinr": [
@@ -1672,6 +1680,7 @@
     70,
     70,
     70,
+    73,
     73,
     73
    ]
