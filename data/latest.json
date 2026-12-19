@@ -1,34 +1,34 @@
 {
- "generated": "2026-12-18T18:02:09+00:00",
+ "generated": "2026-12-19T17:34:40+00:00",
  "spot": {
   "usdinr": {
-   "v": 92.39,
-   "asof": "2026-12-18",
+   "v": 92.47,
+   "asof": "2026-12-19",
    "src": "open.er-api.com"
   },
   "eurinr": {
-   "v": 98.99,
-   "asof": "2026-12-18",
+   "v": 98.87,
+   "asof": "2026-12-19",
    "src": "open.er-api.com"
   },
   "gbpinr": {
-   "v": 118.07,
-   "asof": "2026-12-18",
+   "v": 118.16,
+   "asof": "2026-12-19",
    "src": "open.er-api.com"
   },
   "jpyinr": {
    "v": 0.57,
-   "asof": "2026-12-18",
+   "asof": "2026-12-19",
    "src": "open.er-api.com"
   },
   "chfinr": {
-   "v": 106.42,
-   "asof": "2026-12-18",
+   "v": 106.44,
+   "asof": "2026-12-19",
    "src": "open.er-api.com"
   },
   "gold": {
-   "v": 3655.9,
-   "asof": "2026-12-18",
+   "v": 3657.8,
+   "asof": "2026-12-19",
    "src": "gold-api.com"
   },
   "brent": {
@@ -50,8 +50,8 @@
    "src": "EC official CBAM certificate price via cbamguide.com (manual mark)"
   },
   "gold_inr_10g": {
-   "v": 108595,
-   "asof": "2026-12-18",
+   "v": 108746,
+   "asof": "2026-12-19",
    "src": "derived: XAUUSD x USDINR (MCX feed TODO)"
   }
  },
@@ -62,7 +62,7 @@
    "annual": 0.0494,
    "pct5y": 74.6,
    "asof": "2026-12-18",
-   "n": 1358,
+   "n": 1357,
    "src": "USD/INR (ECB via frankfurter)",
    "method": "EWMA(0.94) daily"
   },
@@ -72,7 +72,7 @@
    "annual": 0.6533,
    "pct5y": 88.3,
    "asof": "2026-12-15",
-   "n": 1338,
+   "n": 1337,
    "src": "Brent (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -80,9 +80,9 @@
    "freq": "D",
    "monthly": 0.1359,
    "annual": 0.4708,
-   "pct5y": 77.5,
+   "pct5y": 77.4,
    "asof": "2026-12-15",
-   "n": 1320,
+   "n": 1319,
    "src": "WTI (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -90,16 +90,16 @@
    "freq": "D",
    "monthly": 0.2973,
    "annual": 1.0299,
-   "pct5y": 54.4,
+   "pct5y": 54.3,
    "asof": "2026-12-15",
-   "n": 1320,
+   "n": 1319,
    "src": "Henry Hub (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
   "gold": {
    "freq": "D",
-   "monthly": 0.0806,
-   "annual": 0.2791,
+   "monthly": 0.0803,
+   "annual": 0.2782,
    "pct5y": 90.2,
    "asof": "2026-12-18",
    "n": 1291,
@@ -110,9 +110,9 @@
    "freq": "M",
    "monthly": 0.0441,
    "annual": 0.1529,
-   "pct5y": 63.0,
+   "pct5y": 65.4,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Copper (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
@@ -120,9 +120,9 @@
    "freq": "M",
    "monthly": 0.0477,
    "annual": 0.1652,
-   "pct5y": 66.7,
+   "pct5y": 69.2,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Aluminum (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
@@ -130,9 +130,9 @@
    "freq": "M",
    "monthly": 0.0707,
    "annual": 0.2449,
-   "pct5y": 92.6,
+   "pct5y": 96.2,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Wheat (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
@@ -142,7 +142,7 @@
    "annual": 0.2441,
    "pct5y": 100.0,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Sugar (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
@@ -152,7 +152,7 @@
    "annual": 0.2578,
    "pct5y": 100.0,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Coffee (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
@@ -160,9 +160,9 @@
    "freq": "M",
    "monthly": 0.1509,
    "annual": 0.5228,
-   "pct5y": 88.9,
+   "pct5y": 88.5,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Cocoa (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
@@ -170,9 +170,9 @@
    "freq": "M",
    "monthly": 0.0489,
    "annual": 0.1695,
-   "pct5y": 3.7,
+   "pct5y": 3.8,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Iron ore (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
@@ -180,9 +180,9 @@
    "freq": "M",
    "monthly": 0.0609,
    "annual": 0.2108,
-   "pct5y": 3.7,
+   "pct5y": 3.8,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Australian thermal coal (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
@@ -190,9 +190,9 @@
    "freq": "M",
    "monthly": 0.0504,
    "annual": 0.1748,
-   "pct5y": 18.5,
+   "pct5y": 19.2,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Palm oil (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
@@ -200,9 +200,9 @@
    "freq": "M",
    "monthly": 0.0703,
    "annual": 0.2436,
-   "pct5y": 59.3,
+   "pct5y": 61.5,
    "asof": "2026-11-01",
-   "n": 62,
+   "n": 61,
    "src": "Rubber (IMF PCPS via FRED)",
    "method": "rolling 36m std of monthly returns"
   }
@@ -212,7 +212,7 @@
   "crude": -10.34,
   "wti": -12.9,
   "natgas": 2.81,
-  "gold": 4.51,
+  "gold": 4.62,
   "copper": -9.65,
   "alum": 1.01,
   "wheat": -9.72,
@@ -285,7 +285,7 @@
   "copper|usdinr": -0.02,
   "copper|wheat": 0.38,
   "copper|wti": 0.11,
-  "crude|gold": -0.16,
+  "crude|gold": -0.17,
   "crude|ironore": 0.19,
   "crude|natgas": 0.01,
   "crude|natrub": 0.17,
@@ -340,14 +340,14 @@
   "label": "elevated",
   "score": 49.1,
   "components": {
-   "avg_vol_pct5y": 76.9,
+   "avg_vol_pct5y": 76.8,
    "inr_mom20_component": 0,
    "breadth": 53.3
   }
  },
  "velocity": {
   "oil": 69,
-  "gold": 30,
+  "gold": 31,
   "usdinr": 10
  },
  "history": {
@@ -501,10 +501,12 @@
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-19"
   ],
   "scores": {
    "cbam": [
+    71,
     71,
     71,
     71,
@@ -806,9 +808,11 @@
     69,
     69,
     69,
+    69,
     69
    ],
    "coal": [
+    58,
     58,
     58,
     58,
@@ -1110,6 +1114,7 @@
     55,
     51,
     51,
+    56,
     56
    ],
    "oil": [
@@ -1262,9 +1267,11 @@
     72,
     72,
     69,
+    69,
     69
    ],
    "rates": [
+    56,
     56,
     56,
     56,
@@ -1566,6 +1573,7 @@
     86,
     86,
     86,
+    86,
     86
    ],
    "usdinr": [
@@ -1718,11 +1726,68 @@
     72,
     71,
     68,
+    65,
     65
    ]
   }
  },
- "degraded_sources": [],
+ "degraded_sources": [
+  {
+   "series": "crude",
+   "source": "Brent (EIA via FRED)",
+   "using_persisted_to": "2026-12-15"
+  },
+  {
+   "series": "copper",
+   "source": "Copper (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  },
+  {
+   "series": "alum",
+   "source": "Aluminum (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  },
+  {
+   "series": "wheat",
+   "source": "Wheat (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  },
+  {
+   "series": "sugar",
+   "source": "Sugar (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  },
+  {
+   "series": "coffee",
+   "source": "Coffee (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  },
+  {
+   "series": "cocoa",
+   "source": "Cocoa (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  },
+  {
+   "series": "ironore",
+   "source": "Iron ore (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  },
+  {
+   "series": "coal",
+   "source": "Australian thermal coal (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  },
+  {
+   "series": "palm",
+   "source": "Palm oil (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  },
+  {
+   "series": "natrub",
+   "source": "Rubber (IMF PCPS via FRED)",
+   "using_persisted_to": "2026-11-01"
+  }
+ ],
  "notes": [
   "Daily series (Brent, WTI, Henry Hub, COMEX gold, USDINR): EWMA vol lambda=0.94; monthly = daily*sqrt(21).",
   "Monthly series (IMF PCPS): rolling 36-month std of monthly log returns.",
