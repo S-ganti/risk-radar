@@ -1,34 +1,34 @@
 {
- "generated": "2026-12-19T17:34:40+00:00",
+ "generated": "2026-12-20T17:44:12+00:00",
  "spot": {
   "usdinr": {
-   "v": 92.47,
-   "asof": "2026-12-19",
+   "v": 92.67,
+   "asof": "2026-12-20",
    "src": "open.er-api.com"
   },
   "eurinr": {
-   "v": 98.87,
-   "asof": "2026-12-19",
+   "v": 99.05,
+   "asof": "2026-12-20",
    "src": "open.er-api.com"
   },
   "gbpinr": {
-   "v": 118.16,
-   "asof": "2026-12-19",
+   "v": 118.4,
+   "asof": "2026-12-20",
    "src": "open.er-api.com"
   },
   "jpyinr": {
    "v": 0.57,
-   "asof": "2026-12-19",
+   "asof": "2026-12-20",
    "src": "open.er-api.com"
   },
   "chfinr": {
-   "v": 106.44,
-   "asof": "2026-12-19",
+   "v": 106.66,
+   "asof": "2026-12-20",
    "src": "open.er-api.com"
   },
   "gold": {
    "v": 3657.8,
-   "asof": "2026-12-19",
+   "asof": "2026-12-20",
    "src": "gold-api.com"
   },
   "brent": {
@@ -50,8 +50,8 @@
    "src": "EC official CBAM certificate price via cbamguide.com (manual mark)"
   },
   "gold_inr_10g": {
-   "v": 108746,
-   "asof": "2026-12-19",
+   "v": 108981,
+   "asof": "2026-12-20",
    "src": "derived: XAUUSD x USDINR (MCX feed TODO)"
   }
  },
@@ -62,7 +62,7 @@
    "annual": 0.0494,
    "pct5y": 74.6,
    "asof": "2026-12-18",
-   "n": 1357,
+   "n": 1356,
    "src": "USD/INR (ECB via frankfurter)",
    "method": "EWMA(0.94) daily"
   },
@@ -72,7 +72,7 @@
    "annual": 0.6533,
    "pct5y": 88.3,
    "asof": "2026-12-15",
-   "n": 1337,
+   "n": 1336,
    "src": "Brent (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -82,7 +82,7 @@
    "annual": 0.4708,
    "pct5y": 77.4,
    "asof": "2026-12-15",
-   "n": 1319,
+   "n": 1318,
    "src": "WTI (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -92,7 +92,7 @@
    "annual": 1.0299,
    "pct5y": 54.3,
    "asof": "2026-12-15",
-   "n": 1319,
+   "n": 1318,
    "src": "Henry Hub (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -502,10 +502,12 @@
    "2026-12-16",
    "2026-12-17",
    "2026-12-18",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "scores": {
    "cbam": [
+    71,
     71,
     71,
     71,
@@ -809,9 +811,11 @@
     69,
     69,
     69,
+    69,
     69
    ],
    "coal": [
+    58,
     58,
     58,
     58,
@@ -1115,6 +1119,7 @@
     51,
     51,
     56,
+    56,
     56
    ],
    "oil": [
@@ -1268,9 +1273,11 @@
     72,
     69,
     69,
+    69,
     69
    ],
    "rates": [
+    56,
     56,
     56,
     56,
@@ -1574,6 +1581,7 @@
     86,
     86,
     86,
+    86,
     86
    ],
    "usdinr": [
@@ -1727,6 +1735,7 @@
     71,
     68,
     65,
+    65,
     65
    ]
   }
@@ -1735,6 +1744,16 @@
   {
    "series": "crude",
    "source": "Brent (EIA via FRED)",
+   "using_persisted_to": "2026-12-15"
+  },
+  {
+   "series": "wti",
+   "source": "WTI (EIA via FRED)",
+   "using_persisted_to": "2026-12-15"
+  },
+  {
+   "series": "natgas",
+   "source": "Henry Hub (EIA via FRED)",
    "using_persisted_to": "2026-12-15"
   },
   {
