@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T09:02:05.997967+00:00",
+  "generated": "2026-12-22T16:53:15.890714+00:00",
   "mode": "public_snapshot",
   "note": "Public quotes can be delayed. Futures are benchmarks, not physical spot prices. Refresh time is not quote time.",
   "quotes": [
@@ -12,9 +12,9 @@
       "unit": "INR/share",
       "symbol": "RELIANCE.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1224.9,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1235.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Reliance Industries Limited",
       "exchange": "NSI",
@@ -22,13 +22,13 @@
       "source_url": "https://finance.yahoo.com/quote/RELIANCE.NS",
       "status": "delayed_or_eod",
       "previous_close": 1235.5,
-      "change_pct": -0.8579522460542166,
-      "regularMarketVolume": 6207206,
+      "change_pct": -0.040469445568591667,
+      "regularMarketVolume": 9039144,
       "regularMarketDayHigh": 1237.5,
       "regularMarketDayLow": 1219.2,
       "fiftyTwoWeekHigh": 1611.8,
       "fiftyTwoWeekLow": 1152.2,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:tcs",
@@ -38,9 +38,9 @@
       "unit": "INR/share",
       "symbol": "TCS.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2513.6,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2533.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Tata Consultancy Services Limited",
       "exchange": "NSI",
@@ -48,13 +48,13 @@
       "source_url": "https://finance.yahoo.com/quote/TCS.NS",
       "status": "delayed_or_eod",
       "previous_close": 2513.7,
-      "change_pct": -0.003978199466914134,
-      "regularMarketVolume": 1376043,
+      "change_pct": 0.7677924971158046,
+      "regularMarketVolume": 1953017,
       "regularMarketDayHigh": 2552.8,
       "regularMarketDayLow": 2489.6,
       "fiftyTwoWeekHigh": 3350.0,
       "fiftyTwoWeekLow": 1976.8,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:hdfcbank",
@@ -64,9 +64,9 @@
       "unit": "INR/share",
       "symbol": "HDFCBANK.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 865.35,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 864.7,
+      "asof": "2026-12-22T10:09:27+00:00",
       "currency": "INR",
       "provider_name": "HDFC Bank Limited",
       "exchange": "NSI",
@@ -74,13 +74,13 @@
       "source_url": "https://finance.yahoo.com/quote/HDFCBANK.NS",
       "status": "delayed_or_eod",
       "previous_close": 868.45,
-      "change_pct": -0.3569577983764227,
-      "regularMarketVolume": 17090092,
+      "change_pct": -0.4318037883585646,
+      "regularMarketVolume": 21762937,
       "regularMarketDayHigh": 873.15,
       "regularMarketDayLow": 858.4,
       "fiftyTwoWeekHigh": 1006.4,
       "fiftyTwoWeekLow": 669.2,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:bhartiairtel",
@@ -90,9 +90,9 @@
       "unit": "INR/share",
       "symbol": "BHARTIARTL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1979.0,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1990.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Bharti Airtel Limited",
       "exchange": "NSI",
@@ -100,13 +100,13 @@
       "source_url": "https://finance.yahoo.com/quote/BHARTIARTL.NS",
       "status": "delayed_or_eod",
       "previous_close": 2016.9,
-      "change_pct": -1.879121423967478,
-      "regularMarketVolume": 5873471,
+      "change_pct": -1.3337299816550185,
+      "regularMarketVolume": 7533748,
       "regularMarketDayHigh": 2022.9,
       "regularMarketDayLow": 1966.9,
       "fiftyTwoWeekHigh": 2172.9,
       "fiftyTwoWeekLow": 1726.3,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:icicibank",
@@ -116,9 +116,9 @@
       "unit": "INR/share",
       "symbol": "ICICIBANK.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1625.0,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1620.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "ICICI Bank Limited",
       "exchange": "NSI",
@@ -126,13 +126,13 @@
       "source_url": "https://finance.yahoo.com/quote/ICICIBANK.NS",
       "status": "delayed_or_eod",
       "previous_close": 1624.4,
-      "change_pct": 0.036936715094793016,
-      "regularMarketVolume": 5785444,
+      "change_pct": -0.27086924402857093,
+      "regularMarketVolume": 10034704,
       "regularMarketDayHigh": 1635.3,
       "regularMarketDayLow": 1612.2,
       "fiftyTwoWeekHigh": 1685.1,
       "fiftyTwoWeekLow": 1187.6,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:sbi",
@@ -142,9 +142,9 @@
       "unit": "INR/share",
       "symbol": "SBIN.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1078.5,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1086.2,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "State Bank of India",
       "exchange": "NSI",
@@ -152,13 +152,13 @@
       "source_url": "https://finance.yahoo.com/quote/SBIN.NS",
       "status": "delayed_or_eod",
       "previous_close": 1083.0,
-      "change_pct": -0.41551246537395725,
-      "regularMarketVolume": 9232848,
-      "regularMarketDayHigh": 1084.2,
+      "change_pct": 0.2954755309326096,
+      "regularMarketVolume": 11883244,
+      "regularMarketDayHigh": 1086.2,
       "regularMarketDayLow": 1061.9,
       "fiftyTwoWeekHigh": 1234.7,
       "fiftyTwoWeekLow": 933.9,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:infosys",
@@ -168,9 +168,9 @@
       "unit": "INR/share",
       "symbol": "INFY.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1109.3,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1118.1,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Infosys Limited",
       "exchange": "NSI",
@@ -178,13 +178,13 @@
       "source_url": "https://finance.yahoo.com/quote/INFY.NS",
       "status": "delayed_or_eod",
       "previous_close": 1115.0,
-      "change_pct": -0.5112107623318374,
-      "regularMarketVolume": 5588238,
+      "change_pct": 0.278026905829587,
+      "regularMarketVolume": 7546780,
       "regularMarketDayHigh": 1132.9,
       "regularMarketDayLow": 1099.4,
       "fiftyTwoWeekHigh": 1728.0,
       "fiftyTwoWeekLow": 980.4,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:hul",
@@ -194,9 +194,9 @@
       "unit": "INR/share",
       "symbol": "HINDUNILVR.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2139.7,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2152.5,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Hindustan Unilever Limited",
       "exchange": "NSI",
@@ -204,13 +204,13 @@
       "source_url": "https://finance.yahoo.com/quote/HINDUNILVR.NS",
       "status": "delayed_or_eod",
       "previous_close": 2175.3,
-      "change_pct": -1.6365558773502653,
-      "regularMarketVolume": 397885,
+      "change_pct": -1.0481312922355657,
+      "regularMarketVolume": 598991,
       "regularMarketDayHigh": 2171.2,
       "regularMarketDayLow": 2134.2,
       "fiftyTwoWeekHigh": 2479.6,
       "fiftyTwoWeekLow": 1758.2,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:itc",
@@ -220,9 +220,9 @@
       "unit": "INR/share",
       "symbol": "ITC.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 300.95,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 301.9,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "ITC Limited",
       "exchange": "NSI",
@@ -230,13 +230,13 @@
       "source_url": "https://finance.yahoo.com/quote/ITC.NS",
       "status": "delayed_or_eod",
       "previous_close": 301.0,
-      "change_pct": -0.016611295681068228,
-      "regularMarketVolume": 6013495,
+      "change_pct": 0.2990033222591393,
+      "regularMarketVolume": 7816655,
       "regularMarketDayHigh": 302.85,
       "regularMarketDayLow": 298.7,
       "fiftyTwoWeekHigh": 409.5,
       "fiftyTwoWeekLow": 252.8,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:lic",
@@ -246,9 +246,9 @@
       "unit": "INR/share",
       "symbol": "LICI.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 406.65,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 410.5,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Life Insurance Corporation of India",
       "exchange": "NSI",
@@ -256,13 +256,13 @@
       "source_url": "https://finance.yahoo.com/quote/LICI.NS",
       "status": "delayed_or_eod",
       "previous_close": 407.0,
-      "change_pct": -0.0859950859950942,
-      "regularMarketVolume": 2910920,
-      "regularMarketDayHigh": 410.2,
+      "change_pct": 0.8599508599508532,
+      "regularMarketVolume": 4367089,
+      "regularMarketDayHigh": 410.5,
       "regularMarketDayLow": 404.5,
       "fiftyTwoWeekHigh": 454.0,
       "fiftyTwoWeekLow": 360.75,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:bajajfinance",
@@ -272,9 +272,9 @@
       "unit": "INR/share",
       "symbol": "BAJFINANCE.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1071.0,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1067.7,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Bajaj Finance Limited",
       "exchange": "NSI",
@@ -282,13 +282,13 @@
       "source_url": "https://finance.yahoo.com/quote/BAJFINANCE.NS",
       "status": "delayed_or_eod",
       "previous_close": 1085.0,
-      "change_pct": -1.2903225806451646,
-      "regularMarketVolume": 2797746,
+      "change_pct": -1.5944700460829409,
+      "regularMarketVolume": 3979660,
       "regularMarketDayHigh": 1087.5,
       "regularMarketDayLow": 1057.6,
       "fiftyTwoWeekHigh": 1176.4,
       "fiftyTwoWeekLow": 787.9,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:bajajfinserv",
@@ -298,9 +298,9 @@
       "unit": "INR/share",
       "symbol": "BAJAJFINSV.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1816.5,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1817.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Bajaj Finserv Ltd.",
       "exchange": "NSI",
@@ -308,13 +308,13 @@
       "source_url": "https://finance.yahoo.com/quote/BAJAJFINSV.NS",
       "status": "delayed_or_eod",
       "previous_close": 1835.0,
-      "change_pct": -1.0081743869209792,
-      "regularMarketVolume": 428230,
+      "change_pct": -0.9809264305177146,
+      "regularMarketVolume": 588468,
       "regularMarketDayHigh": 1836.7,
       "regularMarketDayLow": 1805.3,
       "fiftyTwoWeekHigh": 2118.5,
       "fiftyTwoWeekLow": 1597.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:lt",
@@ -324,9 +324,9 @@
       "unit": "INR/share",
       "symbol": "LT.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 4259.9,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 4259.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Larsen & Toubro Limited",
       "exchange": "NSI",
@@ -334,13 +334,13 @@
       "source_url": "https://finance.yahoo.com/quote/LT.NS",
       "status": "delayed_or_eod",
       "previous_close": 4290.0,
-      "change_pct": -0.7016317016317108,
-      "regularMarketVolume": 1187367,
+      "change_pct": -0.7226107226107281,
+      "regularMarketVolume": 1582212,
       "regularMarketDayHigh": 4306.3,
       "regularMarketDayLow": 4232.0,
       "fiftyTwoWeekHigh": 4440.0,
       "fiftyTwoWeekLow": 3288.1,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:hcltech",
@@ -350,9 +350,9 @@
       "unit": "INR/share",
       "symbol": "HCLTECH.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1430.1,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1443.1,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "HCL Technologies Limited",
       "exchange": "NSI",
@@ -360,13 +360,13 @@
       "source_url": "https://finance.yahoo.com/quote/HCLTECH.NS",
       "status": "delayed_or_eod",
       "previous_close": 1451.7,
-      "change_pct": -1.4879107253564894,
-      "regularMarketVolume": 1629788,
+      "change_pct": -0.5924088999104571,
+      "regularMarketVolume": 2211963,
       "regularMarketDayHigh": 1476.0,
       "regularMarketDayLow": 1418.2,
       "fiftyTwoWeekHigh": 1780.1,
       "fiftyTwoWeekLow": 1030.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:kotakbank",
@@ -376,9 +376,9 @@
       "unit": "INR/share",
       "symbol": "KOTAKBANK.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 515.1,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 514.25,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Kotak Mahindra Bank Limited",
       "exchange": "NSI",
@@ -386,13 +386,13 @@
       "source_url": "https://finance.yahoo.com/quote/KOTAKBANK.NS",
       "status": "delayed_or_eod",
       "previous_close": 522.0,
-      "change_pct": -1.3218390804597635,
-      "regularMarketVolume": 10128160,
+      "change_pct": -1.4846743295019116,
+      "regularMarketVolume": 15740445,
       "regularMarketDayHigh": 521.15,
       "regularMarketDayLow": 511.65,
       "fiftyTwoWeekHigh": 537.05,
       "fiftyTwoWeekLow": 345.5,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:sunpharma",
@@ -402,9 +402,9 @@
       "unit": "INR/share",
       "symbol": "SUNPHARMA.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2147.5,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2150.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Sun Pharmaceutical Industries Limited",
       "exchange": "NSI",
@@ -412,13 +412,13 @@
       "source_url": "https://finance.yahoo.com/quote/SUNPHARMA.NS",
       "status": "delayed_or_eod",
       "previous_close": 2160.0,
-      "change_pct": -0.578703703703709,
-      "regularMarketVolume": 1028819,
+      "change_pct": -0.462962962962965,
+      "regularMarketVolume": 1911363,
       "regularMarketDayHigh": 2163.7,
       "regularMarketDayLow": 2124.4,
-      "fiftyTwoWeekHigh": 2176.0,
+      "fiftyTwoWeekHigh": 2182.2,
       "fiftyTwoWeekLow": 1583.7,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:maruti",
@@ -428,9 +428,9 @@
       "unit": "INR/share",
       "symbol": "MARUTI.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 13608.0,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 13625.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Maruti Suzuki India Limited",
       "exchange": "NSI",
@@ -438,13 +438,13 @@
       "source_url": "https://finance.yahoo.com/quote/MARUTI.NS",
       "status": "delayed_or_eod",
       "previous_close": 13639.0,
-      "change_pct": -0.22728939071779974,
-      "regularMarketVolume": 229410,
+      "change_pct": -0.10264682161448269,
+      "regularMarketVolume": 296359,
       "regularMarketDayHigh": 13674.0,
       "regularMarketDayLow": 13502.0,
       "fiftyTwoWeekHigh": 17370.0,
       "fiftyTwoWeekLow": 10985.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:mm",
@@ -454,9 +454,9 @@
       "unit": "INR/share",
       "symbol": "M&M.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 3465.0,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 3478.2,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Mahindra & Mahindra Limited",
       "exchange": "NSI",
@@ -464,13 +464,13 @@
       "source_url": "https://finance.yahoo.com/quote/M%26M.NS",
       "status": "delayed_or_eod",
       "previous_close": 3484.6,
-      "change_pct": -0.5624748895138532,
-      "regularMarketVolume": 885922,
+      "change_pct": -0.18366527004534117,
+      "regularMarketVolume": 1210042,
       "regularMarketDayHigh": 3515.5,
       "regularMarketDayLow": 3430.0,
       "fiftyTwoWeekHigh": 3839.9,
       "fiftyTwoWeekLow": 2744.3,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:ultratech",
@@ -480,9 +480,9 @@
       "unit": "INR/share",
       "symbol": "ULTRACEMCO.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 11780.0,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 11844.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "UltraTech Cement Limited",
       "exchange": "NSI",
@@ -490,13 +490,13 @@
       "source_url": "https://finance.yahoo.com/quote/ULTRACEMCO.NS",
       "status": "delayed_or_eod",
       "previous_close": 11790.0,
-      "change_pct": -0.08481764206954567,
-      "regularMarketVolume": 79456,
-      "regularMarketDayHigh": 11815.0,
+      "change_pct": 0.45801526717557106,
+      "regularMarketVolume": 130113,
+      "regularMarketDayHigh": 11844.0,
       "regularMarketDayLow": 11670.0,
       "fiftyTwoWeekHigh": 13110.0,
       "fiftyTwoWeekLow": 10325.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:axisbank",
@@ -506,9 +506,9 @@
       "unit": "INR/share",
       "symbol": "AXISBANK.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1396.9,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1395.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Axis Bank Limited",
       "exchange": "NSI",
@@ -516,13 +516,13 @@
       "source_url": "https://finance.yahoo.com/quote/AXISBANK.NS",
       "status": "delayed_or_eod",
       "previous_close": 1392.5,
-      "change_pct": 0.31597845601436525,
-      "regularMarketVolume": 2931656,
-      "regularMarketDayHigh": 1399.9,
+      "change_pct": 0.17953321364452268,
+      "regularMarketVolume": 4780346,
+      "regularMarketDayHigh": 1400.0,
       "regularMarketDayLow": 1375.0,
       "fiftyTwoWeekHigh": 1481.0,
       "fiftyTwoWeekLow": 1150.3,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:ntpc",
@@ -532,9 +532,9 @@
       "unit": "INR/share",
       "symbol": "NTPC.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 314.3,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 317.9,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "NTPC Limited",
       "exchange": "NSI",
@@ -542,13 +542,13 @@
       "source_url": "https://finance.yahoo.com/quote/NTPC.NS",
       "status": "delayed_or_eod",
       "previous_close": 319.05,
-      "change_pct": -1.4887948597398504,
-      "regularMarketVolume": 7996020,
+      "change_pct": -0.36044507130544856,
+      "regularMarketVolume": 10759438,
       "regularMarketDayHigh": 318.8,
       "regularMarketDayLow": 313.2,
       "fiftyTwoWeekHigh": 414.4,
       "fiftyTwoWeekLow": 292.05,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:titan",
@@ -558,9 +558,9 @@
       "unit": "INR/share",
       "symbol": "TITAN.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 4770.3,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 4800.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Titan Company Limited",
       "exchange": "NSI",
@@ -568,13 +568,13 @@
       "source_url": "https://finance.yahoo.com/quote/TITAN.NS",
       "status": "delayed_or_eod",
       "previous_close": 4742.0,
-      "change_pct": 0.5967946014340031,
-      "regularMarketVolume": 1010843,
-      "regularMarketDayHigh": 4799.4,
+      "change_pct": 1.2231126107127732,
+      "regularMarketVolume": 1358334,
+      "regularMarketDayHigh": 4802.7,
       "regularMarketDayLow": 4716.6,
       "fiftyTwoWeekHigh": 5186.7,
       "fiftyTwoWeekLow": 3825.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:adaniports",
@@ -584,9 +584,9 @@
       "unit": "INR/share",
       "symbol": "ADANIPORTS.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1818.4,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1817.9,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Adani Ports and Special Economic Zone Limited",
       "exchange": "NSI",
@@ -594,13 +594,13 @@
       "source_url": "https://finance.yahoo.com/quote/ADANIPORTS.NS",
       "status": "delayed_or_eod",
       "previous_close": 1816.2,
-      "change_pct": 0.1211320339169708,
-      "regularMarketVolume": 995364,
+      "change_pct": 0.09360202620856128,
+      "regularMarketVolume": 1500482,
       "regularMarketDayHigh": 1848.0,
       "regularMarketDayLow": 1796.7,
       "fiftyTwoWeekHigh": 1979.0,
       "fiftyTwoWeekLow": 1292.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:wipro",
@@ -610,9 +610,9 @@
       "unit": "INR/share",
       "symbol": "WIPRO.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 188.72,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 189.35,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Wipro Limited",
       "exchange": "NSI",
@@ -620,13 +620,13 @@
       "source_url": "https://finance.yahoo.com/quote/WIPRO.NS",
       "status": "delayed_or_eod",
       "previous_close": 189.6,
-      "change_pct": -0.4641350210970452,
-      "regularMarketVolume": 3063249,
+      "change_pct": -0.1318565400843852,
+      "regularMarketVolume": 4110896,
       "regularMarketDayHigh": 192.51,
       "regularMarketDayLow": 187.64,
-      "fiftyTwoWeekHigh": 273.1,
+      "fiftyTwoWeekHigh": 272.5,
       "fiftyTwoWeekLow": 156.79,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:tatamotors",
@@ -636,7 +636,7 @@
       "unit": "INR/share",
       "symbol": "TATAMOTORS.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
       "status": "unavailable",
       "reason": "Public provider unavailable: HTTP Error 404: Not Found"
     },
@@ -648,9 +648,9 @@
       "unit": "INR/share",
       "symbol": "TATASTEEL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 160.15,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 159.6,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Tata Steel Limited",
       "exchange": "NSI",
@@ -658,13 +658,13 @@
       "source_url": "https://finance.yahoo.com/quote/TATASTEEL.NS",
       "status": "delayed_or_eod",
       "previous_close": 160.91,
-      "change_pct": -0.4723137157417123,
-      "regularMarketVolume": 10338369,
+      "change_pct": -0.8141196942390128,
+      "regularMarketVolume": 14050079,
       "regularMarketDayHigh": 161.49,
       "regularMarketDayLow": 159.27,
       "fiftyTwoWeekHigh": 224.4,
       "fiftyTwoWeekLow": 156.7,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:jswsteel",
@@ -674,9 +674,9 @@
       "unit": "INR/share",
       "symbol": "JSWSTEEL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1308.5,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1315.2,
+      "asof": "2026-12-22T10:09:27+00:00",
       "currency": "INR",
       "provider_name": "JSW Steel Limited",
       "exchange": "NSI",
@@ -684,13 +684,13 @@
       "source_url": "https://finance.yahoo.com/quote/JSWSTEEL.NS",
       "status": "delayed_or_eod",
       "previous_close": 1300.5,
-      "change_pct": 0.6151480199923176,
-      "regularMarketVolume": 817540,
-      "regularMarketDayHigh": 1314.0,
+      "change_pct": 1.1303344867358733,
+      "regularMarketVolume": 1043008,
+      "regularMarketDayHigh": 1315.2,
       "regularMarketDayLow": 1294.5,
       "fiftyTwoWeekHigh": 1370.0,
-      "fiftyTwoWeekLow": 1077.7,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fiftyTwoWeekLow": 1082.0,
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:hindalco",
@@ -700,9 +700,9 @@
       "unit": "INR/share",
       "symbol": "HINDALCO.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 920.05,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 921.5,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Hindalco Industries Limited",
       "exchange": "NSI",
@@ -710,13 +710,13 @@
       "source_url": "https://finance.yahoo.com/quote/HINDALCO.NS",
       "status": "delayed_or_eod",
       "previous_close": 920.0,
-      "change_pct": 0.0054347826086820206,
-      "regularMarketVolume": 3015254,
-      "regularMarketDayHigh": 925.0,
+      "change_pct": 0.1630434782608603,
+      "regularMarketVolume": 3974424,
+      "regularMarketDayHigh": 926.45,
       "regularMarketDayLow": 913.45,
       "fiftyTwoWeekHigh": 1176.0,
       "fiftyTwoWeekLow": 835.95,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:nestleindia",
@@ -726,9 +726,9 @@
       "unit": "INR/share",
       "symbol": "NESTLEIND.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1302.6,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1310.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Nestlé India Limited",
       "exchange": "NSI",
@@ -736,13 +736,13 @@
       "source_url": "https://finance.yahoo.com/quote/NESTLEIND.NS",
       "status": "delayed_or_eod",
       "previous_close": 1310.0,
-      "change_pct": -0.5648854961832095,
-      "regularMarketVolume": 466318,
+      "change_pct": 0.0,
+      "regularMarketVolume": 713016,
       "regularMarketDayHigh": 1317.1,
       "regularMarketDayLow": 1293.5,
       "fiftyTwoWeekHigh": 1553.0,
       "fiftyTwoWeekLow": 1147.4,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:asianpaints",
@@ -752,9 +752,9 @@
       "unit": "INR/share",
       "symbol": "ASIANPAINT.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2493.1,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2485.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Asian Paints Limited",
       "exchange": "NSI",
@@ -762,13 +762,13 @@
       "source_url": "https://finance.yahoo.com/quote/ASIANPAINT.NS",
       "status": "delayed_or_eod",
       "previous_close": 2550.0,
-      "change_pct": -2.231372549019617,
-      "regularMarketVolume": 324701,
+      "change_pct": -2.5490196078431393,
+      "regularMarketVolume": 538799,
       "regularMarketDayHigh": 2548.7,
       "regularMarketDayLow": 2482.4,
       "fiftyTwoWeekHigh": 2914.5,
       "fiftyTwoWeekLow": 2115.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:coalindia",
@@ -778,9 +778,9 @@
       "unit": "INR/share",
       "symbol": "COALINDIA.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 386.9,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 388.35,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Coal India Limited",
       "exchange": "NSI",
@@ -788,13 +788,13 @@
       "source_url": "https://finance.yahoo.com/quote/COALINDIA.NS",
       "status": "delayed_or_eod",
       "previous_close": 386.9,
-      "change_pct": 0.0,
-      "regularMarketVolume": 2092550,
-      "regularMarketDayHigh": 386.9,
+      "change_pct": 0.37477384337039066,
+      "regularMarketVolume": 3113935,
+      "regularMarketDayHigh": 388.35,
       "regularMarketDayLow": 384.0,
       "fiftyTwoWeekHigh": 491.25,
       "fiftyTwoWeekLow": 380.4,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:powergrid",
@@ -804,9 +804,9 @@
       "unit": "INR/share",
       "symbol": "POWERGRID.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 267.5,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 268.45,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Power Grid Corporation of India Limited",
       "exchange": "NSI",
@@ -814,13 +814,13 @@
       "source_url": "https://finance.yahoo.com/quote/POWERGRID.NS",
       "status": "delayed_or_eod",
       "previous_close": 266.7,
-      "change_pct": 0.29996250468691255,
-      "regularMarketVolume": 3861374,
-      "regularMarketDayHigh": 268.8,
+      "change_pct": 0.6561679790026309,
+      "regularMarketVolume": 5625763,
+      "regularMarketDayHigh": 269.3,
       "regularMarketDayLow": 265.0,
       "fiftyTwoWeekHigh": 324.95,
       "fiftyTwoWeekLow": 242.3,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:adanient",
@@ -830,9 +830,9 @@
       "unit": "INR/share",
       "symbol": "ADANIENT.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2274.9,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2268.3,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Adani Enterprises Limited",
       "exchange": "NSI",
@@ -840,13 +840,13 @@
       "source_url": "https://finance.yahoo.com/quote/ADANIENT.NS",
       "status": "delayed_or_eod",
       "previous_close": 2265.8,
-      "change_pct": 0.4016241504104512,
-      "regularMarketVolume": 2920882,
+      "change_pct": 0.11033630505781211,
+      "regularMarketVolume": 3412155,
       "regularMarketDayHigh": 2287.9,
       "regularMarketDayLow": 2251.8,
       "fiftyTwoWeekHigh": 3245.0,
       "fiftyTwoWeekLow": 1753.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:ongc",
@@ -856,9 +856,9 @@
       "unit": "INR/share",
       "symbol": "ONGC.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 215.38,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 217.04,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Oil and Natural Gas Corporation Limited",
       "exchange": "NSI",
@@ -866,13 +866,13 @@
       "source_url": "https://finance.yahoo.com/quote/ONGC.NS",
       "status": "delayed_or_eod",
       "previous_close": 216.87,
-      "change_pct": -0.687047540000929,
-      "regularMarketVolume": 4075295,
-      "regularMarketDayHigh": 216.55,
+      "change_pct": 0.07838797436252598,
+      "regularMarketVolume": 5793253,
+      "regularMarketDayHigh": 217.04,
       "regularMarketDayLow": 214.6,
       "fiftyTwoWeekHigh": 307.5,
       "fiftyTwoWeekLow": 214.18,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:interglobe",
@@ -882,9 +882,9 @@
       "unit": "INR/share",
       "symbol": "INDIGO.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 5449.5,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 5473.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "InterGlobe Aviation Limited",
       "exchange": "NSI",
@@ -892,13 +892,13 @@
       "source_url": "https://finance.yahoo.com/quote/INDIGO.NS",
       "status": "delayed_or_eod",
       "previous_close": 5545.0,
-      "change_pct": -1.7222723174030619,
-      "regularMarketVolume": 556383,
+      "change_pct": -1.298467087466182,
+      "regularMarketVolume": 756635,
       "regularMarketDayHigh": 5558.0,
       "regularMarketDayLow": 5430.5,
       "fiftyTwoWeekHigh": 5822.0,
       "fiftyTwoWeekLow": 3895.2,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:iocl",
@@ -908,9 +908,9 @@
       "unit": "INR/share",
       "symbol": "IOC.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 144.39,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 145.09,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Indian Oil Corporation Limited",
       "exchange": "NSI",
@@ -918,13 +918,13 @@
       "source_url": "https://finance.yahoo.com/quote/IOC.NS",
       "status": "delayed_or_eod",
       "previous_close": 144.0,
-      "change_pct": 0.27083333333333126,
-      "regularMarketVolume": 4933761,
-      "regularMarketDayHigh": 144.67,
+      "change_pct": 0.7569444444444517,
+      "regularMarketVolume": 7050204,
+      "regularMarketDayHigh": 145.12,
       "regularMarketDayLow": 142.76,
       "fiftyTwoWeekHigh": 188.96,
       "fiftyTwoWeekLow": 124.92,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:bpcl",
@@ -934,9 +934,9 @@
       "unit": "INR/share",
       "symbol": "BPCL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 294.6,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 296.05,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Bharat Petroleum Corporation Limited",
       "exchange": "NSI",
@@ -944,13 +944,13 @@
       "source_url": "https://finance.yahoo.com/quote/BPCL.NS",
       "status": "delayed_or_eod",
       "previous_close": 297.0,
-      "change_pct": -0.8080808080808022,
-      "regularMarketVolume": 2075407,
+      "change_pct": -0.3198653198653201,
+      "regularMarketVolume": 3022479,
       "regularMarketDayHigh": 296.4,
       "regularMarketDayLow": 291.9,
       "fiftyTwoWeekHigh": 391.65,
       "fiftyTwoWeekLow": 266.6,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:gail",
@@ -960,9 +960,9 @@
       "unit": "INR/share",
       "symbol": "GAIL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 181.84,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 182.62,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "GAIL (India) Limited",
       "exchange": "NSI",
@@ -970,13 +970,13 @@
       "source_url": "https://finance.yahoo.com/quote/GAIL.NS",
       "status": "delayed_or_eod",
       "previous_close": 186.5,
-      "change_pct": -2.4986595174262716,
-      "regularMarketVolume": 4938386,
-      "regularMarketDayHigh": 181.95,
+      "change_pct": -2.0804289544235854,
+      "regularMarketVolume": 6570552,
+      "regularMarketDayHigh": 182.62,
       "regularMarketDayLow": 179.09,
       "fiftyTwoWeekHigh": 203.0,
       "fiftyTwoWeekLow": 134.36,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:petronet",
@@ -986,9 +986,9 @@
       "unit": "INR/share",
       "symbol": "PETRONET.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 335.25,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 337.5,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Petronet LNG Limited",
       "exchange": "NSI",
@@ -996,13 +996,13 @@
       "source_url": "https://finance.yahoo.com/quote/PETRONET.NS",
       "status": "delayed_or_eod",
       "previous_close": 332.5,
-      "change_pct": 0.8270676691729317,
-      "regularMarketVolume": 937463,
-      "regularMarketDayHigh": 335.55,
+      "change_pct": 1.5037593984962516,
+      "regularMarketVolume": 1315191,
+      "regularMarketDayHigh": 337.5,
       "regularMarketDayLow": 331.05,
       "fiftyTwoWeekHigh": 353.4,
       "fiftyTwoWeekLow": 235.35,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:gujgas",
@@ -1012,7 +1012,7 @@
       "unit": "INR/share",
       "symbol": "GUJGASLTD.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
       "status": "unavailable",
       "reason": "Public provider unavailable: HTTP Error 404: Not Found"
     },
@@ -1024,9 +1024,9 @@
       "unit": "INR/share",
       "symbol": "IGL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 146.24,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 145.82,
+      "asof": "2026-12-22T09:59:52+00:00",
       "currency": "INR",
       "provider_name": "Indraprastha Gas Limited",
       "exchange": "NSI",
@@ -1034,13 +1034,13 @@
       "source_url": "https://finance.yahoo.com/quote/IGL.NS",
       "status": "delayed_or_eod",
       "previous_close": 145.26,
-      "change_pct": 0.6746523475148036,
-      "regularMarketVolume": 392358,
-      "regularMarketDayHigh": 146.35,
+      "change_pct": 0.3855156271513227,
+      "regularMarketVolume": 514963,
+      "regularMarketDayHigh": 146.5,
       "regularMarketDayLow": 144.41,
       "fiftyTwoWeekHigh": 199.2,
       "fiftyTwoWeekLow": 125.63,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:tatapower",
@@ -1050,9 +1050,9 @@
       "unit": "INR/share",
       "symbol": "TATAPOWER.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 322.5,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 322.6,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "The Tata Power Company Limited",
       "exchange": "NSI",
@@ -1060,13 +1060,13 @@
       "source_url": "https://finance.yahoo.com/quote/TATAPOWER.NS",
       "status": "delayed_or_eod",
       "previous_close": 324.4,
-      "change_pct": -0.5856966707768141,
-      "regularMarketVolume": 2649535,
+      "change_pct": -0.5548705302096058,
+      "regularMarketVolume": 3370961,
       "regularMarketDayHigh": 323.9,
       "regularMarketDayLow": 321.0,
       "fiftyTwoWeekHigh": 464.9,
       "fiftyTwoWeekLow": 319.1,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:adanipower",
@@ -1076,9 +1076,9 @@
       "unit": "INR/share",
       "symbol": "ADANIPOWER.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 187.97,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 186.78,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Adani Power Limited",
       "exchange": "NSI",
@@ -1086,13 +1086,13 @@
       "source_url": "https://finance.yahoo.com/quote/ADANIPOWER.NS",
       "status": "delayed_or_eod",
       "previous_close": 186.83,
-      "change_pct": 0.610180377883629,
-      "regularMarketVolume": 16961434,
+      "change_pct": -0.026762297275606528,
+      "regularMarketVolume": 21048065,
       "regularMarketDayHigh": 188.49,
       "regularMarketDayLow": 184.8,
       "fiftyTwoWeekHigh": 254.2,
       "fiftyTwoWeekLow": 128.1,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:oilindia",
@@ -1102,9 +1102,9 @@
       "unit": "INR/share",
       "symbol": "OIL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 414.3,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 415.5,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Oil India Limited",
       "exchange": "NSI",
@@ -1112,13 +1112,13 @@
       "source_url": "https://finance.yahoo.com/quote/OIL.NS",
       "status": "delayed_or_eod",
       "previous_close": 425.5,
-      "change_pct": -2.6321974148061034,
-      "regularMarketVolume": 1922045,
+      "change_pct": -2.3501762632197387,
+      "regularMarketVolume": 2358945,
       "regularMarketDayHigh": 425.5,
       "regularMarketDayLow": 412.6,
       "fiftyTwoWeekHigh": 531.0,
       "fiftyTwoWeekLow": 401.1,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:vedanta",
@@ -1128,9 +1128,9 @@
       "unit": "INR/share",
       "symbol": "VEDL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 222.57,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 223.14,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Vedanta Limited",
       "exchange": "NSI",
@@ -1138,13 +1138,13 @@
       "source_url": "https://finance.yahoo.com/quote/VEDL.NS",
       "status": "delayed_or_eod",
       "previous_close": 225.25,
-      "change_pct": -1.1897891231964497,
-      "regularMarketVolume": 4465977,
+      "change_pct": -0.9367369589345254,
+      "regularMarketVolume": 5684262,
       "regularMarketDayHigh": 225.35,
       "regularMarketDayLow": 221.12,
       "fiftyTwoWeekHigh": 795.0,
       "fiftyTwoWeekLow": 221.12,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:hindzinc",
@@ -1154,9 +1154,9 @@
       "unit": "INR/share",
       "symbol": "HINDZINC.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 526.45,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 526.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Hindustan Zinc Limited",
       "exchange": "NSI",
@@ -1164,13 +1164,13 @@
       "source_url": "https://finance.yahoo.com/quote/HINDZINC.NS",
       "status": "delayed_or_eod",
       "previous_close": 536.5,
-      "change_pct": -1.8732525629077235,
-      "regularMarketVolume": 1808882,
+      "change_pct": -1.9571295433364444,
+      "regularMarketVolume": 2334265,
       "regularMarketDayHigh": 535.4,
       "regularMarketDayLow": 523.5,
       "fiftyTwoWeekHigh": 733.0,
       "fiftyTwoWeekLow": 484.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:nalco",
@@ -1180,9 +1180,9 @@
       "unit": "INR/share",
       "symbol": "NATIONALUM.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 295.5,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 296.9,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "National Aluminium Company Limited",
       "exchange": "NSI",
@@ -1190,13 +1190,13 @@
       "source_url": "https://finance.yahoo.com/quote/NATIONALUM.NS",
       "status": "delayed_or_eod",
       "previous_close": 302.05,
-      "change_pct": -2.1685151464989283,
-      "regularMarketVolume": 1361998,
+      "change_pct": -1.7050157258732157,
+      "regularMarketVolume": 1855709,
       "regularMarketDayHigh": 301.7,
       "regularMarketDayLow": 294.0,
       "fiftyTwoWeekHigh": 445.15,
-      "fiftyTwoWeekLow": 280.5,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fiftyTwoWeekLow": 285.2,
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:sail",
@@ -1206,9 +1206,9 @@
       "unit": "INR/share",
       "symbol": "SAIL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 152.97,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 153.4,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Steel Authority of India Limited",
       "exchange": "NSI",
@@ -1216,13 +1216,13 @@
       "source_url": "https://finance.yahoo.com/quote/SAIL.NS",
       "status": "delayed_or_eod",
       "previous_close": 153.94,
-      "change_pct": -0.6301156294660215,
-      "regularMarketVolume": 9603711,
+      "change_pct": -0.35078602052747154,
+      "regularMarketVolume": 12248653,
       "regularMarketDayHigh": 154.6,
       "regularMarketDayLow": 151.33,
       "fiftyTwoWeekHigh": 209.7,
-      "fiftyTwoWeekLow": 126.45,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fiftyTwoWeekLow": 129.91,
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:jindalsteel",
@@ -1232,9 +1232,9 @@
       "unit": "INR/share",
       "symbol": "JINDALSTEL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1088.1,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1098.1,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Jindal Steel Limited",
       "exchange": "NSI",
@@ -1242,13 +1242,13 @@
       "source_url": "https://finance.yahoo.com/quote/JINDALSTEL.NS",
       "status": "delayed_or_eod",
       "previous_close": 1092.3,
-      "change_pct": -0.3845097500686623,
-      "regularMarketVolume": 650540,
+      "change_pct": 0.5309896548567172,
+      "regularMarketVolume": 845205,
       "regularMarketDayHigh": 1108.8,
       "regularMarketDayLow": 1082.3,
       "fiftyTwoWeekHigh": 1306.2,
       "fiftyTwoWeekLow": 985.4,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:apollotyre",
@@ -1258,9 +1258,9 @@
       "unit": "INR/share",
       "symbol": "APOLLOTYRE.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 430.3,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 431.1,
+      "asof": "2026-12-22T10:00:04+00:00",
       "currency": "INR",
       "provider_name": "Apollo Tyres Limited",
       "exchange": "NSI",
@@ -1268,13 +1268,13 @@
       "source_url": "https://finance.yahoo.com/quote/APOLLOTYRE.NS",
       "status": "delayed_or_eod",
       "previous_close": 432.75,
-      "change_pct": -0.5661467359907579,
-      "regularMarketVolume": 456919,
+      "change_pct": -0.3812824956672345,
+      "regularMarketVolume": 525920,
       "regularMarketDayHigh": 434.4,
       "regularMarketDayLow": 426.65,
       "fiftyTwoWeekHigh": 532.0,
       "fiftyTwoWeekLow": 365.3,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:mrf",
@@ -1284,9 +1284,9 @@
       "unit": "INR/share",
       "symbol": "MRF.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
       "price": 129590.0,
-      "asof": "2026-12-22T09:01:01+00:00",
+      "asof": "2026-12-22T09:59:54+00:00",
       "currency": "INR",
       "provider_name": "MRF Limited",
       "exchange": "NSI",
@@ -1295,12 +1295,12 @@
       "status": "delayed_or_eod",
       "previous_close": 130100.0,
       "change_pct": -0.39200614911606424,
-      "regularMarketVolume": 1689,
+      "regularMarketVolume": 2267,
       "regularMarketDayHigh": 130200.0,
       "regularMarketDayLow": 128525.0,
       "fiftyTwoWeekHigh": 155205.0,
       "fiftyTwoWeekLow": 115190.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:balkrishna",
@@ -1310,9 +1310,9 @@
       "unit": "INR/share",
       "symbol": "BALKRISIND.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2336.1,
-      "asof": "2026-12-22T09:01:49+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2335.4,
+      "asof": "2026-12-22T09:59:59+00:00",
       "currency": "INR",
       "provider_name": "Balkrishna Industries Limited",
       "exchange": "NSI",
@@ -1320,13 +1320,13 @@
       "source_url": "https://finance.yahoo.com/quote/BALKRISIND.NS",
       "status": "delayed_or_eod",
       "previous_close": 2382.0,
-      "change_pct": -1.926952141057936,
-      "regularMarketVolume": 53518,
+      "change_pct": -1.956339210747271,
+      "regularMarketVolume": 93254,
       "regularMarketDayHigh": 2375.0,
       "regularMarketDayLow": 2300.4,
       "fiftyTwoWeekHigh": 2775.0,
       "fiftyTwoWeekLow": 1964.7,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:coromandel",
@@ -1336,9 +1336,9 @@
       "unit": "INR/share",
       "symbol": "COROMANDEL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2018.3,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2025.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Coromandel International Limited",
       "exchange": "NSI",
@@ -1346,13 +1346,13 @@
       "source_url": "https://finance.yahoo.com/quote/COROMANDEL.NS",
       "status": "delayed_or_eod",
       "previous_close": 2065.0,
-      "change_pct": -2.26150121065376,
-      "regularMarketVolume": 197569,
+      "change_pct": -1.937046004842613,
+      "regularMarketVolume": 262724,
       "regularMarketDayHigh": 2057.9,
       "regularMarketDayLow": 2008.6,
       "fiftyTwoWeekHigh": 2429.9,
       "fiftyTwoWeekLow": 1651.1,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:chambal",
@@ -1362,9 +1362,9 @@
       "unit": "INR/share",
       "symbol": "CHAMBLFERT.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 336.8,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 335.65,
+      "asof": "2026-12-22T09:59:59+00:00",
       "currency": "INR",
       "provider_name": "Chambal Fertilisers and Chemicals Limited",
       "exchange": "NSI",
@@ -1372,13 +1372,13 @@
       "source_url": "https://finance.yahoo.com/quote/CHAMBLFERT.NS",
       "status": "delayed_or_eod",
       "previous_close": 340.95,
-      "change_pct": -1.21718727086082,
-      "regularMarketVolume": 332494,
+      "change_pct": -1.5544801290511834,
+      "regularMarketVolume": 469479,
       "regularMarketDayHigh": 341.0,
       "regularMarketDayLow": 333.2,
       "fiftyTwoWeekHigh": 497.8,
       "fiftyTwoWeekLow": 333.2,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:srf",
@@ -1388,9 +1388,9 @@
       "unit": "INR/share",
       "symbol": "SRF.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2533.1,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2525.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "SRF Limited",
       "exchange": "NSI",
@@ -1398,13 +1398,13 @@
       "source_url": "https://finance.yahoo.com/quote/SRF.NS",
       "status": "delayed_or_eod",
       "previous_close": 2641.8,
-      "change_pct": -4.114618820501182,
-      "regularMarketVolume": 580359,
+      "change_pct": -4.421227950639716,
+      "regularMarketVolume": 680996,
       "regularMarketDayHigh": 2641.8,
       "regularMarketDayLow": 2474.0,
       "fiftyTwoWeekHigh": 3143.0,
       "fiftyTwoWeekLow": 2178.3,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:tatachem",
@@ -1414,9 +1414,9 @@
       "unit": "INR/share",
       "symbol": "TATACHEM.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 650.25,
-      "asof": "2026-12-22T09:01:39+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 647.1,
+      "asof": "2026-12-22T10:00:00+00:00",
       "currency": "INR",
       "provider_name": "Tata Chemicals Limited",
       "exchange": "NSI",
@@ -1424,13 +1424,13 @@
       "source_url": "https://finance.yahoo.com/quote/TATACHEM.NS",
       "status": "delayed_or_eod",
       "previous_close": 651.35,
-      "change_pct": -0.1688800184232786,
-      "regularMarketVolume": 390545,
+      "change_pct": -0.6524909802717471,
+      "regularMarketVolume": 481230,
       "regularMarketDayHigh": 654.8,
       "regularMarketDayLow": 642.55,
       "fiftyTwoWeekHigh": 854.85,
       "fiftyTwoWeekLow": 570.05,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:deepaknitrite",
@@ -1440,9 +1440,9 @@
       "unit": "INR/share",
       "symbol": "DEEPAKNTR.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1582.8,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1581.8,
+      "asof": "2026-12-22T10:00:00+00:00",
       "currency": "INR",
       "provider_name": "Deepak Nitrite Limited",
       "exchange": "NSI",
@@ -1450,13 +1450,13 @@
       "source_url": "https://finance.yahoo.com/quote/DEEPAKNTR.NS",
       "status": "delayed_or_eod",
       "previous_close": 1630.7,
-      "change_pct": -2.937388851413514,
-      "regularMarketVolume": 107605,
+      "change_pct": -2.998712209480592,
+      "regularMarketVolume": 129241,
       "regularMarketDayHigh": 1640.0,
       "regularMarketDayLow": 1570.3,
       "fiftyTwoWeekHigh": 1897.9,
       "fiftyTwoWeekLow": 1280.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:upl",
@@ -1466,9 +1466,9 @@
       "unit": "INR/share",
       "symbol": "UPL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
       "price": 489.0,
-      "asof": "2026-12-22T09:02:05+00:00",
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "UPL Limited",
       "exchange": "NSI",
@@ -1477,12 +1477,12 @@
       "status": "delayed_or_eod",
       "previous_close": 498.5,
       "change_pct": -1.905717151454367,
-      "regularMarketVolume": 1007427,
+      "regularMarketVolume": 1392506,
       "regularMarketDayHigh": 501.25,
       "regularMarketDayLow": 483.9,
       "fiftyTwoWeekHigh": 812.2,
       "fiftyTwoWeekLow": 476.45,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:pidilite",
@@ -1492,9 +1492,9 @@
       "unit": "INR/share",
       "symbol": "PIDILITIND.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1579.0,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1580.5,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Pidilite Industries Limited",
       "exchange": "NSI",
@@ -1502,13 +1502,13 @@
       "source_url": "https://finance.yahoo.com/quote/PIDILITIND.NS",
       "status": "delayed_or_eod",
       "previous_close": 1598.6,
-      "change_pct": -1.226072813711987,
-      "regularMarketVolume": 145573,
+      "change_pct": -1.1322407106217902,
+      "regularMarketVolume": 293375,
       "regularMarketDayHigh": 1600.9,
-      "regularMarketDayLow": 1571.1,
+      "regularMarketDayLow": 1569.8,
       "fiftyTwoWeekHigh": 1707.5,
       "fiftyTwoWeekLow": 1259.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:bergerpaints",
@@ -1518,9 +1518,9 @@
       "unit": "INR/share",
       "symbol": "BERGEPAINT.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 433.7,
-      "asof": "2026-12-22T09:01:56+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 434.05,
+      "asof": "2026-12-22T09:59:51+00:00",
       "currency": "INR",
       "provider_name": "Berger Paints India Limited",
       "exchange": "NSI",
@@ -1528,13 +1528,13 @@
       "source_url": "https://finance.yahoo.com/quote/BERGEPAINT.NS",
       "status": "delayed_or_eod",
       "previous_close": 439.25,
-      "change_pct": -1.2635173591348914,
-      "regularMarketVolume": 141683,
+      "change_pct": -1.1838360842344908,
+      "regularMarketVolume": 210001,
       "regularMarketDayHigh": 440.0,
       "regularMarketDayLow": 427.2,
-      "fiftyTwoWeekHigh": 569.15,
+      "fiftyTwoWeekHigh": 565.9,
       "fiftyTwoWeekLow": 391.1,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:britannia",
@@ -1544,9 +1544,9 @@
       "unit": "INR/share",
       "symbol": "BRITANNIA.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 4760.0,
-      "asof": "2026-12-22T09:01:59+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 4765.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Britannia Industries Limited",
       "exchange": "NSI",
@@ -1554,13 +1554,13 @@
       "source_url": "https://finance.yahoo.com/quote/BRITANNIA.NS",
       "status": "delayed_or_eod",
       "previous_close": 4837.0,
-      "change_pct": -1.591895803183796,
-      "regularMarketVolume": 225050,
+      "change_pct": -1.488525945834196,
+      "regularMarketVolume": 300712,
       "regularMarketDayHigh": 4850.0,
       "regularMarketDayLow": 4747.0,
       "fiftyTwoWeekHigh": 6271.0,
       "fiftyTwoWeekLow": 4499.9,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:marico",
@@ -1570,9 +1570,9 @@
       "unit": "INR/share",
       "symbol": "MARICO.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 946.0,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 948.45,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Marico Limited",
       "exchange": "NSI",
@@ -1580,13 +1580,13 @@
       "source_url": "https://finance.yahoo.com/quote/MARICO.NS",
       "status": "delayed_or_eod",
       "previous_close": 950.0,
-      "change_pct": -0.42105263157894424,
-      "regularMarketVolume": 725073,
+      "change_pct": -0.16315789473684283,
+      "regularMarketVolume": 1026818,
       "regularMarketDayHigh": 955.0,
       "regularMarketDayLow": 939.75,
       "fiftyTwoWeekHigh": 972.0,
       "fiftyTwoWeekLow": 708.3,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:godrejcp",
@@ -1596,9 +1596,9 @@
       "unit": "INR/share",
       "symbol": "GODREJCP.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 865.85,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 873.45,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Godrej Consumer Products Limited",
       "exchange": "NSI",
@@ -1606,13 +1606,13 @@
       "source_url": "https://finance.yahoo.com/quote/GODREJCP.NS",
       "status": "delayed_or_eod",
       "previous_close": 876.0,
-      "change_pct": -1.1586757990867502,
-      "regularMarketVolume": 1950226,
+      "change_pct": -0.29109589041095285,
+      "regularMarketVolume": 3267075,
       "regularMarketDayHigh": 879.6,
       "regularMarketDayLow": 859.2,
       "fiftyTwoWeekHigh": 1273.9,
       "fiftyTwoWeekLow": 777.2,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:awl",
@@ -1622,9 +1622,9 @@
       "unit": "INR/share",
       "symbol": "AWL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 153.71,
-      "asof": "2026-12-22T09:01:56+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 153.84,
+      "asof": "2026-12-22T10:00:00+00:00",
       "currency": "INR",
       "provider_name": "AWL Agri Business Limited",
       "exchange": "NSI",
@@ -1632,13 +1632,13 @@
       "source_url": "https://finance.yahoo.com/quote/AWL.NS",
       "status": "delayed_or_eod",
       "previous_close": 156.92,
-      "change_pct": -2.045628345653827,
-      "regularMarketVolume": 1361590,
+      "change_pct": -1.962783583991834,
+      "regularMarketVolume": 1654671,
       "regularMarketDayHigh": 156.92,
       "regularMarketDayLow": 152.26,
-      "fiftyTwoWeekHigh": 247.8,
+      "fiftyTwoWeekHigh": 243.4,
       "fiftyTwoWeekLow": 152.26,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:tataconsumer",
@@ -1648,9 +1648,9 @@
       "unit": "INR/share",
       "symbol": "TATACONSUM.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1129.2,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1134.1,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Tata Consumer Products Limited",
       "exchange": "NSI",
@@ -1658,13 +1658,13 @@
       "source_url": "https://finance.yahoo.com/quote/TATACONSUM.NS",
       "status": "delayed_or_eod",
       "previous_close": 1154.9,
-      "change_pct": -2.225300891852111,
-      "regularMarketVolume": 586195,
+      "change_pct": -1.8010217334834322,
+      "regularMarketVolume": 904497,
       "regularMarketDayHigh": 1151.8,
       "regularMarketDayLow": 1120.0,
       "fiftyTwoWeekHigh": 1282.7,
       "fiftyTwoWeekLow": 916.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:varunbev",
@@ -1674,9 +1674,9 @@
       "unit": "INR/share",
       "symbol": "VBL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 425.7,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 427.25,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Varun Beverages Limited",
       "exchange": "NSI",
@@ -1684,13 +1684,13 @@
       "source_url": "https://finance.yahoo.com/quote/VBL.NS",
       "status": "delayed_or_eod",
       "previous_close": 428.0,
-      "change_pct": -0.5373831775700944,
-      "regularMarketVolume": 3093505,
+      "change_pct": -0.17523364485981796,
+      "regularMarketVolume": 4122817,
       "regularMarketDayHigh": 432.0,
       "regularMarketDayLow": 422.25,
       "fiftyTwoWeekHigh": 555.8,
       "fiftyTwoWeekLow": 381.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:balrampur",
@@ -1700,9 +1700,9 @@
       "unit": "INR/share",
       "symbol": "BALRAMCHIN.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 637.1,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 634.45,
+      "asof": "2026-12-22T09:59:59+00:00",
       "currency": "INR",
       "provider_name": "Balrampur Chini Mills Limited",
       "exchange": "NSI",
@@ -1710,13 +1710,13 @@
       "source_url": "https://finance.yahoo.com/quote/BALRAMCHIN.NS",
       "status": "delayed_or_eod",
       "previous_close": 641.9,
-      "change_pct": -0.7477800280417446,
-      "regularMarketVolume": 174476,
+      "change_pct": -1.1606169185231274,
+      "regularMarketVolume": 213089,
       "regularMarketDayHigh": 640.9,
       "regularMarketDayLow": 628.15,
       "fiftyTwoWeekHigh": 780.95,
       "fiftyTwoWeekLow": 393.55,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:polycab",
@@ -1726,9 +1726,9 @@
       "unit": "INR/share",
       "symbol": "POLYCAB.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 7235.5,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 7260.5,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Polycab India Limited",
       "exchange": "NSI",
@@ -1736,13 +1736,13 @@
       "source_url": "https://finance.yahoo.com/quote/POLYCAB.NS",
       "status": "delayed_or_eod",
       "previous_close": 7350.0,
-      "change_pct": -1.5578231292517009,
-      "regularMarketVolume": 223668,
+      "change_pct": -1.2176870748299318,
+      "regularMarketVolume": 301792,
       "regularMarketDayHigh": 7358.0,
       "regularMarketDayLow": 7190.0,
       "fiftyTwoWeekHigh": 10126.0,
       "fiftyTwoWeekLow": 6663.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:havells",
@@ -1752,9 +1752,9 @@
       "unit": "INR/share",
       "symbol": "HAVELLS.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1042.4,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1042.9,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Havells India Limited",
       "exchange": "NSI",
@@ -1762,13 +1762,13 @@
       "source_url": "https://finance.yahoo.com/quote/HAVELLS.NS",
       "status": "delayed_or_eod",
       "previous_close": 1052.0,
-      "change_pct": -0.9125475285171047,
-      "regularMarketVolume": 140832,
+      "change_pct": -0.8650190114068312,
+      "regularMarketVolume": 193154,
       "regularMarketDayHigh": 1056.7,
       "regularMarketDayLow": 1030.7,
       "fiftyTwoWeekHigh": 1514.7,
       "fiftyTwoWeekLow": 999.2,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:dixon",
@@ -1778,9 +1778,9 @@
       "unit": "INR/share",
       "symbol": "DIXON.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 12593.0,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 12605.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Dixon Technologies (India) Limited",
       "exchange": "NSI",
@@ -1788,13 +1788,13 @@
       "source_url": "https://finance.yahoo.com/quote/DIXON.NS",
       "status": "delayed_or_eod",
       "previous_close": 12740.0,
-      "change_pct": -1.1538461538461497,
-      "regularMarketVolume": 159701,
+      "change_pct": -1.0596546310832067,
+      "regularMarketVolume": 194670,
       "regularMarketDayHigh": 12779.0,
       "regularMarketDayLow": 12505.0,
       "fiftyTwoWeekHigh": 15000.0,
       "fiftyTwoWeekLow": 9600.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:motherson",
@@ -1804,9 +1804,9 @@
       "unit": "INR/share",
       "symbol": "MOTHERSON.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 164.1,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 164.22,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Samvardhana Motherson International Limited",
       "exchange": "NSI",
@@ -1814,13 +1814,13 @@
       "source_url": "https://finance.yahoo.com/quote/MOTHERSON.NS",
       "status": "delayed_or_eod",
       "previous_close": 164.79,
-      "change_pct": -0.4187147278354231,
-      "regularMarketVolume": 7869133,
+      "change_pct": -0.3458947751683872,
+      "regularMarketVolume": 11815740,
       "regularMarketDayHigh": 165.35,
       "regularMarketDayLow": 162.17,
       "fiftyTwoWeekHigh": 174.98,
       "fiftyTwoWeekLow": 102.82,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:bharatforge",
@@ -1830,9 +1830,9 @@
       "unit": "INR/share",
       "symbol": "BHARATFORG.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1870.9,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1880.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Bharat Forge Limited",
       "exchange": "NSI",
@@ -1840,13 +1840,13 @@
       "source_url": "https://finance.yahoo.com/quote/BHARATFORG.NS",
       "status": "delayed_or_eod",
       "previous_close": 1880.0,
-      "change_pct": -0.48404255319148826,
-      "regularMarketVolume": 367238,
+      "change_pct": 0.0,
+      "regularMarketVolume": 631378,
       "regularMarketDayHigh": 1886.3,
       "regularMarketDayLow": 1849.6,
       "fiftyTwoWeekHigh": 2295.0,
       "fiftyTwoWeekLow": 1323.8,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:exide",
@@ -1856,9 +1856,9 @@
       "unit": "INR/share",
       "symbol": "EXIDEIND.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 398.3,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 397.4,
+      "asof": "2026-12-22T09:59:59+00:00",
       "currency": "INR",
       "provider_name": "Exide Industries Limited",
       "exchange": "NSI",
@@ -1866,13 +1866,13 @@
       "source_url": "https://finance.yahoo.com/quote/EXIDEIND.NS",
       "status": "delayed_or_eod",
       "previous_close": 401.0,
-      "change_pct": -0.6733167082294211,
-      "regularMarketVolume": 703431,
+      "change_pct": -0.8977556109725726,
+      "regularMarketVolume": 837046,
       "regularMarketDayHigh": 401.75,
       "regularMarketDayLow": 394.3,
       "fiftyTwoWeekHigh": 496.4,
       "fiftyTwoWeekLow": 287.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:amararaja",
@@ -1882,9 +1882,9 @@
       "unit": "INR/share",
       "symbol": "ARE&M.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 693.65,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 693.35,
+      "asof": "2026-12-22T10:00:01+00:00",
       "currency": "INR",
       "provider_name": "Amara Raja Energy & Mobility Limited",
       "exchange": "NSI",
@@ -1892,13 +1892,13 @@
       "source_url": "https://finance.yahoo.com/quote/ARE%26M.NS",
       "status": "delayed_or_eod",
       "previous_close": 700.75,
-      "change_pct": -1.0132001427042514,
-      "regularMarketVolume": 218360,
+      "change_pct": -1.0560114163396306,
+      "regularMarketVolume": 268360,
       "regularMarketDayHigh": 702.7,
       "regularMarketDayLow": 686.1,
       "fiftyTwoWeekHigh": 1017.3,
       "fiftyTwoWeekLow": 670.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:bajajauto",
@@ -1908,9 +1908,9 @@
       "unit": "INR/share",
       "symbol": "BAJAJ-AUTO.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 10290.0,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 10359.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Bajaj Auto Limited",
       "exchange": "NSI",
@@ -1918,13 +1918,13 @@
       "source_url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS",
       "status": "delayed_or_eod",
       "previous_close": 10380.0,
-      "change_pct": -0.8670520231213841,
-      "regularMarketVolume": 101863,
+      "change_pct": -0.2023121387283222,
+      "regularMarketVolume": 145112,
       "regularMarketDayHigh": 10396.0,
       "regularMarketDayLow": 10192.0,
       "fiftyTwoWeekHigh": 12470.0,
       "fiftyTwoWeekLow": 8624.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:heromoto",
@@ -1934,9 +1934,9 @@
       "unit": "INR/share",
       "symbol": "HEROMOTOCO.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 5261.5,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 5276.5,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Hero MotoCorp Limited",
       "exchange": "NSI",
@@ -1944,13 +1944,13 @@
       "source_url": "https://finance.yahoo.com/quote/HEROMOTOCO.NS",
       "status": "delayed_or_eod",
       "previous_close": 5314.0,
-      "change_pct": -0.9879563417388049,
-      "regularMarketVolume": 192299,
+      "change_pct": -0.7056831012420051,
+      "regularMarketVolume": 262743,
       "regularMarketDayHigh": 5300.5,
       "regularMarketDayLow": 5209.0,
       "fiftyTwoWeekHigh": 6049.0,
       "fiftyTwoWeekLow": 4671.5,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:ambuja",
@@ -1960,9 +1960,9 @@
       "unit": "INR/share",
       "symbol": "AMBUJACEM.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 316.8,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 323.7,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Ambuja Cements Limited",
       "exchange": "NSI",
@@ -1970,13 +1970,13 @@
       "source_url": "https://finance.yahoo.com/quote/AMBUJACEM.NS",
       "status": "delayed_or_eod",
       "previous_close": 324.25,
-      "change_pct": -2.2976098689282964,
-      "regularMarketVolume": 2926853,
+      "change_pct": -0.16962220508867087,
+      "regularMarketVolume": 4273920,
       "regularMarketDayHigh": 326.25,
-      "regularMarketDayLow": 316.0,
+      "regularMarketDayLow": 315.5,
       "fiftyTwoWeekHigh": 573.1,
-      "fiftyTwoWeekLow": 316.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fiftyTwoWeekLow": 315.5,
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:gesco",
@@ -1986,9 +1986,9 @@
       "unit": "INR/share",
       "symbol": "GESHIP.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1581.1,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1584.3,
+      "asof": "2026-12-22T10:00:04+00:00",
       "currency": "INR",
       "provider_name": "The Great Eastern Shipping Company Limited",
       "exchange": "NSI",
@@ -1996,13 +1996,13 @@
       "source_url": "https://finance.yahoo.com/quote/GESHIP.NS",
       "status": "delayed_or_eod",
       "previous_close": 1579.2,
-      "change_pct": 0.12031408308004199,
-      "regularMarketVolume": 329834,
+      "change_pct": 0.32294832826746944,
+      "regularMarketVolume": 500031,
       "regularMarketDayHigh": 1602.1,
       "regularMarketDayLow": 1557.8,
       "fiftyTwoWeekHigh": 1798.0,
       "fiftyTwoWeekLow": 1065.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:concor",
@@ -2012,9 +2012,9 @@
       "unit": "INR/share",
       "symbol": "CONCOR.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 402.65,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 405.8,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Container Corporation of India Limited",
       "exchange": "NSI",
@@ -2022,13 +2022,13 @@
       "source_url": "https://finance.yahoo.com/quote/CONCOR.NS",
       "status": "delayed_or_eod",
       "previous_close": 400.3,
-      "change_pct": 0.5870597052210824,
-      "regularMarketVolume": 1783667,
-      "regularMarketDayHigh": 402.7,
+      "change_pct": 1.3739695228578652,
+      "regularMarketVolume": 2132666,
+      "regularMarketDayHigh": 406.25,
       "regularMarketDayLow": 393.85,
       "fiftyTwoWeekHigh": 543.7,
       "fiftyTwoWeekLow": 393.85,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:welspunliving",
@@ -2038,9 +2038,9 @@
       "unit": "INR/share",
       "symbol": "WELSPUNLIV.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 263.0,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 261.2,
+      "asof": "2026-12-22T10:00:00+00:00",
       "currency": "INR",
       "provider_name": "Welspun Living Limited",
       "exchange": "NSI",
@@ -2048,13 +2048,13 @@
       "source_url": "https://finance.yahoo.com/quote/WELSPUNLIV.NS",
       "status": "delayed_or_eod",
       "previous_close": 275.35,
-      "change_pct": -4.485200653713461,
-      "regularMarketVolume": 4687271,
+      "change_pct": -5.138914109315429,
+      "regularMarketVolume": 6294711,
       "regularMarketDayHigh": 273.35,
       "regularMarketDayLow": 258.15,
       "fiftyTwoWeekHigh": 302.85,
       "fiftyTwoWeekLow": 107.1,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:vardhman",
@@ -2064,9 +2064,9 @@
       "unit": "INR/share",
       "symbol": "VTL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 503.8,
-      "asof": "2026-12-22T09:01:37+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 504.9,
+      "asof": "2026-12-22T09:59:59+00:00",
       "currency": "INR",
       "provider_name": "Vardhman Textiles Limited",
       "exchange": "NSI",
@@ -2074,13 +2074,13 @@
       "source_url": "https://finance.yahoo.com/quote/VTL.NS",
       "status": "delayed_or_eod",
       "previous_close": 518.45,
-      "change_pct": -2.8257305429646107,
-      "regularMarketVolume": 163031,
+      "change_pct": -2.613559648953623,
+      "regularMarketVolume": 244189,
       "regularMarketDayHigh": 519.0,
       "regularMarketDayLow": 502.25,
       "fiftyTwoWeekHigh": 688.0,
       "fiftyTwoWeekLow": 391.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:jkpaper",
@@ -2090,9 +2090,9 @@
       "unit": "INR/share",
       "symbol": "JKPAPER.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 348.6,
-      "asof": "2026-12-22T09:00:32+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 350.0,
+      "asof": "2026-12-22T09:59:58+00:00",
       "currency": "INR",
       "provider_name": "JK Paper Limited",
       "exchange": "NSI",
@@ -2100,13 +2100,13 @@
       "source_url": "https://finance.yahoo.com/quote/JKPAPER.NS",
       "status": "delayed_or_eod",
       "previous_close": 349.35,
-      "change_pct": -0.2146844139115478,
-      "regularMarketVolume": 106045,
-      "regularMarketDayHigh": 350.95,
+      "change_pct": 0.18605982538999477,
+      "regularMarketVolume": 169795,
+      "regularMarketDayHigh": 351.45,
       "regularMarketDayLow": 346.75,
       "fiftyTwoWeekHigh": 442.0,
       "fiftyTwoWeekLow": 304.85,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:waaree",
@@ -2116,9 +2116,9 @@
       "unit": "INR/share",
       "symbol": "WAAREEENER.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1902.0,
-      "asof": "2026-12-22T09:02:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1923.5,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Waaree Energies Limited",
       "exchange": "NSI",
@@ -2126,13 +2126,13 @@
       "source_url": "https://finance.yahoo.com/quote/WAAREEENER.NS",
       "status": "delayed_or_eod",
       "previous_close": 2000.0,
-      "change_pct": -4.900000000000004,
-      "regularMarketVolume": 3463552,
+      "change_pct": -3.8250000000000006,
+      "regularMarketVolume": 4290433,
       "regularMarketDayHigh": 2008.9,
       "regularMarketDayLow": 1892.0,
       "fiftyTwoWeekHigh": 3557.0,
       "fiftyTwoWeekLow": 1892.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:cipla",
@@ -2142,9 +2142,9 @@
       "unit": "INR/share",
       "symbol": "CIPLA.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1515.6,
-      "asof": "2026-12-22T09:02:06+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1513.4,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Cipla Limited",
       "exchange": "NSI",
@@ -2152,13 +2152,13 @@
       "source_url": "https://finance.yahoo.com/quote/CIPLA.NS",
       "status": "delayed_or_eod",
       "previous_close": 1525.6,
-      "change_pct": -0.6554798112218152,
-      "regularMarketVolume": 810550,
+      "change_pct": -0.7996853696906059,
+      "regularMarketVolume": 1149279,
       "regularMarketDayHigh": 1537.0,
       "regularMarketDayLow": 1508.7,
       "fiftyTwoWeekHigh": 1594.9,
       "fiftyTwoWeekLow": 1165.7,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:aurobindo",
@@ -2168,9 +2168,9 @@
       "unit": "INR/share",
       "symbol": "AUROPHARMA.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1958.9,
-      "asof": "2026-12-22T09:02:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1962.1,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Aurobindo Pharma Limited",
       "exchange": "NSI",
@@ -2178,13 +2178,13 @@
       "source_url": "https://finance.yahoo.com/quote/AUROPHARMA.NS",
       "status": "delayed_or_eod",
       "previous_close": 1939.2,
-      "change_pct": 1.0158828382838214,
-      "regularMarketVolume": 648611,
+      "change_pct": 1.180899339933994,
+      "regularMarketVolume": 843762,
       "regularMarketDayHigh": 1968.0,
       "regularMarketDayLow": 1936.1,
-      "fiftyTwoWeekHigh": 1968.0,
+      "fiftyTwoWeekHigh": 1978.0,
       "fiftyTwoWeekLow": 1106.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:kalyan",
@@ -2194,9 +2194,9 @@
       "unit": "INR/share",
       "symbol": "KALYANKJIL.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 696.65,
-      "asof": "2026-12-22T09:02:02+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 701.0,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "Kalyan Jewellers India Limited",
       "exchange": "NSI",
@@ -2204,13 +2204,13 @@
       "source_url": "https://finance.yahoo.com/quote/KALYANKJIL.NS",
       "status": "delayed_or_eod",
       "previous_close": 684.35,
-      "change_pct": 1.7973259297143107,
-      "regularMarketVolume": 8476639,
+      "change_pct": 2.4329655877840306,
+      "regularMarketVolume": 9897515,
       "regularMarketDayHigh": 702.6,
       "regularMarketDayLow": 687.1,
       "fiftyTwoWeekHigh": 734.0,
       "fiftyTwoWeekLow": 327.05,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "stock:supremeind",
@@ -2220,9 +2220,9 @@
       "unit": "INR/share",
       "symbol": "SUPREMEIND.NS",
       "benchmark": "NSE equity (check provider legal entity after corporate actions)",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2923.0,
-      "asof": "2026-12-22T09:02:03+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2950.2,
+      "asof": "2026-12-22T10:09:26+00:00",
       "currency": "INR",
       "provider_name": "The Supreme Industries Limited",
       "exchange": "NSI",
@@ -2230,13 +2230,13 @@
       "source_url": "https://finance.yahoo.com/quote/SUPREMEIND.NS",
       "status": "delayed_or_eod",
       "previous_close": 2970.0,
-      "change_pct": -1.5824915824915853,
-      "regularMarketVolume": 48964,
+      "change_pct": -0.666666666666671,
+      "regularMarketVolume": 71552,
       "regularMarketDayHigh": 2984.5,
       "regularMarketDayLow": 2905.0,
       "fiftyTwoWeekHigh": 4074.8,
       "fiftyTwoWeekLow": 2877.5,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:gold",
@@ -2248,22 +2248,22 @@
       "benchmark": "COMEX gold futures",
       "unit": "USD/troy oz",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 3611.4,
-      "asof": "2026-12-22T08:52:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 3611.9,
+      "asof": "2026-12-22T16:43:15+00:00",
       "currency": "USD",
       "provider_name": "Gold Feb 27",
       "exchange": "CMX",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
       "previous_close": 3635.9,
-      "change_pct": -0.6738359140790462,
-      "regularMarketVolume": 32504,
+      "change_pct": -0.6600841607304897,
+      "regularMarketVolume": 86559,
       "regularMarketDayHigh": 3646.4,
-      "regularMarketDayLow": 3605.2,
+      "regularMarketDayLow": 3583.9,
       "fiftyTwoWeekHigh": 5586.2,
       "fiftyTwoWeekLow": 3425.2,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:silver",
@@ -2275,22 +2275,22 @@
       "benchmark": "COMEX silver futures",
       "unit": "USD/troy oz",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 41.47,
-      "asof": "2026-12-22T08:52:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 41.495,
+      "asof": "2026-12-22T16:43:03+00:00",
       "currency": "USD",
       "provider_name": "Silver Mar 27",
       "exchange": "CMX",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/SI%3DF",
       "previous_close": 42.306,
-      "change_pct": -1.976079043161727,
-      "regularMarketVolume": 11881,
+      "change_pct": -1.9169857703399074,
+      "regularMarketVolume": 31332,
       "regularMarketDayHigh": 42.515,
-      "regularMarketDayLow": 41.295,
+      "regularMarketDayLow": 40.88,
       "fiftyTwoWeekHigh": 121.3,
       "fiftyTwoWeekLow": 40.052,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:pallad",
@@ -2302,22 +2302,22 @@
       "benchmark": "NYMEX palladium futures",
       "unit": "USD/troy oz",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 904.0,
-      "asof": "2026-12-22T08:51:52+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 903.0,
+      "asof": "2026-12-22T16:42:39+00:00",
       "currency": "USD",
       "provider_name": "Palladium Mar 27",
       "exchange": "NYM",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/PA%3DF",
       "previous_close": 914.1,
-      "change_pct": -1.104911935236852,
-      "regularMarketVolume": 1057,
+      "change_pct": -1.2143091565474218,
+      "regularMarketVolume": 3002,
       "regularMarketDayHigh": 920.0,
-      "regularMarketDayLow": 899.0,
+      "regularMarketDayLow": 898.0,
       "fiftyTwoWeekHigh": 2169.9,
       "fiftyTwoWeekLow": 831.1,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:platinum",
@@ -2329,22 +2329,22 @@
       "benchmark": "NYMEX platinum futures",
       "unit": "USD/troy oz",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1311.3,
-      "asof": "2026-12-22T08:51:10+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1309.3,
+      "asof": "2026-12-22T16:43:16+00:00",
       "currency": "USD",
       "provider_name": "Platinum Jan 27",
       "exchange": "NYM",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/PL%3DF",
       "previous_close": 1315.7,
-      "change_pct": -0.33442274074637623,
-      "regularMarketVolume": 5603,
-      "regularMarketDayHigh": 1327.0,
-      "regularMarketDayLow": 1302.2,
+      "change_pct": -0.48643307744927755,
+      "regularMarketVolume": 21047,
+      "regularMarketDayHigh": 1327.3,
+      "regularMarketDayLow": 1296.9,
       "fiftyTwoWeekHigh": 2852.4,
       "fiftyTwoWeekLow": 1241.4,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:diamonds",
@@ -2353,7 +2353,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:copper",
@@ -2365,22 +2365,22 @@
       "benchmark": "COMEX copper futures",
       "unit": "USD/lb",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 5.4525,
-      "asof": "2026-12-22T08:52:04+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 5.4585,
+      "asof": "2026-12-22T16:43:12+00:00",
       "currency": "USD",
       "provider_name": "Copper Mar 27",
       "exchange": "CMX",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/HG%3DF",
       "previous_close": 5.4825,
-      "change_pct": -0.5471956224350261,
-      "regularMarketVolume": 6286,
+      "change_pct": -0.4377564979480164,
+      "regularMarketVolume": 22627,
       "regularMarketDayHigh": 5.511,
-      "regularMarketDayLow": 5.4455,
+      "regularMarketDayLow": 5.409,
       "fiftyTwoWeekHigh": 6.83,
       "fiftyTwoWeekLow": 5.191,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:alum",
@@ -2389,7 +2389,7 @@
       "kind": "commodity",
       "status": "monthly_reference",
       "reason": "Monthly reference, not a live price",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
       "price": 3091.6438095238,
       "asof": "2026-11-01",
       "unit": "USD/tonne",
@@ -2404,7 +2404,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:bauxite",
@@ -2413,7 +2413,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:zinc",
@@ -2422,7 +2422,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:lead",
@@ -2431,7 +2431,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:nickel",
@@ -2440,7 +2440,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:tin",
@@ -2449,7 +2449,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:ironore",
@@ -2458,7 +2458,7 @@
       "kind": "commodity",
       "status": "monthly_reference",
       "reason": "Monthly reference, not a live price",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
       "price": 93.4238095238,
       "asof": "2026-11-01",
       "unit": "USD/dry metric tonne",
@@ -2473,7 +2473,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:hrc",
@@ -2482,7 +2482,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:scrap",
@@ -2491,7 +2491,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:ferroalloy",
@@ -2500,7 +2500,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:limestone",
@@ -2509,7 +2509,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:cement",
@@ -2518,7 +2518,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:tio2",
@@ -2527,7 +2527,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:lithium",
@@ -2536,7 +2536,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:cobalt",
@@ -2545,7 +2545,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:graphite",
@@ -2554,7 +2554,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:ree",
@@ -2563,7 +2563,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:antimony",
@@ -2572,7 +2572,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:uranium",
@@ -2581,7 +2581,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:chips",
@@ -2590,7 +2590,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:poly",
@@ -2599,7 +2599,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:fluorspar",
@@ -2608,7 +2608,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:crude",
@@ -2620,22 +2620,22 @@
       "benchmark": "ICE Brent futures",
       "unit": "USD/barrel",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 89.15,
-      "asof": "2026-12-22T08:51:49+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 91.23,
+      "asof": "2026-12-22T16:43:17+00:00",
       "currency": "USD",
       "provider_name": "Brent Crude Oil Last Day Financial Futures",
       "exchange": "NYM",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
       "previous_close": 88.59,
-      "change_pct": 0.63212552206795,
-      "regularMarketVolume": 3403,
-      "regularMarketDayHigh": 89.42,
+      "change_pct": 2.980020318320342,
+      "regularMarketVolume": 20126,
+      "regularMarketDayHigh": 92.02,
       "regularMarketDayLow": 88.13,
       "fiftyTwoWeekHigh": 126.1,
       "fiftyTwoWeekLow": 59.45,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:dubai",
@@ -2644,7 +2644,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:diesel",
@@ -2653,7 +2653,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:jet",
@@ -2662,7 +2662,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:lpg",
@@ -2671,7 +2671,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:naphtha",
@@ -2680,7 +2680,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:petcoke",
@@ -2689,7 +2689,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:bitumen",
@@ -2698,7 +2698,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:gasoline",
@@ -2710,22 +2710,22 @@
       "benchmark": "NYMEX RBOB gasoline futures",
       "unit": "USD/gallon",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 2.4822,
-      "asof": "2026-12-22T08:51:54+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 2.5136,
+      "asof": "2026-12-22T16:43:12+00:00",
       "currency": "USD",
       "provider_name": "RBOB Gasoline Feb 27",
       "exchange": "NYM",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/RB%3DF",
       "previous_close": 2.4711,
-      "change_pct": 0.4491926672332225,
-      "regularMarketVolume": 2359,
-      "regularMarketDayHigh": 2.4921,
+      "change_pct": 1.7198818340010469,
+      "regularMarketVolume": 20983,
+      "regularMarketDayHigh": 2.5387,
       "regularMarketDayLow": 2.4657,
       "fiftyTwoWeekHigh": 3.8232,
       "fiftyTwoWeekLow": 1.6656,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:lng",
@@ -2734,7 +2734,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:natgas",
@@ -2746,22 +2746,22 @@
       "benchmark": "NYMEX Henry Hub futures",
       "unit": "USD/MMBtu",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 3.604,
-      "asof": "2026-12-22T08:52:05+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 3.57,
+      "asof": "2026-12-22T16:43:09+00:00",
       "currency": "USD",
       "provider_name": "Natural Gas Jan 27",
       "exchange": "NYM",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/NG%3DF",
       "previous_close": 3.499,
-      "change_pct": 3.0008573878250955,
-      "regularMarketVolume": 16832,
+      "change_pct": 2.0291511860531575,
+      "regularMarketVolume": 71287,
       "regularMarketDayHigh": 3.654,
       "regularMarketDayLow": 3.484,
       "fiftyTwoWeekHigh": 7.827,
       "fiftyTwoWeekLow": 2.483,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:apmgas",
@@ -2770,7 +2770,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:coal",
@@ -2779,7 +2779,7 @@
       "kind": "commodity",
       "status": "monthly_reference",
       "reason": "Monthly reference, not a live price",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
       "price": 157.6607143,
       "asof": "2026-11-01",
       "unit": "USD/tonne",
@@ -2794,7 +2794,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:elec",
@@ -2803,7 +2803,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:ttf",
@@ -2812,7 +2812,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:plastics",
@@ -2821,7 +2821,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:ethylene",
@@ -2830,7 +2830,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:propylene",
@@ -2839,7 +2839,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:benzene",
@@ -2848,7 +2848,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:methanol",
@@ -2857,7 +2857,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:pta",
@@ -2866,7 +2866,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:meg",
@@ -2875,7 +2875,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:pvc",
@@ -2884,7 +2884,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:styrene",
@@ -2893,7 +2893,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:vam",
@@ -2902,7 +2902,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:carbonblack",
@@ -2911,7 +2911,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:caustic",
@@ -2920,7 +2920,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:sodaash",
@@ -2929,7 +2929,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:sbr",
@@ -2938,7 +2938,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:phenol",
@@ -2947,7 +2947,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:api",
@@ -2956,7 +2956,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:palm",
@@ -2965,7 +2965,7 @@
       "kind": "commodity",
       "status": "monthly_reference",
       "reason": "Monthly reference, not a live price",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
       "price": 1013.6358902105,
       "asof": "2026-11-01",
       "unit": "USD/tonne",
@@ -2983,22 +2983,22 @@
       "benchmark": "ICE cotton futures",
       "unit": "US cents/lb",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 89.51,
-      "asof": "2026-12-22T08:41:26+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 89.96,
+      "asof": "2026-12-22T16:33:02+00:00",
       "currency": "USX",
       "provider_name": "Cotton Mar 27",
       "exchange": "NYB",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/CT%3DF",
       "previous_close": 89.6,
-      "change_pct": -0.10044642857142128,
-      "regularMarketVolume": 2790,
-      "regularMarketDayHigh": 89.9,
-      "regularMarketDayLow": 89.3,
+      "change_pct": 0.4017857142857073,
+      "regularMarketVolume": 12127,
+      "regularMarketDayHigh": 90.35,
+      "regularMarketDayLow": 89.26,
       "fiftyTwoWeekHigh": 92.85,
       "fiftyTwoWeekLow": 60.71,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:sugar",
@@ -3010,22 +3010,22 @@
       "benchmark": "ICE sugar no.11 futures",
       "unit": "US cents/lb",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 17.49,
-      "asof": "2026-12-22T08:41:30+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 17.38,
+      "asof": "2026-12-22T16:33:10+00:00",
       "currency": "USX",
       "provider_name": "Sugar #11 Mar 27",
       "exchange": "NYB",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/SB%3DF",
       "previous_close": 17.56,
-      "change_pct": -0.39863325740319144,
-      "regularMarketVolume": 2722,
-      "regularMarketDayHigh": 17.56,
-      "regularMarketDayLow": 17.47,
+      "change_pct": -1.0250569476081939,
+      "regularMarketVolume": 42206,
+      "regularMarketDayHigh": 17.65,
+      "regularMarketDayLow": 17.36,
       "fiftyTwoWeekHigh": 21.29,
       "fiftyTwoWeekLow": 13.22,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:wheat",
@@ -3037,22 +3037,22 @@
       "benchmark": "CBOT wheat futures",
       "unit": "US cents/bushel",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 556.75,
-      "asof": "2026-12-22T08:50:21+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 547.0,
+      "asof": "2026-12-22T16:43:03+00:00",
       "currency": "USX",
       "provider_name": "Chicago SRW Wheat Futures,Mar-2",
       "exchange": "CBT",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/ZW%3DF",
       "previous_close": 557.5,
-      "change_pct": -0.1345291479820654,
-      "regularMarketVolume": 2978,
+      "change_pct": -1.8834080717488821,
+      "regularMarketVolume": 33771,
       "regularMarketDayHigh": 558.75,
-      "regularMarketDayLow": 556.0,
+      "regularMarketDayLow": 546.75,
       "fiftyTwoWeekHigh": 775.75,
       "fiftyTwoWeekLow": 501.5,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:rice",
@@ -3064,22 +3064,22 @@
       "benchmark": "CBOT rough rice futures",
       "unit": "USD/cwt",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 19.745,
-      "asof": "2026-12-22T01:53:59+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 19.605,
+      "asof": "2026-12-22T16:42:06+00:00",
       "currency": "USD",
       "provider_name": "Rough Rice Futures,Mar-2027",
       "exchange": "CBT",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/ZR%3DF",
       "previous_close": 19.7,
-      "change_pct": 0.22842639593909642,
-      "regularMarketVolume": 24,
-      "regularMarketDayHigh": 19.75,
-      "regularMarketDayLow": 19.71,
-      "fiftyTwoWeekHigh": 19.75,
+      "change_pct": -0.4822335025380653,
+      "regularMarketVolume": 518,
+      "regularMarketDayHigh": 19.87,
+      "regularMarketDayLow": 19.5,
+      "fiftyTwoWeekHigh": 19.87,
       "fiftyTwoWeekLow": 9.33,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:maize",
@@ -3091,22 +3091,22 @@
       "benchmark": "CBOT corn futures",
       "unit": "US cents/bushel",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 446.5,
-      "asof": "2026-12-22T08:51:01+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 440.5,
+      "asof": "2026-12-22T16:43:09+00:00",
       "currency": "USX",
       "provider_name": "Corn Futures,Mar-2027",
       "exchange": "CBT",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/ZC%3DF",
       "previous_close": 448.75,
-      "change_pct": -0.5013927576601684,
-      "regularMarketVolume": 17319,
+      "change_pct": -1.838440111420614,
+      "regularMarketVolume": 111811,
       "regularMarketDayHigh": 449.5,
-      "regularMarketDayLow": 445.75,
+      "regularMarketDayLow": 440.25,
       "fiftyTwoWeekHigh": 544.5,
       "fiftyTwoWeekLow": 398.5,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:soyoil",
@@ -3118,22 +3118,22 @@
       "benchmark": "CBOT soybean oil futures",
       "unit": "US cents/lb",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 59.05,
-      "asof": "2026-12-22T08:50:43+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 58.74,
+      "asof": "2026-12-22T16:43:12+00:00",
       "currency": "USX",
       "provider_name": "Soybean Oil Futures,Mar-2027",
       "exchange": "CBT",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/ZL%3DF",
       "previous_close": 59.17,
-      "change_pct": -0.20280547574785812,
-      "regularMarketVolume": 8960,
-      "regularMarketDayHigh": 59.37,
-      "regularMarketDayLow": 58.82,
+      "change_pct": -0.7267196214297833,
+      "regularMarketVolume": 51692,
+      "regularMarketDayHigh": 59.71,
+      "regularMarketDayLow": 58.56,
       "fiftyTwoWeekHigh": 79.69,
-      "fiftyTwoWeekLow": 47.87,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fiftyTwoWeekLow": 48.0,
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:sunoil",
@@ -3142,7 +3142,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:mustard",
@@ -3151,7 +3151,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:copra",
@@ -3160,7 +3160,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:natrub",
@@ -3169,7 +3169,7 @@
       "kind": "commodity",
       "status": "monthly_reference",
       "reason": "Monthly reference, not a live price",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
       "price": 122.3124080124,
       "asof": "2026-11-01",
       "unit": "US cents/kg",
@@ -3187,22 +3187,22 @@
       "benchmark": "ICE cocoa futures",
       "unit": "USD/tonne",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 5822.0,
-      "asof": "2026-12-21T18:29:58+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 5754.0,
+      "asof": "2026-12-22T16:33:00+00:00",
       "currency": "USD",
       "provider_name": "Cocoa May 27",
       "exchange": "NYB",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/CC%3DF",
-      "previous_close": 5774.0,
-      "change_pct": 0.8313127814340238,
-      "regularMarketVolume": 0,
-      "regularMarketDayHigh": 5769.0,
-      "regularMarketDayLow": 5535.0,
+      "previous_close": 5710.0,
+      "change_pct": 0.7705779334500784,
+      "regularMarketVolume": 16284,
+      "regularMarketDayHigh": 5870.0,
+      "regularMarketDayLow": 5740.0,
       "fiftyTwoWeekHigh": 6675.0,
       "fiftyTwoWeekLow": 2798.0,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:coffee",
@@ -3214,22 +3214,22 @@
       "benchmark": "ICE arabica coffee futures",
       "unit": "US cents/lb",
       "quote_type": "Futures benchmark; basis differs from physical procurement",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 279.7,
-      "asof": "2026-12-21T18:29:58+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 282.6,
+      "asof": "2026-12-22T16:33:11+00:00",
       "currency": "USX",
       "provider_name": "Coffee May 27",
       "exchange": "NYB",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/KC%3DF",
-      "previous_close": 278.45,
-      "change_pct": 0.44891362901777754,
-      "regularMarketVolume": 0,
-      "regularMarketDayHigh": 289.45,
-      "regularMarketDayLow": 281.35,
+      "previous_close": 286.35,
+      "change_pct": -1.3095861707700385,
+      "regularMarketVolume": 9421,
+      "regularMarketDayHigh": 291.0,
+      "regularMarketDayLow": 281.7,
       "fiftyTwoWeekHigh": 383.85,
       "fiftyTwoWeekLow": 242.7,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:tea",
@@ -3238,7 +3238,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:milk",
@@ -3247,7 +3247,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:ethanol",
@@ -3256,7 +3256,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:pulp",
@@ -3265,7 +3265,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:tobacco",
@@ -3274,7 +3274,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:spices",
@@ -3283,7 +3283,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:shrimp",
@@ -3292,7 +3292,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:castor",
@@ -3301,7 +3301,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:lumber",
@@ -3310,7 +3310,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:urea",
@@ -3319,7 +3319,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:ammonia",
@@ -3328,7 +3328,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:dap",
@@ -3337,7 +3337,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:potash",
@@ -3346,7 +3346,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:sulphur",
@@ -3355,7 +3355,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:drybulk",
@@ -3364,7 +3364,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:crudetanker",
@@ -3373,7 +3373,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:container",
@@ -3382,7 +3382,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:bunker",
@@ -3391,7 +3391,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:eua",
@@ -3400,7 +3400,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:ccts",
@@ -3409,7 +3409,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:rec",
@@ -3418,7 +3418,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "commodity:vcm",
@@ -3427,7 +3427,7 @@
       "kind": "commodity",
       "status": "unavailable",
       "reason": "No configured public price feed for this physical market",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00"
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "macro:usdinr",
@@ -3437,9 +3437,9 @@
       "symbol": "INR=X",
       "unit": "INR/USD",
       "benchmark": "USD / INR",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 92.715,
-      "asof": "2026-12-22T09:02:06+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 92.78,
+      "asof": "2026-12-22T14:49:51+00:00",
       "currency": "INR",
       "provider_name": "USD/INR",
       "exchange": "CCY",
@@ -3447,13 +3447,13 @@
       "source_url": "https://finance.yahoo.com/quote/INR%3DX",
       "status": "delayed_or_eod",
       "previous_close": 92.36,
-      "change_pct": 0.3843655262018242,
+      "change_pct": 0.4547423126894712,
       "regularMarketVolume": 0,
-      "regularMarketDayHigh": 92.7225,
+      "regularMarketDayHigh": 92.795,
       "regularMarketDayLow": 92.355,
       "fiftyTwoWeekHigh": 97.0541,
       "fiftyTwoWeekLow": 85.8629,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "macro:eurusd",
@@ -3463,9 +3463,9 @@
       "symbol": "EURUSD=X",
       "unit": "USD/EUR",
       "benchmark": "EUR / USD",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 1.0715,
-      "asof": "2026-12-22T09:01:10+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 1.0702,
+      "asof": "2026-12-22T16:53:11+00:00",
       "currency": "USD",
       "provider_name": "EUR/USD",
       "exchange": "CCY",
@@ -3473,13 +3473,13 @@
       "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX",
       "status": "delayed_or_eod",
       "previous_close": 1.0709,
-      "change_pct": 0.056027640302547255,
+      "change_pct": -0.0653655803529718,
       "regularMarketVolume": 0,
-      "regularMarketDayHigh": 1.0715,
+      "regularMarketDayHigh": 1.0722,
       "regularMarketDayLow": 1.0678,
       "fiftyTwoWeekHigh": 1.2024,
       "fiftyTwoWeekLow": 1.0668,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     },
     {
       "id": "macro:nifty",
@@ -3489,23 +3489,23 @@
       "symbol": "^NSEI",
       "unit": "index points",
       "benchmark": "NIFTY 50",
-      "attempted_at": "2026-12-22T09:02:05.997967+00:00",
-      "price": 25406.65,
-      "asof": "2026-12-22T09:02:06+00:00",
+      "attempted_at": "2026-12-22T16:53:15.890714+00:00",
+      "price": 25465.2,
+      "asof": "2026-12-22T10:11:11+00:00",
       "currency": "INR",
       "provider_name": "NIFTY 50",
       "exchange": "NSI",
       "source": "Yahoo Finance public chart",
       "source_url": "https://finance.yahoo.com/quote/%5ENSEI",
       "status": "delayed_or_eod",
-      "previous_close": 25562.55,
-      "change_pct": -0.609876557698652,
+      "previous_close": 25728.6,
+      "change_pct": -1.0237634383526428,
       "regularMarketVolume": 0,
       "regularMarketDayHigh": 25609.55,
       "regularMarketDayLow": 25247.85,
       "fiftyTwoWeekHigh": 26373.2,
       "fiftyTwoWeekLow": 22179.9,
-      "fetched_at": "2026-12-22T09:02:05.997967+00:00"
+      "fetched_at": "2026-12-22T16:53:15.890714+00:00"
     }
   ]
 }
