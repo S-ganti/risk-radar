@@ -1,0 +1,1347 @@
+{
+ "_meta": {
+  "note": "Company cost map. input shares are ESTIMATES of each commodity as a share of operating cost, taken from annual-report commentary and segment disclosure. They are not company-reported figures. \"reach\" is a judgement about how an input-price change reaches profit.",
+  "asof": "2026-12-24",
+  "excluded": "12 banks, insurers and IT companies were dropped: they buy no material commodity inputs, so the tool had nothing to say about them.",
+  "spot_checks": [
+   {
+    "id": "interglobe",
+    "what": "Aircraft fuel, FY26",
+    "c": "jet",
+    "actual": 25389,
+    "kind": "equal",
+    "src": "https://www.goindigo.in/content/dam/s6web/in/en/assets/investor-relations/financial%20results/2025-26/q4-jan-to-mar-2026/Q4_FY26_Earnings_Presentation.pdf"
+   },
+   {
+    "id": "exide",
+    "what": "Lead, more than 70% of ₹12,174 cr materials, FY26",
+    "c": "lead",
+    "actual": 8522,
+    "kind": "floor",
+    "src": "https://www.goodreturns.in/company/exide-industries/director-report.html"
+   }
+  ],
+  "jet_check": {
+   "note": "WPI aviation fuel index against IndiGo reported fuel bill, change on a year earlier",
+   "rows": [
+    {
+     "q": "Apr to Jun 2026",
+     "index": 1.384,
+     "reported": 0.857
+    },
+    {
+     "q": "Jul to Sep 2026",
+     "index": 0.664,
+     "reported": 0.672
+    }
+   ],
+   "src": "https://www.goindigo.in/content/dam/s6web/in/en/assets/documents/2026-27/Investor_Presentation_29102026.pdf"
+  }
+ },
+ "companies": [
+  {
+   "id": "reliance",
+   "name": "Reliance Industries",
+   "sector": "Energy, petchem, retail, telecom",
+   "ticker": "RELIANCE.NS",
+   "reach": "through",
+   "reach_why": "Refined product prices follow crude; the exposure is the refining margin and inventory",
+   "inputs": {
+    "crude": 0.5,
+    "natgas": 0.04
+   },
+   "sells": {},
+   "basis": "O2C is the largest segment and crude the dominant cost (AR FY25). India imports 88.6% of its crude (PPAC).",
+   "group": "Refiners and gas"
+  },
+  {
+   "id": "bhartiairtel",
+   "name": "Bharti Airtel",
+   "sector": "Telecom",
+   "ticker": "BHARTIARTL.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "elec": 0.05,
+    "diesel": 0.03,
+    "chips": 0.02,
+    "copper": 0.01
+   },
+   "sells": {},
+   "basis": "Network energy (grid + tower diesel) is a disclosed cost line; imported electronics embed chip exposure.",
+   "group": "Infrastructure and transport"
+  },
+  {
+   "id": "hul",
+   "name": "Hindustan Unilever",
+   "sector": "FMCG",
+   "ticker": "HINDUNILVR.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "palm": 0.12,
+    "plastics": 0.06,
+    "tea": 0.05,
+    "sodaash": 0.02,
+    "milk": 0.02
+   },
+   "sells": {},
+   "basis": "AR flags palm-oil derivatives and crude-linked chemicals as key input-cost drivers; India is the world's largest palm importer.",
+   "group": "Food and household"
+  },
+  {
+   "id": "itc",
+   "name": "ITC",
+   "sector": "FMCG, tobacco, paper",
+   "ticker": "ITC.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "tobacco": 0.08,
+    "wheat": 0.06,
+    "pulp": 0.05,
+    "palm": 0.03,
+    "plastics": 0.03,
+    "milk": 0.02
+   },
+   "sells": {},
+   "basis": "AR names leaf tobacco, wheat, paperboard pulp, and edible oils as principal inputs; shares estimated.",
+   "group": "Food and household"
+  },
+  {
+   "id": "lt",
+   "name": "Larsen & Toubro",
+   "sector": "Engineering and construction",
+   "ticker": "LT.NS",
+   "reach": "late",
+   "reach_why": "Many contracts carry escalation clauses",
+   "inputs": {
+    "steel": 0.12,
+    "cement": 0.08,
+    "diesel": 0.04,
+    "copper": 0.03,
+    "alum": 0.02
+   },
+   "sells": {},
+   "basis": "Steel and cement are the largest bought-out EPC materials (AR commentary); contracts often carry escalation clauses.",
+   "group": "Infrastructure and transport"
+  },
+  {
+   "id": "sunpharma",
+   "name": "Sun Pharma",
+   "sector": "Pharmaceuticals",
+   "ticker": "SUNPHARMA.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "api": 0.18,
+    "plastics": 0.03
+   },
+   "sells": {},
+   "basis": "India imports ≥70% of many APIs/KSMs from China (Dept of Pharmaceuticals, 2026); in-house API plants partially offset.",
+   "group": "Pharma and chemicals"
+  },
+  {
+   "id": "maruti",
+   "name": "Maruti Suzuki",
+   "sector": "Automotive",
+   "ticker": "MARUTI.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "steel": 0.14,
+    "plastics": 0.07,
+    "alum": 0.05,
+    "chips": 0.05,
+    "copper": 0.03,
+    "pallad": 0.02,
+    "natrub": 0.01
+   },
+   "sells": {},
+   "basis": "Raw materials ≈ 75% of net sales (AR); steel largest. 2021 chip shortage forced production cuts.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "mm",
+   "name": "Mahindra & Mahindra",
+   "sector": "Automotive and farm",
+   "ticker": "M&M.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "steel": 0.13,
+    "plastics": 0.06,
+    "chips": 0.05,
+    "alum": 0.04,
+    "copper": 0.03,
+    "natrub": 0.01
+   },
+   "sells": {},
+   "basis": "Estimated: AR names steel, aluminum, and semiconductors as key inputs; cost shares not disclosed.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "ultratech",
+   "name": "UltraTech Cement",
+   "sector": "Cement",
+   "ticker": "ULTRACEMCO.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "coal": 0.12,
+    "petcoke": 0.1,
+    "limestone": 0.06,
+    "diesel": 0.06,
+    "elec": 0.06
+   },
+   "sells": {},
+   "basis": "Energy (coal/petcoke) plus freight (diesel) ≈ half of cement cost (AR commentary); captive limestone.",
+   "group": "Building materials"
+  },
+  {
+   "id": "ntpc",
+   "name": "NTPC",
+   "sector": "Power generation",
+   "ticker": "NTPC.NS",
+   "reach": "through",
+   "reach_why": "Regulated tariff recovers fuel cost",
+   "inputs": {
+    "coaldom": 0.55,
+    "natgas": 0.03
+   },
+   "sells": {},
+   "basis": "Fuel ≈ 60% of expenses but regulated tariffs pass fuel costs through to DISCOMs (AR).",
+   "group": "Power"
+  },
+  {
+   "id": "titan",
+   "name": "Titan",
+   "sector": "Jewellery and watches",
+   "ticker": "TITAN.NS",
+   "reach": "through",
+   "reach_why": "Retail gold price moves with the metal daily; inventory and duty are the exposure",
+   "inputs": {
+    "gold": 0.55,
+    "diamonds": 0.08
+   },
+   "sells": {},
+   "basis": "Jewellery ≈ 90% of revenue (AR); gold dominant. Record $72B national gold imports FY2025-26; duty 6%→15% w.e.f. 13 May 2026.",
+   "group": "Jewellers"
+  },
+  {
+   "id": "adaniports",
+   "name": "Adani Ports",
+   "sector": "Ports and logistics",
+   "ticker": "ADANIPORTS.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "diesel": 0.05,
+    "elec": 0.03
+   },
+   "sells": {},
+   "basis": "Fuel and power are the main commodity inputs; low overall intensity.",
+   "group": "Infrastructure and transport"
+  },
+  {
+   "id": "tatamotors",
+   "name": "Tata Motors Passenger Vehicles",
+   "sector": "Automotive",
+   "ticker": "TMPV.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "steel": 0.12,
+    "chips": 0.06,
+    "plastics": 0.06,
+    "alum": 0.05,
+    "copper": 0.03,
+    "lithium": 0.02,
+    "pallad": 0.02,
+    "natrub": 0.01
+   },
+   "sells": {},
+   "basis": "Steel largest input (AR); JLR lost ~100k units to the 2021 chip shortage; EVs add lithium exposure.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "tatasteel",
+   "name": "Tata Steel",
+   "sector": "Steelmaking",
+   "ticker": "TATASTEEL.NS",
+   "reach": "sells",
+   "reach_why": "Sells steel; the exposure is steel price less coking coal and ore",
+   "inputs": {
+    "metcoal": 0.25,
+    "elec": 0.06,
+    "ironore": 0.05,
+    "natgas": 0.02
+   },
+   "sells": {
+    "steel": 0.8
+   },
+   "basis": "Captive mines cover ~100% of Indian iron-ore needs; coking coal ~85% imported (Ministry of Steel). Produces steel, partly a price beneficiary.",
+   "group": "Metals and mining"
+  },
+  {
+   "id": "jswsteel",
+   "name": "JSW Steel",
+   "sector": "Steelmaking",
+   "ticker": "JSWSTEEL.NS",
+   "reach": "sells",
+   "reach_why": "Sells steel; the exposure is steel price less coking coal and ore",
+   "inputs": {
+    "metcoal": 0.25,
+    "ironore": 0.22,
+    "elec": 0.06
+   },
+   "sells": {
+    "steel": 0.8
+   },
+   "basis": "Limited captive ore, buys iron ore domestically, imports most coking coal (AR). Produces steel.",
+   "group": "Metals and mining"
+  },
+  {
+   "id": "hindalco",
+   "name": "Hindalco",
+   "sector": "Aluminum and copper",
+   "ticker": "HINDALCO.NS",
+   "reach": "sells",
+   "reach_why": "Sells aluminium",
+   "inputs": {
+    "alum": 0.2,
+    "coaldom": 0.15,
+    "bauxite": 0.05
+   },
+   "sells": {
+    "alum": 0.45
+   },
+   "basis": "Smelters run on captive coal power; Novelis largely passes aluminum prices through (AR). Produces aluminum.",
+   "group": "Metals and mining"
+  },
+  {
+   "id": "nestleindia",
+   "name": "Nestlé India",
+   "sector": "Food",
+   "ticker": "NESTLEIND.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "milk": 0.18,
+    "wheat": 0.05,
+    "palm": 0.04,
+    "sugar": 0.04,
+    "cocoa": 0.04,
+    "coffee": 0.03,
+    "plastics": 0.04
+   },
+   "sells": {},
+   "basis": "AR: fresh milk is the largest raw material; cocoa and coffee cost pressure flagged in FY2024-25.",
+   "group": "Food and household"
+  },
+  {
+   "id": "asianpaints",
+   "name": "Asian Paints",
+   "sector": "Paints",
+   "ticker": "ASIANPAINT.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "tio2": 0.18,
+    "plastics": 0.15,
+    "diesel": 0.02
+   },
+   "sells": {},
+   "basis": "Raw materials ≈ 55-60% of revenue (AR); TiO2 and crude-linked monomers dominate; TiO2 substantially imported.",
+   "group": "Building materials"
+  },
+  {
+   "id": "coalindia",
+   "name": "Coal India",
+   "sector": "Mining",
+   "ticker": "COALINDIA.NS",
+   "reach": "sells",
+   "reach_why": "Sells coal",
+   "inputs": {
+    "diesel": 0.08,
+    "elec": 0.02
+   },
+   "sells": {
+    "coaldom": 0.85
+   },
+   "basis": "World's largest coal miner; diesel for mining equipment is the main input. Produces coal, beneficiary of coal spikes.",
+   "group": "Metals and mining"
+  },
+  {
+   "id": "powergrid",
+   "name": "Power Grid",
+   "sector": "Transmission",
+   "ticker": "POWERGRID.NS",
+   "reach": "through",
+   "reach_why": "Regulated return",
+   "inputs": {
+    "alum": 0.03,
+    "steel": 0.03
+   },
+   "sells": {},
+   "basis": "Conductor metals matter for capex, not opex; regulated returns limit commodity risk.",
+   "group": "Power"
+  },
+  {
+   "id": "adanient",
+   "name": "Adani Enterprises",
+   "sector": "Incubator, coal trading, solar",
+   "ticker": "ADANIENT.NS",
+   "reach": "late",
+   "reach_why": "Coal trading margin, plus project businesses",
+   "inputs": {
+    "coal": 0.15,
+    "diesel": 0.03,
+    "poly": 0.03
+   },
+   "sells": {},
+   "basis": "Coal trading (IRM) legacy business; solar module manufacturing adds polysilicon exposure.",
+   "group": "Infrastructure and transport"
+  },
+  {
+   "id": "ongc",
+   "name": "ONGC",
+   "sector": "Oil and gas production",
+   "ticker": "ONGC.NS",
+   "reach": "sells",
+   "reach_why": "Sells crude and gas",
+   "inputs": {
+    "diesel": 0.04,
+    "steel": 0.03
+   },
+   "sells": {
+    "crude": 0.7,
+    "natgas": 0.15
+   },
+   "basis": "India's largest oil and gas producer, net beneficiary of energy price spikes; realizations track Brent.",
+   "hold": "ONGC's accounts include HPCL's refining business. The cost map covers only oil and gas production, so applying one to the other would be wrong.",
+   "group": "Oil producers"
+  },
+  {
+   "id": "interglobe",
+   "name": "IndiGo",
+   "sector": "Airlines",
+   "ticker": "INDIGO.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "jet": 0.38,
+    "elec": 0.01
+   },
+   "sells": {},
+   "basis": "Fuel is the largest single line in an Indian carrier's cost base, typically 35-40% of operating cost (DGCA and company disclosure). Aircraft leases, a large share of maintenance and much of the spares bill are USD-denominated against almost entirely INR revenue, so a rupee move hits the P&L and the lease liability at the same time. Cost shares estimated from disclosed operating-cost breakdown.",
+   "group": "Infrastructure and transport"
+  },
+  {
+   "id": "iocl",
+   "name": "Indian Oil Corporation",
+   "sector": "Refining and marketing",
+   "ticker": "IOC.NS",
+   "reach": "through",
+   "reach_why": "Refiner: product prices follow crude, retail prices smoothed by government",
+   "inputs": {
+    "dubai": 0.7,
+    "crude": 0.04,
+    "natgas": 0.02,
+    "elec": 0.02
+   },
+   "sells": {},
+   "basis": "Crude is essentially the entire cost base of a refiner. India's basket is roughly three-quarters Dubai/Oman-linked sour crude, so the correct benchmark is Dubai, not Brent or WTI. Retail fuel prices are administratively smoothed, which means the refining margin and the marketing margin move on different clocks.",
+   "group": "Refiners and gas"
+  },
+  {
+   "id": "bpcl",
+   "name": "Bharat Petroleum",
+   "sector": "Refining and marketing",
+   "ticker": "BPCL.NS",
+   "reach": "through",
+   "reach_why": "Refiner: product prices follow crude, retail prices smoothed by government",
+   "inputs": {
+    "dubai": 0.72,
+    "crude": 0.04,
+    "elec": 0.02
+   },
+   "sells": {},
+   "basis": "Same structure as IOC: crude-dominated cost base, Dubai-linked basket, administratively smoothed retail pricing. LPG under-recovery is a government-receivable timing exposure rather than a market one.",
+   "group": "Refiners and gas"
+  },
+  {
+   "id": "gail",
+   "name": "GAIL (India)",
+   "sector": "Gas transmission and petrochemicals",
+   "ticker": "GAIL.NS",
+   "reach": "through",
+   "reach_why": "Gas sold on contract formulas; marketing margin is the exposure",
+   "inputs": {
+    "lng": 0.3,
+    "apmgas": 0.18,
+    "elec": 0.05,
+    "ethylene": 0.04
+   },
+   "sells": {},
+   "basis": "GAIL's gas book mixes long-term oil-indexed LNG contracts (including US Henry-Hub-linked volumes), domestic administered APM gas, and spot JKM cargoes. Those are three different pricing regimes inside one portfolio, and each needs a different hedge. The petrochemical arm adds a gas-to-polymer spread on top.",
+   "group": "Refiners and gas"
+  },
+  {
+   "id": "petronet",
+   "name": "Petronet LNG",
+   "sector": "LNG regasification",
+   "ticker": "PETRONET.NS",
+   "reach": "through",
+   "reach_why": "Tolling terminal; most cargo price risk sits with the offtaker",
+   "inputs": {
+    "lng": 0.72,
+    "elec": 0.03
+   },
+   "sells": {},
+   "basis": "Long-term Qatari and Australian contracts on Brent-slope pricing plus spot JKM cargoes. The tolling model insulates a large share of earnings, but the marketing margin on own-account cargoes carries direct price and volume risk, Indian buyers step away above roughly $10-12/MMBtu.",
+   "group": "Refiners and gas"
+  },
+  {
+   "id": "gujgas",
+   "name": "Gujarat Energy (ex Gujarat Gas)",
+   "sector": "City gas distribution",
+   "ticker": "GUJENERGY.NS",
+   "reach": "through",
+   "reach_why": "City gas price is reset; the bigger risk is customers switching fuel",
+   "inputs": {
+    "lng": 0.42,
+    "apmgas": 0.22,
+    "elec": 0.03
+   },
+   "sells": {},
+   "basis": "Gujarat Gas serves an industrial customer base, Morbi ceramics above all, that switches to propane or coal gasifiers when spot LNG runs hot. So the exposure is not just cost but volume: a price spike destroys the demand it was meant to be passed through to.",
+   "group": "Refiners and gas"
+  },
+  {
+   "id": "igl",
+   "name": "Indraprastha Gas",
+   "sector": "City gas distribution",
+   "ticker": "IGL.NS",
+   "reach": "through",
+   "reach_why": "City gas price is reset; margin depends on the administered gas allocation",
+   "inputs": {
+    "apmgas": 0.42,
+    "lng": 0.18,
+    "elec": 0.03
+   },
+   "sells": {},
+   "basis": "IGL's margin depends on how much cheap administered APM gas it is allocated versus how much it must buy at market rates. That allocation has been cut repeatedly, and each cut is a direct margin event with no market instrument against it.",
+   "group": "Refiners and gas"
+  },
+  {
+   "id": "tatapower",
+   "name": "Tata Power",
+   "sector": "Power generation and distribution",
+   "ticker": "TATAPOWER.NS",
+   "reach": "through",
+   "reach_why": "Mostly regulated or contracted; imported-coal units are the exception",
+   "inputs": {
+    "coal": 0.3,
+    "drybulk": 0.05,
+    "poly": 0.04,
+    "elec": 0.02
+   },
+   "sells": {},
+   "basis": "The Mundra imported-coal plant has been the recurring loss centre because the tariff was bid on a coal price assumption Indonesia later legislated away. The renewables and solar-manufacturing arms carry a polysilicon and module-cost exposure instead.",
+   "group": "Power"
+  },
+  {
+   "id": "adanipower",
+   "name": "Adani Power",
+   "sector": "Thermal power generation",
+   "ticker": "ADANIPOWER.NS",
+   "reach": "through",
+   "reach_why": "Fuel pass-through in contracts, contested and slow",
+   "inputs": {
+    "coal": 0.48,
+    "drybulk": 0.08,
+    "elec": 0.02
+   },
+   "sells": {},
+   "basis": "Predominantly imported-coal generation, so landed cost is the entire story: seaborne coal price, calorific grade, ocean freight and the rupee, against PPAs whose fuel pass-through is contested and slow.",
+   "group": "Power"
+  },
+  {
+   "id": "oilindia",
+   "name": "Oil India",
+   "sector": "Oil and gas production",
+   "ticker": "OIL.NS",
+   "reach": "sells",
+   "reach_why": "Sells crude and gas",
+   "inputs": {
+    "diesel": 0.05,
+    "steel": 0.04,
+    "elec": 0.03
+   },
+   "sells": {
+    "crude": 0.62,
+    "natgas": 0.22
+   },
+   "basis": "An upstream producer, so it is long crude and gas, a price spike is an earnings gain, not a cost. The windfall levy on domestic crude, imposed and withdrawn episodically since 2022, is the policy risk that cuts the other way.",
+   "group": "Oil producers"
+  },
+  {
+   "id": "vedanta",
+   "name": "Vedanta",
+   "sector": "Diversified natural resources",
+   "ticker": "VEDL.NS",
+   "reach": "sells",
+   "reach_why": "Sells aluminium, zinc, oil, silver and iron ore",
+   "inputs": {
+    "alumina": 0.11,
+    "coal": 0.14,
+    "elec": 0.09,
+    "bauxite": 0.04,
+    "caustic": 0.03
+   },
+   "sells": {
+    "alum": 0.3,
+    "zinc": 0.18,
+    "crude": 0.08,
+    "silver": 0.04,
+    "ironore": 0.04
+   },
+   "basis": "A basket of long positions, aluminium, zinc, silver, oil, iron ore, against a short position in coal and power. That makes group-level commodity risk a net exposure across correlated markets rather than a sum of individual ones, which is exactly the case a copula model is for.",
+   "hold": "Vedanta split into five listed companies in June 2026. This cost map describes the old group and needs rebuilding.",
+   "group": "Metals and mining"
+  },
+  {
+   "id": "hindzinc",
+   "name": "Hindustan Zinc",
+   "sector": "Zinc, lead and silver mining",
+   "ticker": "HINDZINC.NS",
+   "reach": "sells",
+   "reach_why": "Sells zinc, lead and silver",
+   "inputs": {
+    "coal": 0.1,
+    "elec": 0.08,
+    "diesel": 0.05
+   },
+   "sells": {
+    "zinc": 0.62,
+    "silver": 0.18,
+    "lead": 0.12
+   },
+   "basis": "One of the world's lowest-cost zinc producers, and structurally long three metals at once, zinc, lead and by-product silver. Silver has become a material share of earnings as solar demand lifted the price.",
+   "group": "Metals and mining"
+  },
+  {
+   "id": "nalco",
+   "name": "National Aluminium",
+   "sector": "Alumina and aluminium",
+   "ticker": "NATIONALUM.NS",
+   "reach": "sells",
+   "reach_why": "Sells alumina and aluminium",
+   "inputs": {
+    "coaldom": 0.17,
+    "elec": 0.14,
+    "caustic": 0.06,
+    "diesel": 0.03
+   },
+   "sells": {
+    "alumina": 0.38,
+    "alum": 0.52
+   },
+   "basis": "Integrated from captive bauxite through alumina to metal, which makes it one of the few Indian smelters insulated from alumina price spikes, and a beneficiary of them, since it exports surplus alumina.",
+   "group": "Metals and mining"
+  },
+  {
+   "id": "sail",
+   "name": "Steel Authority of India",
+   "sector": "Steelmaking",
+   "ticker": "SAIL.NS",
+   "reach": "sells",
+   "reach_why": "Sells steel; the exposure is steel price less coking coal",
+   "inputs": {
+    "metcoal": 0.27,
+    "elec": 0.06,
+    "ferroalloy": 0.03,
+    "ironore": 0.02
+   },
+   "sells": {
+    "steel": 0.88
+   },
+   "basis": "Integrated blast-furnace producer with captive iron ore, so the exposure concentrates almost entirely in imported coking coal, roughly 85% Australian-origin, and in the rupee that pays for it.",
+   "group": "Metals and mining"
+  },
+  {
+   "id": "jindalsteel",
+   "name": "Jindal Steel & Power",
+   "sector": "Steelmaking",
+   "ticker": "JINDALSTEL.NS",
+   "reach": "sells",
+   "reach_why": "Sells steel; the exposure is steel price less coking coal and ore",
+   "inputs": {
+    "metcoal": 0.23,
+    "ironore": 0.11,
+    "elec": 0.06
+   },
+   "sells": {
+    "steel": 0.82
+   },
+   "basis": "Partially integrated, captive coal and some iron ore, but still a large coking-coal importer. Spot iron ore purchases add a second unhedged input on top.",
+   "group": "Metals and mining"
+  },
+  {
+   "id": "apollotyre",
+   "name": "Apollo Tyres",
+   "sector": "Tyres",
+   "ticker": "APOLLOTYRE.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "natrub": 0.23,
+    "carbonblack": 0.11,
+    "sbr": 0.09,
+    "crude": 0.02,
+    "container": 0.02
+   },
+   "sells": {},
+   "basis": "Roughly half the raw material bill is rubber, natural and synthetic, with carbon black adding another tenth. Natural rubber is the rare Indian input with a genuinely well-matched offshore hedge in SICOM TSR20, and European operations add a EUR leg.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "mrf",
+   "name": "MRF",
+   "sector": "Tyres",
+   "ticker": "MRF.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "natrub": 0.25,
+    "carbonblack": 0.11,
+    "sbr": 0.08,
+    "crude": 0.02
+   },
+   "sells": {},
+   "basis": "The largest Indian tyre maker by revenue with the same rubber-plus-carbon-black cost structure. Historically conservative on derivatives, which makes the unhedged input exposure larger in absolute rupee terms than any peer.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "balkrishna",
+   "name": "Balkrishna Industries",
+   "sector": "Off-highway tyres",
+   "ticker": "BALKRISIND.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "natrub": 0.21,
+    "carbonblack": 0.12,
+    "sbr": 0.08,
+    "container": 0.04
+   },
+   "sells": {},
+   "basis": "An export business, the large majority of sales are outside India, mostly Europe, so it is short USD-priced inputs and long EUR and USD receivables. That partial natural offset is rarely quantified, and the residual is what should actually be hedged.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "coromandel",
+   "name": "Coromandel International",
+   "sector": "Fertilisers and crop protection",
+   "ticker": "COROMANDEL.NS",
+   "reach": "late",
+   "reach_why": "Nutrient subsidy adjusts after world prices move",
+   "inputs": {
+    "dap": 0.19,
+    "ammonia": 0.15,
+    "sulphur": 0.1,
+    "potash": 0.08,
+    "drybulk": 0.04
+   },
+   "sells": {},
+   "basis": "A phosphatic fertiliser maker squeezed between internationally set input costs, phosphoric acid, ammonia, sulphur, all imported and USD-priced, and a domestically controlled maximum retail price, with a Nutrient Based Subsidy that adjusts on a lag. When world prices spike, the company funds the gap until the subsidy catches up.",
+   "group": "Pharma and chemicals"
+  },
+  {
+   "id": "chambal",
+   "name": "Chambal Fertilisers",
+   "sector": "Urea and agri-inputs",
+   "ticker": "CHAMBLFERT.NS",
+   "reach": "through",
+   "reach_why": "Urea price is fixed and the subsidy covers gas cost",
+   "inputs": {
+    "natgas": 0.38,
+    "potash": 0.06,
+    "dap": 0.05
+   },
+   "sells": {},
+   "basis": "A urea producer, so roughly 25-28 MMBtu of natural gas per tonne is the cost base, but gas is supplied under a pooled administered mechanism and urea sells at a statutorily fixed farmgate price with subsidy covering the gap. Almost every economic variable is administered, which changes the nature of the risk entirely.",
+   "group": "Pharma and chemicals"
+  },
+  {
+   "id": "srf",
+   "name": "SRF",
+   "sector": "Specialty chemicals and packaging films",
+   "ticker": "SRF.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "fluorspar": 0.13,
+    "methanol": 0.05,
+    "elec": 0.06,
+    "pta": 0.05,
+    "crude": 0.03
+   },
+   "sells": {},
+   "basis": "Fluorspar sits at the head of the fluorochemicals chain and India has essentially no domestic supply, it comes from China, Mexico, South Africa and Vietnam with no hedge available. The refrigerant business also carries a Kigali HFC phase-down schedule that is a demand risk, not a cost one.",
+   "group": "Pharma and chemicals"
+  },
+  {
+   "id": "tatachem",
+   "name": "Tata Chemicals",
+   "sector": "Soda ash and specialty chemicals",
+   "ticker": "TATACHEM.NS",
+   "reach": "sells",
+   "reach_why": "Sells soda ash",
+   "inputs": {
+    "coal": 0.13,
+    "elec": 0.1,
+    "limestone": 0.05,
+    "natgas": 0.05
+   },
+   "sells": {
+    "sodaash": 0.55
+   },
+   "basis": "A soda ash producer, so it is long the price, with energy as the dominant input. Global operations in the UK, US and Kenya add currency and energy-regime exposure in three more jurisdictions.",
+   "group": "Pharma and chemicals"
+  },
+  {
+   "id": "deepaknitrite",
+   "name": "Deepak Nitrite",
+   "sector": "Intermediates and phenolics",
+   "ticker": "DEEPAKNTR.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "benzene": 0.21,
+    "propylene": 0.08,
+    "methanol": 0.05,
+    "elec": 0.04
+   },
+   "sells": {},
+   "basis": "Benzene is the dominant input and prices off FOB Korea assessments with no derivative available. The phenol-acetone plant substituted a large share of India's imports, which turned an import-cost exposure into a domestic-spread exposure.",
+   "group": "Pharma and chemicals"
+  },
+  {
+   "id": "upl",
+   "name": "UPL",
+   "sector": "Crop protection",
+   "ticker": "UPL.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "benzene": 0.07,
+    "methanol": 0.05,
+    "phenol": 0.04,
+    "elec": 0.03,
+    "container": 0.03
+   },
+   "sells": {},
+   "basis": "A global agrochemicals business with revenue in dozens of currencies, manufacturing concentrated in India and China, and a Latin American receivables book that carries both FX and credit risk on a long collection cycle.",
+   "group": "Pharma and chemicals"
+  },
+  {
+   "id": "pidilite",
+   "name": "Pidilite Industries",
+   "sector": "Adhesives and construction chemicals",
+   "ticker": "PIDILITIND.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "vam": 0.15,
+    "plastics": 0.06,
+    "crude": 0.03,
+    "elec": 0.02
+   },
+   "sells": {},
+   "basis": "Vinyl acetate monomer is the single largest input and India imports 100% of it, from a global market with very little redundancy, plant outages in Taiwan, the US or Saudi Arabia have moved the price by multiples. There is no derivative anywhere in the world for VAM.",
+   "group": "Building materials"
+  },
+  {
+   "id": "bergerpaints",
+   "name": "Berger Paints",
+   "sector": "Paints and coatings",
+   "ticker": "BERGEPAINT.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "tio2": 0.16,
+    "plastics": 0.13,
+    "crude": 0.02,
+    "elec": 0.02
+   },
+   "sells": {},
+   "basis": "Titanium dioxide is typically the largest single raw material in a paint formulation and India imports the majority. Anti-dumping duty on Chinese TiO2 cuts against paint makers, it protects domestic pigment producers and raises the coating industry's cost.",
+   "group": "Building materials"
+  },
+  {
+   "id": "britannia",
+   "name": "Britannia Industries",
+   "sector": "Packaged foods",
+   "ticker": "BRITANNIA.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "wheat": 0.15,
+    "palm": 0.1,
+    "sugar": 0.08,
+    "milk": 0.07,
+    "plastics": 0.05
+   },
+   "sells": {},
+   "basis": "A four-commodity basket, wheat, palm oil, sugar and dairy, of which only palm has any hedging venue and that one is offshore, MYR-denominated and periodically suspended domestically. Wheat and sugar are policy-priced; dairy is unhedgeable.",
+   "group": "Food and household"
+  },
+  {
+   "id": "marico",
+   "name": "Marico",
+   "sector": "Consumer staples",
+   "ticker": "MARICO.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "copra": 0.21,
+    "palm": 0.08,
+    "crude": 0.04,
+    "plastics": 0.06
+   },
+   "sells": {},
+   "basis": "Copra is the largest single input and there is no copra derivative anywhere in the world. Marico buys a very large share of India's edible-grade copra, so it is exposed to the price and large enough to move it, a rare combination that makes procurement timing itself a market-impact problem.",
+   "group": "Food and household"
+  },
+  {
+   "id": "godrejcp",
+   "name": "Godrej Consumer Products",
+   "sector": "Home and personal care",
+   "ticker": "GODREJCP.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "palm": 0.19,
+    "plastics": 0.06,
+    "sodaash": 0.03,
+    "crude": 0.02
+   },
+   "sells": {},
+   "basis": "Palm oil and its derivatives dominate the soap cost base, and the company also owns palm plantations in Indonesia, so it sits on both sides of the same commodity, an internal offset that group treasury should be netting rather than hedging twice.",
+   "group": "Food and household"
+  },
+  {
+   "id": "awl",
+   "name": "AWL Agri Business",
+   "sector": "Edible oils and foods",
+   "ticker": "AWL.NS",
+   "reach": "through",
+   "reach_why": "Edible-oil prices reset with the import price; thin margin",
+   "inputs": {
+    "palm": 0.4,
+    "soyoil": 0.17,
+    "sunoil": 0.08,
+    "plastics": 0.04,
+    "drybulk": 0.03
+   },
+   "sells": {},
+   "basis": "Effectively a physical commodity trading business with a consumer brand attached. Edible oil is around 60% import-dependent for India, the inventory position is large relative to margin, and SEBI's suspension of agricultural derivatives removed the domestic hedging venue for years.",
+   "group": "Food and household"
+  },
+  {
+   "id": "tataconsumer",
+   "name": "Tata Consumer Products",
+   "sector": "Beverages and foods",
+   "ticker": "TATACONSUM.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "tea": 0.17,
+    "coffee": 0.08,
+    "plastics": 0.04,
+    "sugar": 0.03
+   },
+   "sells": {},
+   "basis": "Tea is bought at auction with enormous quality dispersion, so there is no single price to hedge. Coffee is different, it is liquid on ICE, and the group has both a plantation side that is long and a roasting side that is short, an internal offset rarely netted.",
+   "group": "Food and household"
+  },
+  {
+   "id": "varunbev",
+   "name": "Varun Beverages",
+   "sector": "Beverages bottling",
+   "ticker": "VBL.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "sugar": 0.15,
+    "plastics": 0.14,
+    "alum": 0.05,
+    "elec": 0.04
+   },
+   "sells": {},
+   "basis": "Sugar and PET resin are the two dominant inputs, with aluminium cans a growing third as packaging mix shifts. Sugar is policy-priced in India, PET tracks PTA and crude, and aluminium is fully hedgeable on MCX, three inputs with three completely different risk characters.",
+   "group": "Food and household"
+  },
+  {
+   "id": "balrampur",
+   "name": "Balrampur Chini Mills",
+   "sector": "Sugar and ethanol",
+   "ticker": "BALRAMCHIN.NS",
+   "reach": "sells",
+   "reach_why": "Sells sugar and ethanol at administered prices",
+   "inputs": {
+    "coal": 0.04,
+    "elec": 0.03,
+    "diesel": 0.02
+   },
+   "sells": {
+    "sugar": 0.6,
+    "ethanol": 0.28
+   },
+   "basis": "A sugar mill whose economics are now set almost entirely by government: the Fair and Remunerative Price for cane on the input side, the minimum selling price and export quota for sugar, and the notified procurement price for ethanol by feedstock route. Ethanol has become the dominant earnings driver and it is 100% administratively priced.",
+   "group": "Food and household"
+  },
+  {
+   "id": "polycab",
+   "name": "Polycab India",
+   "sector": "Wires and cables",
+   "ticker": "POLYCAB.NS",
+   "reach": "late",
+   "reach_why": "Cable price lists follow copper with a lag",
+   "inputs": {
+    "copper": 0.41,
+    "alum": 0.09,
+    "pvc": 0.1,
+    "plastics": 0.04
+   },
+   "sells": {},
+   "basis": "Copper alone is over 40% of the cost base, one of the highest single-commodity intensities in Indian manufacturing, and MCX offers a liquid INR contract against it. The order book is typically priced with a copper pass-through, which means the real exposure is the lag between purchase and repricing, not the price level.",
+   "group": "Electricals and batteries"
+  },
+  {
+   "id": "havells",
+   "name": "Havells India",
+   "sector": "Electrical consumer goods",
+   "ticker": "HAVELLS.NS",
+   "reach": "late",
+   "reach_why": "Consumer price lists follow metals with a lag",
+   "inputs": {
+    "copper": 0.19,
+    "alum": 0.08,
+    "plastics": 0.08,
+    "steel": 0.06
+   },
+   "sells": {},
+   "basis": "A diversified electricals portfolio where copper and aluminium drive the cable and motor lines while plastics and steel drive appliances. Consumer-facing pricing means pass-through is slower than in the industrial cable business.",
+   "group": "Electricals and batteries"
+  },
+  {
+   "id": "dixon",
+   "name": "Dixon Technologies",
+   "sector": "Electronics manufacturing",
+   "ticker": "DIXON.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "chips": 0.21,
+    "plastics": 0.1,
+    "copper": 0.06,
+    "steel": 0.04
+   },
+   "sells": {},
+   "basis": "Contract manufacturing on thin margins, which makes input availability a bigger risk than input price, a component shortage stops a line, and unbuilt units are lost revenue rather than expensive cost. Most components are imported and USD-priced against INR customer contracts.",
+   "group": "Electricals and batteries"
+  },
+  {
+   "id": "motherson",
+   "name": "Samvardhana Motherson",
+   "sector": "Auto components",
+   "ticker": "MOTHERSON.NS",
+   "reach": "late",
+   "reach_why": "Customer contracts carry raw-material clauses, settled late",
+   "inputs": {
+    "plastics": 0.17,
+    "copper": 0.1,
+    "alum": 0.06,
+    "steel": 0.05,
+    "chips": 0.04
+   },
+   "sells": {},
+   "basis": "Operations in dozens of countries make this one of the most complex FX books among Indian-listed companies, with polymer and copper inputs bought locally in each region. Most customer contracts carry raw-material pass-through clauses, so the exposure is the lag and the clause coverage, not the price.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "bharatforge",
+   "name": "Bharat Forge",
+   "sector": "Forgings and defence",
+   "ticker": "BHARATFORG.NS",
+   "reach": "late",
+   "reach_why": "Steel cost indexed in most auto contracts, settled late",
+   "inputs": {
+    "steel": 0.34,
+    "elec": 0.07,
+    "natgas": 0.03,
+    "container": 0.02
+   },
+   "sells": {},
+   "basis": "Alloy and special steel is the dominant input with no usable Indian hedge, and a large export book into Europe and North America creates EUR and USD receivables against an INR cost base.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "exide",
+   "name": "Exide Industries",
+   "sector": "Lead-acid and lithium batteries",
+   "ticker": "EXIDEIND.NS",
+   "reach": "late",
+   "reach_why": "Replacement prices revised after lead moves; OEM contracts indexed",
+   "inputs": {
+    "lead": 0.56,
+    "plastics": 0.07,
+    "elec": 0.03,
+    "lithium": 0.02
+   },
+   "sells": {},
+   "basis": "Lead is roughly 60-65% of a lead-acid battery's material cost, among the highest single-input intensities of any listed Indian manufacturer, and MCX offers a liquid INR-denominated lead contract. Recycled lead supplies over half of Indian demand, which adds an informal-sector ESG and regulatory dimension to the supply chain.",
+   "group": "Electricals and batteries"
+  },
+  {
+   "id": "amararaja",
+   "name": "Amara Raja",
+   "sector": "Batteries and energy storage",
+   "ticker": "ARE&M.NS",
+   "reach": "late",
+   "reach_why": "Replacement prices revised after lead moves; OEM contracts indexed",
+   "inputs": {
+    "lead": 0.54,
+    "plastics": 0.07,
+    "lithium": 0.03,
+    "elec": 0.03
+   },
+   "sells": {},
+   "basis": "The same lead-dominated cost structure as Exide, with a lithium gigafactory programme layering a second, completely different commodity risk on top, one that has no usable hedge and is priced CIF China.",
+   "group": "Electricals and batteries"
+  },
+  {
+   "id": "bajajauto",
+   "name": "Bajaj Auto",
+   "sector": "Two and three-wheelers",
+   "ticker": "BAJAJ-AUTO.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "steel": 0.15,
+    "alum": 0.09,
+    "plastics": 0.06,
+    "natrub": 0.03,
+    "chips": 0.03,
+    "copper": 0.02
+   },
+   "sells": {},
+   "basis": "A metal-intensive cost base with a substantial export book into Africa and Latin America, so it carries emerging-market currency risk on receivables alongside USD-linked input costs, and those markets are exactly where currency crises happen.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "heromoto",
+   "name": "Hero MotoCorp",
+   "sector": "Two-wheelers",
+   "ticker": "HEROMOTOCO.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "steel": 0.16,
+    "alum": 0.08,
+    "plastics": 0.06,
+    "natrub": 0.03,
+    "chips": 0.02
+   },
+   "sells": {},
+   "basis": "The largest two-wheeler maker by volume with a domestic-heavy revenue base and a metal-intensive cost structure. Price sensitivity in the mass segment limits how much input inflation can be passed on.",
+   "group": "Autos, parts and tyres"
+  },
+  {
+   "id": "ambuja",
+   "name": "Ambuja Cements",
+   "sector": "Cement",
+   "ticker": "AMBUJACEM.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "petcoke": 0.11,
+    "coal": 0.1,
+    "diesel": 0.06,
+    "elec": 0.06,
+    "limestone": 0.05
+   },
+   "sells": {},
+   "basis": "Cement itself is unhedgeable and regionally priced. The hedgeable part of the P&L is entirely upstream, petcoke and imported coal, both USD, plus diesel freight and power. The fuel-mix switch between coal and petcoke is a real option with a calculable threshold.",
+   "group": "Building materials"
+  },
+  {
+   "id": "gesco",
+   "name": "Great Eastern Shipping",
+   "sector": "Shipping",
+   "ticker": "GESHIP.NS",
+   "reach": "sells",
+   "reach_why": "Sells freight; bunker fuel is the cost",
+   "inputs": {
+    "bunker": 0.21,
+    "elec": 0.01
+   },
+   "sells": {
+    "crudetanker": 0.45,
+    "drybulk": 0.25
+   },
+   "basis": "A shipowner is long freight rates and short bunker fuel, the mirror image of every importer on this list. Both legs are hedgeable: FFAs on the revenue side, Singapore bunker swaps on the cost side, both in USD, which is also the revenue currency, so the currency mismatch is small.",
+   "group": "Infrastructure and transport"
+  },
+  {
+   "id": "concor",
+   "name": "Container Corporation",
+   "sector": "Rail logistics",
+   "ticker": "CONCOR.NS",
+   "reach": "late",
+   "reach_why": "Fuel surcharge set by Indian Railways",
+   "inputs": {
+    "diesel": 0.13,
+    "elec": 0.06,
+    "container": 0.03
+   },
+   "sells": {},
+   "basis": "Rail haulage charges paid to Indian Railways are the dominant cost and are administratively set; diesel and traction power are the market-linked remainder. Volume tracks EXIM trade, so container freight rates matter for demand rather than for cost.",
+   "group": "Infrastructure and transport"
+  },
+  {
+   "id": "welspunliving",
+   "name": "Welspun Living",
+   "sector": "Home textiles",
+   "ticker": "WELSPUNLIV.NS",
+   "reach": "late",
+   "reach_why": "Retail programmes reprice seasonally",
+   "inputs": {
+    "cotton": 0.4,
+    "elec": 0.05,
+    "plastics": 0.03,
+    "container": 0.04
+   },
+   "sells": {},
+   "basis": "Cotton is around 40% of cost, MCX lists a cotton contract but open interest is thin against a mill's needs, and the customer base is concentrated in a small number of large US retailers, so the same shock hits input cost and negotiating position together.",
+   "group": "Textiles and paper"
+  },
+  {
+   "id": "vardhman",
+   "name": "Vardhman Textiles",
+   "sector": "Yarn and fabric",
+   "ticker": "VTL.NS",
+   "reach": "late",
+   "reach_why": "Yarn price follows cotton with a lag",
+   "inputs": {
+    "cotton": 0.53,
+    "elec": 0.09,
+    "plastics": 0.02
+   },
+   "sells": {},
+   "basis": "Over half the cost base is cotton, with only a thin domestic futures market, against yarn prices set by a global market where Chinese and Vietnamese demand is the swing factor. The MSP floor from the Cotton Corporation of India truncates the downside in a way no futures curve reflects.",
+   "group": "Textiles and paper"
+  },
+  {
+   "id": "jkpaper",
+   "name": "JK Paper",
+   "sector": "Paper and packaging board",
+   "ticker": "JKPAPER.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "pulp": 0.29,
+    "coaldom": 0.1,
+    "elec": 0.08,
+    "caustic": 0.04
+   },
+   "sells": {},
+   "basis": "Wood pulp is the dominant input and India imports around half of it, priced off index assessments with no derivative. Captive plantation and farm-forestry programmes are the structural hedge that Indian mills have pursued in place of a financial one.",
+   "group": "Textiles and paper"
+  },
+  {
+   "id": "waaree",
+   "name": "Waaree Energies",
+   "sector": "Solar module manufacturing",
+   "ticker": "WAAREEENER.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "poly": 0.33,
+    "alum": 0.08,
+    "silver": 0.05,
+    "sodaash": 0.03,
+    "container": 0.02
+   },
+   "sells": {},
+   "basis": "Polysilicon and cells are the dominant input, made overwhelmingly in China, with silver paste and aluminium frames adding hedgeable components. ALMM domestic-content rules and customs duty make the landed cost a policy variable as much as a market one.",
+   "group": "Electricals and batteries"
+  },
+  {
+   "id": "cipla",
+   "name": "Cipla",
+   "sector": "Pharmaceuticals",
+   "ticker": "CIPLA.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "api": 0.19,
+    "plastics": 0.03,
+    "elec": 0.02
+   },
+   "sells": {},
+   "basis": "APIs and key starting materials are largely Chinese-sourced, and a large share of revenue is USD-denominated, which creates a natural offset between USD input costs and USD receivables that group treasury should be netting before hedging either.",
+   "group": "Pharma and chemicals"
+  },
+  {
+   "id": "aurobindo",
+   "name": "Aurobindo Pharma",
+   "sector": "Pharmaceuticals",
+   "ticker": "AUROPHARMA.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "api": 0.23,
+    "plastics": 0.03,
+    "elec": 0.03
+   },
+   "sells": {},
+   "basis": "Among the most API-intensive of the large Indian pharma companies, with substantial in-house API manufacturing that reduces but does not remove Chinese KSM dependence, and a US-heavy revenue base.",
+   "group": "Pharma and chemicals"
+  },
+  {
+   "id": "kalyan",
+   "name": "Kalyan Jewellers",
+   "sector": "Jewellery retail",
+   "ticker": "KALYANKJIL.NS",
+   "reach": "through",
+   "reach_why": "Retail gold price moves with the metal daily; inventory and duty are the exposure",
+   "inputs": {
+    "gold": 0.71,
+    "diamonds": 0.05
+   },
+   "sells": {},
+   "basis": "Gold is over 70% of the cost base and India imports essentially all of it, so the exposure is metal price, rupee and import duty at once. The May 2026 duty hike from 6% to 15% repriced landed cost by roughly nine percentage points in a single session, and no listed instrument hedges a duty change.",
+   "group": "Jewellers"
+  },
+  {
+   "id": "supremeind",
+   "name": "Supreme Industries",
+   "sector": "Plastic piping and products",
+   "ticker": "SUPREMEIND.NS",
+   "reach": "absorbs",
+   "reach_why": "No automatic pass-through found; a price rise lands on margin until the company reprices",
+   "inputs": {
+    "pvc": 0.46,
+    "plastics": 0.1,
+    "elec": 0.03
+   },
+   "sells": {},
+   "basis": "PVC resin is nearly half the cost base, India imports over half its PVC, and there is no accessible derivative. Anti-dumping duties and BIS quality control orders make the landed cost a regulatory variable, and inventory gains and losses on resin swings drive reported margin more than volume does.",
+   "group": "Building materials"
+  }
+ ]
+}

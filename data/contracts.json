@@ -1,0 +1,383 @@
+{
+ "_meta": {
+  "note": "Exchange contracts an Indian company can use, checked on the date shown. Lot sizes are from two independent trading-reference pages plus MCX's own copper specification where search results quoted it; mcxindia.com blocks automated reading, so confirm against the exchange circular before trading.",
+  "checked": "2026-12-24",
+  "sources": {
+   "algotest": "https://algotest.in/blog/mcx-lot-size/",
+   "bhaav": "https://bhaavbrief.in/learn/mcx-lot-sizes",
+   "mcx_copper": "https://www.mcxindia.com/docs/default-source/products/contract-specification/copper/copper-may-2026-contracts-onwards.pdf",
+   "nse_brent": "https://www.jmfinancialservices.in/blogs-and-articles/nse-launches-brent-crude-futures-from-april-13-2026",
+   "elec": "https://aninews.in/news/business/electricity-futures-hit-record-rs-245-crore-turnover-open-interest-reaches-all-time-high-at-mcx20260906173214/",
+   "sebi": "https://www.theweek.in/wire-updates/business/2026/03/27/sebi-extends-suspension-on-trading-in-7-agri-commodity-derivatives-till-mar-2027.html",
+   "rbi_overseas": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12427"
+  }
+ },
+ "onshore": {
+  "gold": {
+   "name": "MCX Gold",
+   "lot": 1,
+   "lot_unit": "kg",
+   "per_price_unit": 100,
+   "src": [
+    "algotest",
+    "bhaav"
+   ]
+  },
+  "silver": {
+   "name": "MCX Silver",
+   "lot": 30,
+   "lot_unit": "kg",
+   "per_price_unit": 30,
+   "src": [
+    "algotest",
+    "bhaav"
+   ]
+  },
+  "copper": {
+   "name": "MCX Copper",
+   "lot": 2500,
+   "lot_unit": "kg",
+   "per_price_unit": 2500,
+   "settle": "Compulsory delivery, Thane",
+   "src": [
+    "mcx_copper",
+    "algotest"
+   ]
+  },
+  "alum": {
+   "name": "MCX Aluminium",
+   "lot": 5000,
+   "lot_unit": "kg",
+   "per_price_unit": 5000,
+   "src": [
+    "algotest"
+   ]
+  },
+  "zinc": {
+   "name": "MCX Zinc",
+   "lot": 5000,
+   "lot_unit": "kg",
+   "per_price_unit": 5000,
+   "src": [
+    "algotest"
+   ]
+  },
+  "lead": {
+   "name": "MCX Lead",
+   "lot": 5000,
+   "lot_unit": "kg",
+   "per_price_unit": 5000,
+   "src": [
+    "algotest"
+   ]
+  },
+  "nickel": {
+   "name": "MCX Nickel",
+   "lot": 250,
+   "lot_unit": "kg",
+   "per_price_unit": 250,
+   "thin": true,
+   "src": [
+    "algotest"
+   ]
+  },
+  "crude": {
+   "name": "MCX Crude Oil (WTI)",
+   "lot": 100,
+   "lot_unit": "bbl",
+   "per_price_unit": 100,
+   "via": "wti",
+   "alt": "NSE Dated Brent, 100 bbl, is a closer grade but its liquidity is unconfirmed",
+   "src": [
+    "algotest",
+    "bhaav",
+    "nse_brent"
+   ]
+  },
+  "wti": {
+   "name": "MCX Crude Oil",
+   "lot": 100,
+   "lot_unit": "bbl",
+   "per_price_unit": 100,
+   "src": [
+    "algotest",
+    "bhaav"
+   ]
+  },
+  "natgas": {
+   "name": "MCX Natural Gas",
+   "lot": 1250,
+   "lot_unit": "MMBtu",
+   "per_price_unit": 1250,
+   "src": [
+    "algotest",
+    "bhaav"
+   ]
+  },
+  "cotton": {
+   "name": "MCX Cotton",
+   "lot": 25,
+   "lot_unit": "bales of 170 kg",
+   "per_price_unit": 11.953,
+   "thin": true,
+   "src": [
+    "algotest"
+   ]
+  },
+  "elec": {
+   "name": "MCX Electricity",
+   "lot": 50,
+   "lot_unit": "MWh",
+   "per_price_unit": 50,
+   "thin": true,
+   "src": [
+    "algotest",
+    "elec"
+   ]
+  }
+ },
+ "instruments": {
+  "wti": [
+   "MCX Crude Oil",
+   "onshore"
+  ],
+  "natgas": [
+   "MCX Natural Gas",
+   "onshore"
+  ],
+  "copper": [
+   "MCX Copper",
+   "onshore"
+  ],
+  "alum": [
+   "MCX Aluminium",
+   "onshore"
+  ],
+  "zinc": [
+   "MCX Zinc",
+   "onshore"
+  ],
+  "lead": [
+   "MCX Lead",
+   "onshore"
+  ],
+  "nickel": [
+   "MCX Nickel",
+   "onshore"
+  ],
+  "gold": [
+   "MCX Gold",
+   "onshore"
+  ],
+  "silver": [
+   "MCX Silver",
+   "onshore"
+  ],
+  "cotton": [
+   "MCX Cotton",
+   "onshore"
+  ],
+  "crude": [
+   "ICE Brent",
+   "offshore"
+  ],
+  "diesel": [
+   "Singapore gasoil swap",
+   "offshore"
+  ],
+  "lng": [
+   "JKM LNG",
+   "offshore"
+  ],
+  "coal": [
+   "ICE Newcastle coal",
+   "offshore"
+  ],
+  "ironore": [
+   "SGX iron ore",
+   "offshore"
+  ],
+  "palm": [
+   "Bursa / CME palm oil",
+   "offshore"
+  ],
+  "soyoil": [
+   "CBOT soybean oil",
+   "offshore"
+  ],
+  "sugar": [
+   "ICE raw sugar",
+   "offshore"
+  ],
+  "coffee": [
+   "ICE arabica coffee",
+   "offshore"
+  ],
+  "cocoa": [
+   "ICE cocoa",
+   "offshore"
+  ],
+  "natrub": [
+   "SGX rubber",
+   "offshore"
+  ],
+  "pallad": [
+   "NYMEX palladium",
+   "offshore"
+  ]
+ },
+ "candidates": {
+  "_note": "Contracts worth testing for each input. Each must have an economic link: the same commodity, a feedstock, or a close substitute. Correlation alone is not enough, so steel is not tested against oil. The one used is picked on the earlier 60% of the data; the score shown is from the later 40%.",
+  "crude": [
+   "wti"
+  ],
+  "dubai": [
+   "wti",
+   "crude"
+  ],
+  "jet": [
+   "wti",
+   "crude",
+   "diesel"
+  ],
+  "diesel": [
+   "wti",
+   "crude",
+   "diesel"
+  ],
+  "bunker": [
+   "wti",
+   "crude",
+   "diesel"
+  ],
+  "petcoke": [
+   "coal",
+   "wti"
+  ],
+  "coal": [
+   "coal"
+  ],
+  "lng": [
+   "lng"
+  ],
+  "natgas": [
+   "natgas",
+   "lng"
+  ],
+  "plastics": [
+   "wti",
+   "crude"
+  ],
+  "pvc": [
+   "wti",
+   "crude"
+  ],
+  "sbr": [
+   "wti"
+  ],
+  "carbonblack": [
+   "wti",
+   "crude"
+  ],
+  "ethylene": [
+   "wti",
+   "crude"
+  ],
+  "copper": [
+   "copper"
+  ],
+  "alum": [
+   "alum"
+  ],
+  "zinc": [
+   "zinc"
+  ],
+  "lead": [
+   "lead"
+  ],
+  "nickel": [
+   "nickel"
+  ],
+  "gold": [
+   "gold"
+  ],
+  "silver": [
+   "silver"
+  ],
+  "pallad": [
+   "pallad"
+  ],
+  "ironore": [
+   "ironore"
+  ],
+  "steel": [
+   "ironore"
+  ],
+  "palm": [
+   "palm"
+  ],
+  "soyoil": [
+   "soyoil",
+   "palm"
+  ],
+  "sunoil": [
+   "soyoil",
+   "palm"
+  ],
+  "sugar": [
+   "sugar"
+  ],
+  "cotton": [
+   "cotton"
+  ],
+  "coffee": [
+   "coffee"
+  ],
+  "cocoa": [
+   "cocoa"
+  ],
+  "natrub": [
+   "natrub"
+  ]
+ },
+ "untested": {
+  "metcoal": "SGX coking coal",
+  "lithium": "CME lithium",
+  "drybulk": "Baltic freight (FFA)",
+  "crudetanker": "Baltic tanker (FFA)",
+  "container": "Container freight futures",
+  "elec": "MCX Electricity",
+  "steel": "MCX Steel Rebar",
+  "alumina": "CME alumina"
+ },
+ "links": {
+  "_note": "Why the chosen contract should track the input. Ind AS 109 asks for an economic relationship, not only a statistical one.",
+  "crude": "Same commodity, different grade and delivery point",
+  "dubai": "Same commodity, different grade",
+  "jet": "Refined from crude oil",
+  "diesel": "Same product, Singapore pricing",
+  "bunker": "Refined from crude oil",
+  "petcoke": "Burned in place of coal in cement kilns",
+  "natgas": "Same commodity, but the US price; Indian gas is largely priced by formula",
+  "plastics": "Made from oil products (naphtha)",
+  "pvc": "Made partly from ethylene, an oil product",
+  "sbr": "Made from oil products (butadiene, styrene)",
+  "carbonblack": "Made from heavy oil residue",
+  "ethylene": "Cracked from naphtha, an oil product",
+  "copper": "Same metal",
+  "alum": "Same metal",
+  "zinc": "Same metal",
+  "lead": "Same metal",
+  "gold": "Same metal",
+  "silver": "Same metal",
+  "ironore": "Same commodity, but the China import price; Indian ore is priced by local miners",
+  "steel": "Main raw material of steel. MCX Steel Rebar is also listed, but we have no price history to test it",
+  "palm": "Same oil",
+  "soyoil": "Same oil",
+  "sunoil": "A substitute cooking oil",
+  "sugar": "Same commodity, but Indian prices are managed by policy",
+  "cotton": "Same fibre, US grade",
+  "coffee": "Same commodity, arabica only",
+  "natrub": "Same commodity"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "_meta": {"note": "Claims in the commodity reference sheet that were checked and found wrong or out of date. Applied on top of data/commodities.json when the model is built, so the sheet itself is unchanged until these are approved.", "checked": "2026-12-24"},
+ "corrections": [
+  {"id": "copper", "class": "onshore", "was": "1 t lot, cash-settled against LME", "now": "2,500 kg lot, compulsory delivery at Thane", "src": "https://www.mcxindia.com/docs/default-source/products/contract-specification/copper/copper-may-2026-contracts-onwards.pdf"},
+  {"id": "alum", "class": "onshore", "was": "1 t lot", "now": "5 t lot; the 1 t contract is Aluminium Mini", "src": "https://algotest.in/blog/mcx-lot-size/"},
+  {"id": "nickel", "class": "onshore", "was": "Delisted, no onshore contract", "now": "Relisted on MCX, 250 kg lot, delivery; thin", "src": "https://algotest.in/blog/mcx-lot-size/"},
+  {"id": "cotton", "class": "onshore", "was": "Suspended by SEBI", "now": "Not on SEBI's suspension list. MCX Cotton trades, 25 bales; thin", "src": "https://www.theweek.in/wire-updates/business/2026/03/27/sebi-extends-suspension-on-trading-in-7-agri-commodity-derivatives-till-mar-2027.html"},
+  {"id": "crude", "class": "onshore", "was": "Only MCX crude, which tracks WTI", "now": "NSE also lists Dated Brent futures since 13 Apr 2026, 100 bbl; liquidity unconfirmed", "src": "https://www.jmfinancialservices.in/blogs-and-articles/nse-launches-brent-crude-futures-from-april-13-2026"},
+  {"id": "elec", "class": "onshore", "was": "Listed, too new to use", "now": "Average open interest 76,357 MWh in FY27 to 3 Sep; usable but thin", "src": "https://aninews.in/news/business/electricity-futures-hit-record-rs-245-crore-turnover-open-interest-reaches-all-time-high-at-mcx20260906173214/"},
+  {"id": "sugar", "class": "proxy", "was": "Suspended by SEBI", "now": "Not on SEBI's list. The problem is that Indian sugar is policy-priced, so ICE raw sugar is a weak proxy", "src": "https://www.theweek.in/wire-updates/business/2026/03/27/sebi-extends-suspension-on-trading-in-7-agri-commodity-derivatives-till-mar-2027.html"},
+  {"id": "maize", "class": "otc", "was": "Suspended by SEBI", "now": "Not on SEBI's list; no liquid Indian contract found", "src": "https://www.theweek.in/wire-updates/business/2026/03/27/sebi-extends-suspension-on-trading-in-7-agri-commodity-derivatives-till-mar-2027.html"},
+  {"id": "palm", "class": "offshore", "was": "Proxy only", "now": "Onshore contract suspended to 31 Mar 2027; Bursa FCPO is a deep, direct offshore hedge with a ringgit leg", "src": "https://www.theweek.in/wire-updates/business/2026/03/27/sebi-extends-suspension-on-trading-in-7-agri-commodity-derivatives-till-mar-2027.html"}
+ ],
+ "claims": [
+  {"topic": "RBI April 2026 curbs", "was": "Rupee NDFs barred and rebooking of cancelled forwards banned, so corporate hedge books are 'non-compliant since April'", "now": "Withdrawn on 20 April 2026. Rebooking and NDFs are allowed again; only the related-party restriction stays, with exceptions", "src": "https://www.outlookbusiness.com/amp/story/economy-and-policy/rbi-partially-withdraws-april-1-directives-on-rupee-derivatives"},
+  {"topic": "EU-India trade deal", "was": "Concluded, entry into force early 2027", "now": "Signed 16 Dec 2026. Parliament vote expected April or May 2027; entry into force around mid-2027", "src": "https://english.news.cn/20261217/618a5dce497a4e23bae23f228b3e3c24/c.html"},
+  {"topic": "CBAM certificate price", "was": "EUR 75.28 (Q2 2026)", "now": "EUR 82.32 for Q3 2026, published 5 Oct 2026", "src": "https://gmk.center/en/news/the-european-commission-has-announced-the-price-of-cbam-certificates-for-q3-2026/"}
+ ]
+}
