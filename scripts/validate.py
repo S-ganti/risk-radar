@@ -201,6 +201,32 @@ def validate_public_copy(gate: Gate):
         gate.ok("public-copy", "no blocked trust or confidentiality phrases found")
 
 
+def validate_model(gate: Gate, now: datetime, model: dict | None = None):
+    """The file the site reads. Stops a half-built or implausible model from being published."""
+    m = model or read_json(DATA / "model.json")
+    companies, markets = m.get("companies") or [], m.get("markets") or {}
+    priced = [c for c in companies if c.get("year")]
+    if len(companies) < 60 or len(priced) < 50:
+        gate.error("model.coverage", f"only {len(priced)} of {len(companies)} companies have rupee figures")
+    else:
+        gate.ok("model.coverage", f"{len(priced)} of {len(companies)} companies have rupee figures")
+    silent = [c["id"] for c in companies if not c.get("year") and not c.get("no_rupee")]
+    if silent:
+        gate.error("model.reasons", f"no figure and no reason given: {', '.join(silent)}")
+    wild = [c for c, k in markets.items() if k.get("year") and not (-1 < k["year"]["p5"] <= k["year"]["p95"] < 4)]
+    if wild:
+        gate.error("model.ranges", f"implausible yearly range: {', '.join(wild)}")
+    unlinked = [c for c, h in (m.get("hedge") or {}).items() if h.get("how") == "measured" and not h.get("link")]
+    if unlinked:
+        gate.error("model.links", f"hedge without an economic link: {', '.join(unlinked)}")
+    built = parse_datetime(str(m.get("built")))
+    age = None if built is None else (now - built).total_seconds() / 86400
+    if age is None or age > 5:
+        gate.warn("model.age", "model.json is more than 5 days old; the nightly job may have stopped")
+    else:
+        gate.ok("model.age", f"built {age:.1f} days ago")
+
+
 def source_health(latest: dict, now: datetime):
     sources = []
     for key, record in (latest.get("spot") or {}).items():
@@ -229,6 +255,7 @@ def validate_all(now: datetime | None = None, latest_override: dict | None = Non
     validate_history(gate, history_override)
     validate_registries(gate)
     validate_public_copy(gate)
+    validate_model(gate, now)
     health = {
         "generated": now.isoformat(timespec="seconds"),
         "overall": "blocked" if gate.errors else "degraded" if gate.warnings else "healthy",

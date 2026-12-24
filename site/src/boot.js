@@ -12,7 +12,8 @@ function route(first) {
     if (!first) { scrollTo(0, 0); m.focus({ preventScroll: true }); }
     const h = $('h1', m); document.title = (h ? h.textContent.trim().slice(0, 70) + ' | ' : '') + 'Risk Radar';
   };
-  document.startViewTransition && !first && !still && !document.hidden ? document.startViewTransition(go) : go();
+  if (!document.startViewTransition || first || still || document.hidden) return go();
+  const t = document.startViewTransition(go); t.ready.catch(() => {}); t.finished.catch(() => {});   // a quick second click cancels the first
 }
 function search() {
   const box = $('#find'), out = $('#found'), all = [...M.companies.map(c => [c.name, 'company', '#/company/' + c.id]), ...Object.keys(M.sheet).filter(c => M.companies.some(o => (o.inputs || []).some(i => i.c === c))).map(c => [nm(c), 'input', '#/market/' + c])]; let sel = 0, hits = [];

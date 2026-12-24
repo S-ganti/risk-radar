@@ -1,7 +1,7 @@
 :root{
-  --ground:#EFF2F3; --panel:#FFFFFF; --sunk:#E3E8EA; --ink:#10181D; --ink2:#3F4C54; --ink3:#66747D; --line:#D3DADD; --line2:#B4BFC5;
+  --ground:#EFF2F3; --panel:#FFFFFF; --sunk:#E3E8EA; --ink:#10181D; --ink2:#3F4C54; --ink3:#5E6C75; --line:#D3DADD; --line2:#B4BFC5;
   --works:#00658C; --partly:#35A3C4; --barely:#EB8F5E; --none:#CE3F17; --untested:#94A1A9;
-  --up:#CE3F17; --down:#00658C; --focus:#00658C; --band:rgba(0,101,140,.13); --on:#fff;
+  --up:#C23A14; --down:#00658C; --focus:#00658C; --band:rgba(0,101,140,.13); --on:#fff;
   --r:4px; --gap:28px; color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){

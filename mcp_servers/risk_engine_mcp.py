@@ -277,37 +277,45 @@ def basis_risk(series_a: str, series_b: str) -> str:
 
 @mcp.tool()
 def company_cfar(company_id: str = "") -> str:
-    """Cash-Flow-at-Risk in INR crore for a company in the universe, with the
-    input drivers ranked. Omit `company_id` to list everything scored.
+    """What a bad year of input prices could cost a company, in INR crore, with
+    each input, its best hedge and how much of the price variance that hedge
+    removed out of sample. Omit `company_id` to list everything.
 
-    Reads the figures computed by scripts/compute_risk.py so the tool and the
-    dashboard cannot disagree. Companies without verified financials, or whose
-    revenue-side exposure exceeds their cost side, are reported as skipped with
-    the reason rather than scored on assumptions.
+    Reads data/model.json, the same file the website reads, so the two cannot
+    disagree. A bad year is the 95th percentile of twelve months of buying at
+    uncertain prices, on top of today's prices and before any hedge.
     """
-    rj = _risk_json()
-    cf = rj.get("cfar") or {}
-    if not cf:
-        return _err("data/risk.json not found — run scripts/compute_risk.py")
+    try:
+        with open(os.path.join(DATA, "model.json"), encoding="utf-8") as f:
+            m = json.load(f)
+    except FileNotFoundError:
+        return _err("data/model.json not found. Run scripts/build_model.py")
+    name = lambda c: (m["markets"].get(c) or m["sheet"].get(c) or {"n": c})["n"]   # noqa: E731
+    scored = [c for c in m["companies"] if c.get("year")]
+    skipped = [{"company": c["id"], "name": c["name"], "reason": c["no_rupee"]} for c in m["companies"] if c.get("no_rupee")]
     if not company_id:
         return json.dumps({
-            "scored": [{"company": k, "name": v.get("name"),
-                        "cfar_cr": v.get("cfar_cr"),
-                        "pct_ebitda": v.get("cfar_pct_ebitda"),
-                        "coverage_pct": v.get("input_coverage_pct"),
-                        "gross_converter_flag": bool(v.get("pass_through_risk"))}
-                       for k, v in sorted(cf.items(),
-                                          key=lambda kv: -(kv[1].get("cfar_cr") or 0))],
-            "skipped": rj.get("cfar_skipped", []),
-            "generated": rj.get("generated"),
+            "scored": [{"company": c["id"], "name": c["name"], "reach": c["reach"],
+                        "bad_year_cr": c["year"]["p95"], "pct_ebitda": round(100 * c["year"]["p95"] / c["ebitda"], 1),
+                        "change_since_fy26_cr": c["bill_now"] - c.get("sales_now", 0), "priced_share": c["cover"]}
+                       for c in sorted(scored, key=lambda c: -c["year"]["p95"])],
+            "skipped": skipped, "built": m["built"],
+            "note": f"In back-tests costs ended above the bad year about 1 time in {round(1 / m['checks']['year']['above'])}. Input shares are estimates.",
         }, indent=1)
-    if company_id not in cf:
-        skip = [s for s in rj.get("cfar_skipped", []) if s.get("company") == company_id]
-        if skip:
-            return json.dumps({"company": company_id, "scored": False, **skip[0]}, indent=1)
-        return _err(f"'{company_id}' is not in the scored set",
-                    scored=sorted(cf.keys()))
-    return json.dumps(cf[company_id], indent=1)
+    c = next((c for c in m["companies"] if c["id"] == company_id), None)
+    if not c:
+        return _err(f"'{company_id}' is not covered", available=sorted(c["id"] for c in m["companies"]))
+    if c.get("no_rupee"):
+        return json.dumps({"company": company_id, "name": c["name"], "scored": False, "reason": c["no_rupee"]}, indent=1)
+    keys = ("name", "place", "how", "oos", "ratio", "lag", "status", "link")
+    return json.dumps({
+        "company": c["id"], "name": c["name"], "scored": True, "fy": m["fy"], "ebitda_cr": c["ebitda"],
+        "range_cr": c["year"], "change_since_fy26_cr": c["bill_now"], "output_change_cr": c.get("sales_now", 0),
+        "reach": c["reach"], "reach_why": c["reach_why"], "priced_share": c["cover"], "share_price_test": c.get("test"),
+        "drivers": [{"input": i["c"], "name": name(i["c"]), "spend_cr": i["spend"], "price_vs_fy26": m["markets"][i["c"]]["vs_fy"] if i["priced"] else None,
+                     "hedge": {k: v for k, v in m["hedge"][i["c"]].items() if k in keys}} for i in c["inputs"]],
+        "basis": c["basis"], "built": m["built"],
+    }, indent=1, ensure_ascii=False)
 
 
 @mcp.tool()

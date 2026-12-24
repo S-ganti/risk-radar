@@ -6,7 +6,6 @@ Writes data/risk.json:
   series   per-market GARCH(1,1) fit, GPD tail fit, VaR/ES cross-check, and a
            rolling out-of-sample coverage backtest
   joint    correlation matrix, t-copula degrees of freedom, tail dependence
-  cfar     per-company Cash-Flow-at-Risk in INR crore, with input coverage
   meta     what was computed, what was refused, and why
 
 Nothing here is estimated from a rating. Where the data cannot support a
@@ -18,120 +17,16 @@ Run after pipeline.py (which populates data/raw/):
 """
 import json
 import os
-import re
 import sys
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from engine import cfar, copula, evt, garch, stats, var  # noqa: E402
+from engine import copula, evt, garch, stats, var  # noqa: E402
 
 DATA = os.path.join(ROOT, "data")
 RAW = os.path.join(DATA, "raw")
-INDEX = os.path.join(ROOT, "index.html")
-
-# Sector pass-through: the share of an input-cost rise the company CANNOT pass
-# on. Mirrors SECRETAIN in index.html; kept in sync deliberately rather than
-# parsed, because a silent drift here would change every rupee figure.
-SECRETAIN = {"autos": 0.5, "steel": 0.3, "metals": 0.4, "paints": 0.6,
-             "jewellery": 0.65, "pharma": 0.7, "fmcg": 0.45, "cement": 0.55,
-             "power": 0.2, "energy": 0.3, "infra": 0.5, "banks": 0.1, "it": 0.15}
-SECTOR_KEYWORDS = [
-    ("banks", ("bank", "financ", "insur", "nbfc")), ("it", ("it services", "software")),
-    ("steel", ("steel",)), ("metals", ("metal", "alumin", "mining", "zinc", "copper")),
-    ("jewellery", ("jewell", "watches")), ("pharma", ("pharma", "healthcare", "hospital")),
-    ("cement", ("cement",)), ("power", ("power", "utilit")), ("energy", ("energy", "oil", "gas", "petchem")),
-    ("autos", ("auto", "motor", "vehicle", "tyre", "tire")), ("paints", ("paint",)),
-    ("fmcg", ("fmcg", "consumer", "food", "bever", "tobacco", "retail")),
-    ("infra", ("infra", "construc", "engineering", "logistic", "port", "airline", "aviation")),
-]
-
-
-def _extract_literal(src, key, opener):
-    """Pull a JS object/array literal out of index.html by brace matching.
-
-    index.html is the single source of truth for the dependency graph; copying
-    it into a second file would let the two drift, and the drift would be
-    invisible.
-    """
-    m = re.search(r"\b" + re.escape(key) + r"\s*:\s*" + re.escape(opener), src)
-    if not m:
-        return None
-    start = m.end() - 1
-    closer = "}" if opener == "{" else "]"
-    depth, i, in_str, esc = 0, start, False, False
-    while i < len(src):
-        ch = src[i]
-        if in_str:
-            if esc:
-                esc = False
-            elif ch == "\\":
-                esc = True
-            elif ch == '"':
-                in_str = False
-        elif ch == '"':
-            in_str = True
-        elif ch == opener:
-            depth += 1
-        elif ch == closer:
-            depth -= 1
-            if depth == 0:
-                try:
-                    return json.loads(src[start:i + 1])
-                except json.JSONDecodeError as e:
-                    print(f"  ! could not parse {key}: {e}", file=sys.stderr)
-                    return None
-        i += 1
-    return None
-
-
-def load_universe():
-    with open(INDEX, encoding="utf-8", errors="replace") as f:
-        src = f.read()
-    deps = _extract_literal(src, "deps", "{") or {}
-    prod = _extract_literal(src, "prod", "{") or {}
-    companies = _extract_literal(src, "companies", "[") or []
-    sectors = {c["id"]: c.get("sector", "") for c in companies if isinstance(c, dict)}
-    names = {c["id"]: c.get("name", c["id"]) for c in companies if isinstance(c, dict)}
-    return deps, prod, sectors, names
-
-
-# A single input above this share of the cost base means the business is a
-# converter - a refiner, smelter or miller - whose output price tracks that
-# input. A gross input-cost shock badly overstates such a company's exposure,
-# because the real exposure is a processing spread. Reliance is the case in
-# point: crude is half its cost base and refined product is its revenue.
-CONVERTER_THRESHOLD = 0.35
-
-
-def net_weights(dep, prod):
-    """Cost-side weights net of revenue-side exposure to the same commodity.
-
-    Hindalco buys 20% aluminium-linked inputs and sells 45% aluminium: it is a
-    net producer, so an aluminium rally helps it. Scoring the gross cost side
-    alone gets the sign of the exposure wrong.
-    """
-    net, offsets = {}, {}
-    for c, w in (dep or {}).items():
-        p = (prod or {}).get(c, 0.0)
-        n = w - p
-        if p:
-            offsets[c] = {"cost_share": w, "revenue_share": p,
-                          "net": round(n, 4),
-                          "position": "net long (beneficiary)" if n < 0 else "net short (buyer)"}
-        if n > 0.001:
-            net[c] = n
-    return net, offsets
-
-
-def sector_key(desc):
-    d = (desc or "").lower()
-    for key, words in SECTOR_KEYWORDS:
-        if any(w in d for w in words):
-            return key
-    return None
-
 
 def load_series():
     """data/raw/<id>.json written by pipeline.py: [(date, close)] ascending."""
@@ -267,132 +162,13 @@ def main():
                  f"df={dfe['df']} is used for joint stress."),
     }
 
-    # ---- per-company Cash-Flow-at-Risk -----------------------------------------
-    print("Computing Cash-Flow-at-Risk…")
-    deps, prod, sectors, names = load_universe()
-    try:
-        with open(os.path.join(DATA, "financials.json"), encoding="utf-8") as f:
-            fin = json.load(f)
-    except FileNotFoundError:
-        fin = {}
-
-    HORIZON_M = 3   # one quarter: the planning and board-reporting cycle, and
-                    # short enough that a conditional volatility forecast is
-                    # still informative rather than mean-reverted away.
-
-    def horizon_vol(cid, months):
-        """Volatility over `months`, mean-reverting where GARCH could be fitted.
-
-        Scaling today's EWMA estimate by sqrt(time) assumes current conditions
-        persist for the whole horizon. In an elevated regime that produces
-        headline numbers no CFO will accept - Brent's EWMA sigma is 4%/day right
-        now, which sqrt-scales to a 64% annual vol. The GARCH term structure
-        reverts toward the long-run level instead, which is what actually happens.
-        """
-        res = out_series.get(cid) or {}
-        if res.get("frequency") == "daily":
-            g = res.get("garch")
-            if g and "error" not in g:
-                fc = garch.forecast(g, int(months * 21))
-                if fc:
-                    return fc["sigma"], "garch-term-structure"
-            s = res.get("ewma_sigma")
-            return (s * (months * 21) ** 0.5, "ewma-sqrt-time") if s else (None, None)
-        s = res.get("ewma_sigma")
-        return (s * months ** 0.5, "rolling36m-sqrt-time") if s else (None, None)
-
-    hv, hv_method = {}, {}
-    for cid in out_series:
-        v, meth = horizon_vol(cid, HORIZON_M)
-        if v:
-            hv[cid], hv_method[cid] = v, meth
-
-    idx = {c: i for i, c in enumerate(cm["ids"])}
-    cfar_out, skipped = {}, []
-    for coid, gross in sorted(deps.items()):
-        f = fin.get(coid)
-        if not f or not f.get("rev_cr") or not f.get("ebitda_cr"):
-            skipped.append({"company": coid,
-                            "reason": "no verified FY26 revenue and EBITDA on file"})
-            continue
-        weights, offsets = net_weights(gross, prod.get(coid))
-        if not weights:
-            skipped.append({"company": coid, "name": names.get(coid, coid),
-                            "reason": "net long every mapped input — revenue-side "
-                                      "exposure exceeds the cost side, so an input "
-                                      "price rise is a benefit, not a risk",
-                            "offsets": offsets})
-            continue
-        covered = {k: v for k, v in weights.items() if k in hv and k in idx}
-        if not covered:
-            skipped.append({"company": coid, "name": names.get(coid, coid),
-                            "reason": "no net input in the cost base has a free price series"})
-            continue
-        ids_c = sorted(covered)
-        R = [[cm["matrix"][idx[a]][idx[b]] for b in ids_c] for a in ids_c]
-        cost_base = f["rev_cr"] - f["ebitda_cr"]
-        sec = sector_key(sectors.get(coid, ""))
-        retain = SECRETAIN.get(sec, 0.5)
-        res = cfar.simulate_company(
-            covered, hv, R, cost_base_cr=cost_base, ebitda_cr=f["ebitda_cr"],
-            horizon_months=1, pass_through=retain, hedge_ratio=0.0,
-            df=dfe["df"], paths=12000, seed=abs(hash(coid)) % 10 ** 6)
-        # horizon_months=1 because hv already carries the full-horizon volatility
-        if "error" in res:
-            skipped.append({"company": coid, "reason": res["error"]})
-            continue
-        res["horizon_months"] = HORIZON_M
-        total_w = sum(gross.values()) or 1.0
-        top_share = max(covered.values())
-        res.update({
-            "company": coid, "name": names.get(coid, coid),
-            "sector_key": sec, "fy": f.get("fy"),
-            "gross_weights": gross, "producer_offsets": offsets,
-            "vol_method": {c: hv_method.get(c) for c in ids_c},
-            "input_coverage_pct": round(100 * sum(covered.values()) / total_w, 1),
-            "inputs_unpriced": sorted(set(weights) - set(covered)),
-        })
-        if offsets:
-            res["netting_note"] = (
-                "Cost-side weights are shown net of revenue-side exposure to the "
-                "same commodity, so a company that sells what it buys is not "
-                "scored as if a price rise only hurt it.")
-        if top_share >= CONVERTER_THRESHOLD:
-            res["pass_through_risk"] = True
-            res["pass_through_note"] = (
-                f"A single input is {top_share*100:.0f}% of this cost base, which "
-                f"means the business converts it rather than merely consuming it, "
-                f"and its selling price will track that input. The figure below is "
-                f"a GROSS input-cost exposure. The economic exposure is a "
-                f"processing spread and needs the output-price linkage, which is "
-                f"not in the dependency data — do not quote this number as an "
-                f"earnings-at-risk figure for this company.")
-        if res["input_coverage_pct"] < 100:
-            res["coverage_note"] = (
-                f"{res['input_coverage_pct']}% of the mapped cost base has a free "
-                f"price series. The figure covers that share only and understates "
-                f"total input risk; unpriced inputs are listed.")
-        drv = cfar.contribution(covered, hv, R, cost_base, ebitda_cr=f["ebitda_cr"],
-                                horizon_months=1, pass_through=retain,
-                                df=dfe["df"], paths=6000)
-        res["drivers"] = drv.get("drivers", [])[:5]
-        cfar_out[coid] = res
-        flag = " [GROSS - converter]" if res.get("pass_through_risk") else ""
-        print(f"  {coid:14s} CFaR Rs {res['cfar_cr']:>7,.0f} cr "
-              f"({res.get('cfar_pct_ebitda')}% of EBITDA) "
-              f"coverage {res['input_coverage_pct']}%{flag}")
-
     payload = {
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "engine_version": "1.0.0",
         "series": out_series,
         "joint": joint,
-        "cfar": cfar_out,
-        "cfar_skipped": skipped,
         "meta": {
             "series_analysed": len(out_series),
-            "companies_scored": len(cfar_out),
-            "companies_skipped": len(skipped),
             "refused": refused,
             "method_notes": [
                 "GARCH(1,1) fitted by maximum likelihood (Nelder-Mead) on log returns; "
@@ -410,18 +186,9 @@ def main():
                 "estimated from pooled excess kurtosis, because a Gaussian copula "
                 "assigns vanishing probability to the joint moves this book is "
                 "exposed to.",
-                "CFaR: a correlated 3-month basket shock (t copula) against the FY26 cost base "
-                "(revenue - EBITDA), damped by sector pass-through, at a zero default "
-                "hedge ratio. Horizon volatility comes from the GARCH term structure "
-                "where one could be fitted, so it mean-reverts instead of assuming "
-                "today's conditions hold all year.",
-                "Cost weights are net of revenue-side exposure to the same commodity, so a "
-                "net producer is not scored as if a price rise only hurt it. Where one "
-                "input exceeds 35% of the cost base the company is a converter and the "
-                "figure is flagged as a gross input cost, not an earnings-at-risk number.",
-                "Cost-base shares are estimates from segment disclosure, labelled as "
-                "estimates. Confirming them against the client ledger is day one of "
-                "an engagement, not a prerequisite for the conversation.",
+                "Company rupee figures are not computed here. scripts/build_model.py writes them to "
+                "data/model.json: the earlier version left out the rupee, applied a three-month shock "
+                "to a full year of cost, and used assumed pass-through rates.",
             ],
         },
     }
@@ -429,8 +196,7 @@ def main():
     with open(path, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=1)
     size = os.path.getsize(path) / 1024
-    print(f"\nWrote data/risk.json — {len(out_series)} series, "
-          f"{len(cfar_out)} companies scored, {len(skipped)} skipped, {size:.0f} KB")
+    print(f"\nWrote data/risk.json — {len(out_series)} series, {size:.0f} KB")
     return 0
 
 

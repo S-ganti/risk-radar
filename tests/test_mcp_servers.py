@@ -100,7 +100,7 @@ def test_risk_engine():
           f"{len(c.get('scored', []))} scored")
     top = c["scored"][0]["company"]
     c1 = call(m.company_cfar, top)
-    check("cfar detail has rupee figure", c1.get("cfar_cr") is not None)
+    check("cfar detail has rupee figure", (c1.get("range_cr") or {}).get("p95") is not None)
     check("cfar detail ranks drivers", isinstance(c1.get("drivers"), list))
     cmiss = call(m.company_cfar, "not-a-company")
     check("cfar refuses unknown company", "error" in cmiss or cmiss.get("scored") is False)

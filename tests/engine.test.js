@@ -47,7 +47,9 @@ test('no jumpy market is given a bad year far beyond anything on record', () => 
   }
 });
 
-test('built page parses', () => {
-  const html = fs.readFileSync('index.html', 'utf8');
+test('built page parses, is self-contained and matches its source', () => {
+  const html = fs.readFileSync('index.html', 'utf8').replace(/\r/g, '');
+  assert.doesNotMatch(html, /<script[^>]+src=/);
+  for (const f of ['core', 'overview', 'companies', 'markets', 'stress', 'hedge', 'method', 'boot']) assert.ok(html.includes(fs.readFileSync(`site/src/${f}.js`, 'utf8').replace(/\r/g, '')), `${f}.js changed; run python scripts/build_site.py`);
   for (const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new vm.Script(m[1]);
 });

@@ -184,8 +184,15 @@ def hedgeability(commodity_id: str = "", bucket: str = "") -> str:
     else:
         rows = list(items)
 
+    fixes = {c["id"]: c for c in (_load("corrections.json") or {}).get("corrections", [])}
+    tested = (_load("model.json") or {}).get("hedge", {})
+
     def _hedge_fields(r):
         out = {"id": r.get("id"), "name": r.get("name") or r.get("label")}
+        if r.get("id") in fixes:
+            out["correction"] = {k: fixes[r["id"]].get(k) for k in ("was", "now", "src")}
+        if r.get("id") in tested:
+            out["measured"] = tested[r["id"]]
         for key in ("family", "hedgeability", "hedge_bucket", "bucket", "venue",
                     "benchmark", "currency", "onshore", "mcx", "india_contract",
                     "how_it_trades", "settlement", "liquidity", "basis", "notes"):
@@ -209,9 +216,11 @@ def hedgeability(commodity_id: str = "", bucket: str = "") -> str:
     return json.dumps({"filter_bucket": bucket or None, "count": len(out),
                        "commodities": out[:120],
                        "note": "Bucket classification is derived from published "
-                               "contract specifications. An offshore-only hedge "
-                               "carries a currency leg, and that leg sits under the "
-                               "1 April 2026 RBI NDF prohibition."}, indent=1)
+                               "contract specifications. `measured` is how much of the "
+                               "Indian price variance the best contract removed out of "
+                               "sample. An offshore hedge carries a currency leg; the "
+                               "April 2026 RBI limits on it were withdrawn on 20 April "
+                               "2026, except for related-party deals."}, indent=1)
 
 
 @mcp.tool()

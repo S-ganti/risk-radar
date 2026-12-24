@@ -39,8 +39,8 @@ except ImportError:  # pragma: no cover
         raise
 
 mcp = _Server("regwatch")
-UA = {"User-Agent": "Mozilla/5.0 (risk-radar-regwatch; +https://github.com/S-ganti/risk-radar)"}
-INDEX = os.path.join(ROOT, "index.html")
+UA = {"User-Agent": "Mozilla/5.0 (compatible; feed-reader/1.0)"}
+CALENDAR = os.path.join(ROOT, "data", "calendar.json")
 
 SOURCES = {
     "rbi_notifications": {
@@ -62,34 +62,30 @@ SOURCES = {
 }
 
 # What the dashboard currently asserts. diff_watchlist checks each of these
-# against the live feeds; every entry names the sites in index.html that would
-# need editing if it moved, so a hit is directly actionable.
+# against the live feeds; a hit means data/calendar.json,
+# data/corrections.json or data/contracts.json needs a look.
 WATCHLIST = [
     {"id": "rbi-ecb-ofcb-window", "claim": "Concessional ECB/OFCB swap window runs to 31 Dec 2026",
      "date": "2026-12-31", "source": "rbi_press",
      "keywords": ["ecb", "ofcb", "swap", "fcnr", "window", "foreign currency"],
-     "sites": ["CAL", "RISKS['rbi-fx']", "glossary", "SVCMAP", "PLAY['funding-window']"],
      "history": "The FCNR(B) leg of this package moved from 30 Sep to 31 Aug 2026 "
                 "with three weeks' notice and the dashboard did not notice."},
-    {"id": "rbi-ndf-rules", "claim": "INR NDF bar and cancel/rebook bar in force since 1 Apr 2026",
+    {"id": "rbi-ndf-rules", "claim": "INR NDF bar and cancel/rebook bar withdrawn 20 Apr 2026; related-party limit remains",
      "date": None, "source": "rbi_notifications",
      "keywords": ["ndf", "non-deliverable", "rebook", "derivative", "hedging"],
-     "sites": ["RISKS['rbi-fx']", "glossary"],
-     "history": "A.P. (DIR Series) Circular No. 03 of 1 Apr 2026."},
+     "history": "Imposed by A.P. (DIR Series) Circular No. 03 of 1 Apr 2026, withdrawn "
+                "19 days later. This list kept saying it was in force until December."},
     {"id": "cbam-certificates", "claim": "CBAM certificate sales open 1 Feb 2027; first surrender 30 Sep 2027",
      "date": "2027-02-01", "source": "ec_taxation",
      "keywords": ["cbam", "certificate", "carbon border"],
-     "sites": ["CAL", "RISKS['cbam']", "glossary"],
      "history": "Quarterly holding requirement already cut 80% to 50% by the Omnibus."},
     {"id": "eudr-application", "claim": "EUDR applies 30 Dec 2026 (large/medium); 30 Jun 2027 (micro/small)",
      "date": "2026-12-30", "source": "ec_taxation",
      "keywords": ["deforestation", "eudr"],
-     "sites": ["CAL", "glossary"],
      "history": "Already postponed twice; a further simplification package is in play."},
     {"id": "gold-import-duty", "claim": "Gold and silver import duty 15% effective 13 May 2026",
      "date": None, "source": "pib",
      "keywords": ["gold", "silver", "import duty", "customs", "bullion"],
-     "sites": ["RISKS['gold']", "glossary"],
      "history": "Raised from 6%; CEPA concessional route separately tightened."},
 ]
 
@@ -249,7 +245,6 @@ def diff_watchlist(since_days: int = 45) -> str:
         if matched:
             hits.append({"watch_id": w["id"], "current_claim": w["claim"],
                          "claimed_date": w["date"],
-                         "sites_to_update": w["sites"],
                          "prior_history": w["history"],
                          "candidates": matched[:5]})
     days_left = {}
@@ -279,11 +274,10 @@ def check_elapsed_deadlines() -> str:
     passed. Cheap, offline, and the exact check that was missing."""
     today = date.today()
     try:
-        with open(INDEX, encoding="utf-8", errors="replace") as f:
-            src = f.read()
+        with open(CALENDAR, encoding="utf-8") as f:
+            found = sorted({e["date"] for e in json.load(f)["events"]})
     except FileNotFoundError:
-        return _err("index.html not found")
-    found = sorted(set(re.findall(r"\b(20\d{2}-\d{2}-\d{2})\b", src)))
+        return _err("data/calendar.json not found")
     past, future = [], []
     for d in found:
         try:
@@ -304,11 +298,10 @@ def check_elapsed_deadlines() -> str:
              for w in WATCHLIST if w["date"]
              and date.fromisoformat(w["date"]) >= today),
             key=lambda x: x["days"], default=None),
-        "dates_in_index_html": {"past": past[-15:], "future": future[:15],
+        "dates_in_calendar": {"past": past[-15:], "future": future[:15],
                                 "past_count": len(past), "future_count": len(future)},
-        "note": "Past dates in index.html are mostly legitimate history (evidence "
-                "dates, circular dates). The actionable list is "
-                "watchlist_deadlines_elapsed.",
+        "note": "The site hides past events on its own. Replace any listed under past "
+                "in data/calendar.json.",
     }, indent=1)
 
 

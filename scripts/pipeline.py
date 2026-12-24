@@ -34,7 +34,7 @@ from datetime import date, datetime, timedelta, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 RAW_DIR = os.path.join(DATA_DIR, "raw")
-UA = {"User-Agent": "Mozilla/5.0 (risk-radar-pipeline; +https://github.com/S-ganti/risk-radar)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; price-fetch/1.0)"}
 TODAY = date.today()
 HISTORY_YEARS = 5.3
 HISTORY_KEEP = 730  # score-history retention (days). Must exceed the 12-week

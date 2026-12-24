@@ -118,6 +118,24 @@ def wpi():
     return {r[2]: {k: float(v) for k, v in zip(mon, r[4:]) if v} for r in table[1:] if len(r) > 6}
 
 
+def wpi_or_saved(live):
+    """Indian government sites sometimes refuse foreign servers, and the nightly job runs on one.
+
+    Keep the items we use from the last good download. The index is monthly, so a copy a few
+    weeks old is still current; the page prints the month it runs to and warns when it is late.
+    """
+    used, path = sorted({k for codes, *_ in INDIA.values() for k in codes}), os.path.join(DATA, "wpi_2023.json")
+    if sum(k in live for k in used) >= .9 * len(used):
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            json.dump({"source": WPI_PAGE, "saved": date.today().isoformat(), "items": {k: live[k] for k in used if k in live}}, f, separators=(",", ":"))
+        return live
+    if os.path.exists(path):
+        kept = json.load(open(path, encoding="utf-8"))
+        print(f"  ! Indian price index not reachable, using the copy saved on {kept['saved']}", file=sys.stderr)
+        return kept["items"]
+    return live
+
+
 def income(sym):
     types = "annualOperatingRevenue,annualNormalizedEBITDA,annualCostOfRevenue"
     b = get(f"https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{quote(sym, safe='')}"
@@ -231,6 +249,8 @@ def main():
         if a.cache:
             json.dump(raw, open(a.cache, "w"))
 
+    raw["wpi"] = wpi_or_saved(raw["wpi"])
+
     # 1. quality gate -----------------------------------------------------------
     rejected, daily = [], {}
     for s, rows in raw["daily"].items():
@@ -248,7 +268,7 @@ def main():
             daily[s] = [(d, v) for d, v in rows]
     monthly = {s: [(d[:7], v) for d, v in rows] for s, rows in raw["monthly"].items() if len(rows) > 60}
     world = {c: m for c, m in MARKETS.items() if m["s"] in (daily if m["p"] == "y" else monthly)}
-    if FX["USD"] not in daily or FX["EUR"] not in daily or len(world) < 0.8 * len(MARKETS) or len(raw["wpi"]) < 500:
+    if FX["USD"] not in daily or FX["EUR"] not in daily or len(world) < 0.8 * len(MARKETS) or sum(k in raw["wpi"] for codes, *_ in INDIA.values() for k in codes) < 40:
         print(f"STOP: {len(world)}/{len(MARKETS)} world markets, {len(raw['wpi'])} index items. Keeping the previous model.json.", file=sys.stderr)
         return 1
 
