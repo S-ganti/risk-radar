@@ -11,6 +11,20 @@ What Indian companies pay for commodities, and which hedges have worked. https:/
 3. For each input, which futures contract is the best hedge, and how much of the price variance did it remove in months the test had not seen?
 4. What should the company do about each input?
 
+## The pages
+
+| Page | What it is for |
+|---|---|
+| Overview | Every rupee from sector to input to hedge, with a slider that replays prices since April 2025 |
+| Companies | One company: what it buys, 100 possible years, and sliders for hedging and passing on cost. Input shares can be edited, or enter your own company |
+| Inputs | All 66 inputs as a map, sized by spend and coloured by how well they can be hedged |
+| Stress | Replay a past shock, drag across the chart to pick any period, or set your own moves |
+| Hedge desk | What a contract would have done to the price paid, and how many lots a year needs |
+| My board | Tiles you add, move, resize and edit, then print or share as a link |
+| Method | How each number is made, how often it has been wrong, and what is left out |
+
+Boards and your own figures are saved in your browser only. A share link carries the board inside the link itself, so send it only to people who should see it.
+
 ## How it works
 
 Each input has two rupee prices, and the gap between them is the point.
@@ -37,7 +51,7 @@ MCX publishes no free price history, so MCX contracts are scored on the world fu
 
 ```
 index.html                 the site, one self-contained file. Built: do not edit
-site/src/                  the source of the site
+site/src/                  the source of the site, one file per page; stream.js draws the moving lines
 scripts/build_site.py      joins site/src into index.html
 scripts/build_model.py     fetches everything and writes data/model.json
 data/universe.json         companies and their input shares
@@ -61,6 +75,8 @@ python tests/test_engine.py
 python tests/test_mcp_servers.py
 python scripts/validate.py
 ```
+
+Edit `site/src/`, never `index.html`, then run `build_site.py`. `tests/page.test.js` fails if the two disagree. It also checks the page's own sums against the nightly job, draws every chart at three widths, and checks that a shared link cannot bring in anything the page does not know.
 
 If a source fails, `build_model.py` stops and the last good model stays published with its date. The Indian index is also saved in `data/wpi_2023.json`, in case the government site refuses the server.
 
@@ -89,21 +105,22 @@ Structure follows the [Commodities 101](https://commodities101.morgandowney.com/
 
 Supply concentration is **computed** from producer shares via a Herfindahl band rather than hand-set, with documented overrides where world shares misstate India's sourcing (Australia is 52% of seaborne coking coal but ~85% of India's imports; China is 44% of copper *refining* where mine shares are fragmented).
 
-48 of the 97 markets carry full profiles; the rest carry structural facts and trading terms only, and are labelled as such in the UI.
+48 of the 97 markets carry full profiles; the rest carry structural facts and trading terms only.
 
 ## What was deliberately removed
 
 A risk tool cannot survive being caught generating its own evidence. These were cut rather than caveated:
 
 - **Counterparty risk table** — invented counterparties whose fabricated limit utilisations were being pushed into the real cockpit escalation queue
-- **Backtest on synthetic outcomes** — the mock was constructed so the ensemble won, and the tool cited that as evidence for multi-model weighting. Replaced with a Validation tab that reports the real history accumulating in `data/history.json` and states plainly that no validation is possible yet
+- **Backtest on synthetic outcomes** — the mock was constructed so the ensemble won, and the tool cited that as evidence for multi-model weighting. Replaced with tests on real price history, shown on the Method page
 - **Structured-judgment model family** — claimed a seeded AHP pairwise matrix and a Delphi panel that did not exist, while drawing its ratings from the same inputs as the objective model. Carried 15% of ensemble weight and added no independent information
 - **GPD/EVT fitted to Monte-Carlo output** — circular; fitting an extreme-value distribution to the simulator's own draws recovers the simulator's assumptions, not the market's tails
 - **Alpha Vantage key entry** — asked the viewer to paste a personal API key into the browser to repair the correlation matrix the pipeline now computes
-- **"Probability of breach"** on a logistic whose coefficients were never fitted to outcomes — kept as a ranked pressure index, relabelled everywhere
+- **"Probability of breach"** on a logistic whose coefficients were never fitted to outcomes
 
 ## Limits
 
+- Stress periods you pick yourself use weekly prices, so a spike of a few days can be missed. The named ones use daily prices.
 - Yahoo Finance data may not be resold. Selling this needs licensed exchange data first.
 - Front-month futures joined together add some false movement.
 - Not modelled: duty changes, freight, hedges a company already holds, stock on hand.

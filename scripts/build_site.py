@@ -5,7 +5,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "site" / "src"
-ORDER = ["engine.js", "core.js", "overview.js", "companies.js", "markets.js", "stress.js", "hedge.js", "method.js", "boot.js"]
+ORDER = ["engine.js", "icons.js", "core.js", "stream.js", "overview.js", "companies.js", "markets.js", "stress.js", "hedge.js",
+         "board.js", "method.js", "boot.js"]
 
 
 def build(stamp=None):

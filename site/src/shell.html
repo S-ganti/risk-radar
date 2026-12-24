@@ -22,11 +22,12 @@
   <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main"></nav>
   <div class="find"><input id="find" type="search" placeholder="Find a company or input" aria-label="Find a company or input" autocomplete="off"><div id="found" role="listbox"></div></div>
-  <button class="btn quiet" id="theme" aria-label="Switch between light and dark">Dark</button>
+  <button class="ico" id="theme" type="button" aria-label="Switch between light and dark"></button>
 </header>
-<main id="main" tabindex="-1"><p class="loading">Loading today's model</p></main>
+<main id="main" tabindex="-1"><div class="skel" role="status" aria-label="Loading today's model"><i></i><i></i><i></i></div></main>
 <footer class="foot" id="foot"></footer>
 <div id="tip" role="status" aria-live="polite"></div>
+<div id="toast" role="status" aria-live="polite"></div>
 <script>
 {{JS}}
 </script>
