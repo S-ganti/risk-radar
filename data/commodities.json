@@ -2,10 +2,10 @@
  "_meta": {
   "note": "Commodity reference sheet. Structure adapted from the Commodities 101 fact-sheet breakdown, with an India hedgeability layer added. Shares are indicative and dated - verify against the cited source before client-facing use. These are reference facts and are deliberately separate from the scoring array in index.html (DATA.commodities), which is what the risk models consume.",
   "asof": "2026-07-30",
-  "corrected": "2026-12-29: nine rows, sources in data/corrections.json",
+  "corrected": "2026-12-29: nine rows and the RBI note, sources in data/corrections.json",
   "hedgeScale": {
    "4": "Listed contract available onshore in INR (MCX / NCDEX) and liquid globally. Hedge onshore, no FX leg, lightest permission burden.",
-   "3": "Liquid listed contract exists offshore in USD only (LME / CME / ICE / SGX / DCE). Hedging needs an offshore commodity derivative under the RBI Master Direction plus an FX leg - and the FX leg is itself constrained by the April 2026 NDF prohibition.",
+   "3": "Liquid listed contract exists offshore in USD only (LME / CME / ICE / SGX / DCE). Hedging needs an offshore commodity derivative under the RBI Master Direction plus an FX leg. The April 2026 NDF prohibition on that leg was withdrawn on 20 April 2026; only a related-party restriction stays, with exceptions.",
    "2": "Listed but thin, or hedgeable only through a correlated proxy contract. Material basis risk; Hedge accounting requires an economic relationship, credit-risk assessment and an appropriate hedge ratio; basis risk needs review.",
    "1": "No exchange contract. OTC swap, index-linked supply contract or formula pricing only. Counterparty credit and disclosure burden sit with the client.",
    "0": "No financial hedge exists. Managed contractually only: pass-through clauses, indexation, tenders, inventory policy, dual sourcing."

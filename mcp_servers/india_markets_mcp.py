@@ -5,8 +5,8 @@ india-markets-mcp — market data and the hedgeability layer as callable tools.
 The hedgeability lookup is the one that matters. Bloomberg will tell an agent
 the LME aluminium price; it will not tell it that MCX crude settles against WTI
 while the client's import basket is Dubai-linked, or that a jet-fuel hedge for
-an Indian carrier has no onshore contract and therefore carries a currency leg
-that sits under the April 2026 NDF prohibition. That classification is checkable
+an Indian carrier has no onshore contract and therefore carries a currency
+leg. That classification is checkable
 against published exchange contract specifications, which makes it the most
 defensible thing in the whole system.
 
