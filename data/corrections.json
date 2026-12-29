@@ -1,5 +1,5 @@
 {
- "_meta": {"note": "Claims in the commodity reference sheet that were checked and found wrong or out of date. Applied on top of data/commodities.json when the model is built, so the sheet itself is unchanged until these are approved.", "checked": "2026-12-24"},
+ "_meta": {"note": "Claims in the commodity reference sheet that were checked and found wrong or out of date. Merged into the sheet (scripts/build_commodities.py) on 29 Dec 2026 and kept here as the record shown on the Method page.", "checked": "2026-12-24"},
  "corrections": [
   {"id": "copper", "class": "onshore", "was": "1 t lot, cash-settled against LME", "now": "2,500 kg lot, compulsory delivery at Thane", "src": "https://www.mcxindia.com/docs/default-source/products/contract-specification/copper/copper-may-2026-contracts-onwards.pdf"},
   {"id": "alum", "class": "onshore", "was": "1 t lot", "now": "5 t lot; the 1 t contract is Aluminium Mini", "src": "https://algotest.in/blog/mcx-lot-size/"},

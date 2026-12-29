@@ -2,6 +2,7 @@
  "_meta": {
   "note": "Commodity reference sheet. Structure adapted from the Commodities 101 fact-sheet breakdown, with an India hedgeability layer added. Shares are indicative and dated - verify against the cited source before client-facing use. These are reference facts and are deliberately separate from the scoring array in index.html (DATA.commodities), which is what the risk models consume.",
   "asof": "2026-07-30",
+  "corrected": "2026-12-29: nine rows, sources in data/corrections.json",
   "hedgeScale": {
    "4": "Listed contract available onshore in INR (MCX / NCDEX) and liquid globally. Hedge onshore, no FX leg, lightest permission burden.",
    "3": "Liquid listed contract exists offshore in USD only (LME / CME / ICE / SGX / DCE). Hedging needs an offshore commodity derivative under the RBI Master Direction plus an FX leg - and the FX leg is itself constrained by the April 2026 NDF prohibition.",
@@ -639,16 +640,16 @@
    "trade": {
     "venue": "LME (global benchmark) · COMEX (US) · SHFE and INE (China) · MCX (India)",
     "bench": "LME Copper 3-month forward",
-    "lot": "25 t (LME); 25,000 lb (COMEX); 1 t (MCX)",
+    "lot": "25 t (LME); 25,000 lb (COMEX); 2,500 kg (MCX)",
     "terms": "USD per tonne (LME); US cents per pound (COMEX); INR per kg (MCX)",
-    "settle": "LME physical delivery of warehouse warrants on the prompt date; most OTC swaps cash-settle against the LME official cash price. MCX cash-settled against LME.",
+    "settle": "LME physical delivery of warehouse warrants on the prompt date; most OTC swaps cash-settle against the LME official cash price. MCX is compulsory delivery at Thane.",
     "curve": "Modest contango in surplus years, flipping to sharp backwardation when LME stocks run low; the cash-to-3s spread is the standard tightness gauge",
     "liq": "Deepest base metal across the three global venues; the usual macro vehicle for a China or electrification view"
    },
    "ind": {
     "hedge": 4,
-    "contract": "MCX Copper - 1 t lot, INR per kg, cash-settled against LME",
-    "basis": "MCX tracks LME converted at USDINR plus import duty and local premium. Because settlement references LME, the INR contract bundles metal risk and currency risk into one instrument - convenient for a physical buyer, but it means a treasurer who has already hedged USDINR separately is double-counting. Untangling that is a common first finding in a hedge-policy review.",
+    "contract": "MCX Copper - 2,500 kg lot, INR per kg, compulsory delivery at Thane",
+    "basis": "MCX tracks LME converted at USDINR plus import duty and local premium. Because of that, the INR contract bundles metal risk and currency risk into one instrument - convenient for a physical buyer, but it means a treasurer who has already hedged USDINR separately is double-counting. Untangling that is a common first finding in a hedge-policy review.",
     "dep": 45,
     "note": "India has been a net importer since the 2018 Sterlite Tuticorin closure removed roughly 40% of domestic smelting. Hindalco and Hindustan Copper are the offsetting long positions."
    },
@@ -780,7 +781,7 @@
    "trade": {
     "venue": "LME · COMEX · SHFE · MCX",
     "bench": "LME Aluminium 3-month, plus regional physical premia (Midwest, Rotterdam, MJP)",
-    "lot": "25 t (LME); 1 t (MCX)",
+    "lot": "25 t (LME); 5 t (MCX)",
     "terms": "USD per tonne; INR per kg on MCX",
     "settle": "LME warrant delivery; MCX cash-settled against LME",
     "curve": "Persistent contango historically, financed by the carry trade; premia are a separate and separately volatile market",
@@ -788,7 +789,7 @@
    },
    "ind": {
     "hedge": 4,
-    "contract": "MCX Aluminium (1 t) and Aluminium Mini",
+    "contract": "MCX Aluminium (5 t) and Aluminium Mini (1 t)",
     "basis": "The LME contract hedges the metal but not the regional physical premium, which is a distinct exposure and moved violently through the 2025 tariff cycle. For an Indian smelter the bigger point is that aluminium risk is really power risk: at roughly 14 MWh per tonne, coal and grid tariffs drive the cost line more than the LME does.",
     "dep": 10,
     "note": "India is a net exporter of primary aluminium. Hindalco, Vedanta and NALCO are long the price - an aluminium spike is a P&L gain, not a cost."
@@ -1279,18 +1280,18 @@
    "tier": "A",
    "hook": "Stainless steel's alloying metal, now bent out of shape by Indonesian supply growth and battery demand.",
    "trade": {
-    "venue": "LME · SHFE",
+    "venue": "LME · SHFE · MCX (India, relisted)",
     "bench": "LME Nickel 3-month",
-    "lot": "6 t",
+    "lot": "6 t (LME); 250 kg (MCX)",
     "terms": "USD per tonne",
     "settle": "LME warrant delivery",
     "curve": "Structurally in surplus since the Indonesian NPI build-out; the class 1 / class 2 split means the LME price does not represent all nickel",
     "liq": "Damaged. The March 2022 short squeeze and cancelled trades cost the LME contract credibility and open interest it has not fully recovered"
    },
    "ind": {
-    "hedge": 3,
-    "contract": "MCX Nickel was delisted; no active onshore contract",
-    "basis": "Offshore LME only, in USD. Worse, the LME contract prices class 1 refined nickel while most Indian stainless input arrives as ferronickel, NPI or scrap - so the hedge carries a grade basis on top of the FX leg. Ind AS 109 effectiveness testing on that combination frequently fails.",
+    "hedge": 4,
+    "contract": "MCX Nickel - relisted, 250 kg lot, delivery; thin",
+    "basis": "MCX Nickel is back but thin, so a hedge of any size still means LME, in USD. Worse, the LME contract prices class 1 refined nickel while most Indian stainless input arrives as ferronickel, NPI or scrap - so the hedge carries a grade basis on top of the FX leg. Ind AS 109 effectiveness testing on that combination frequently fails.",
     "dep": 100,
     "note": "India imports essentially all its primary nickel. Jindal Stainless is the concentrated exposure."
    },
@@ -3032,7 +3033,7 @@
    "tier": "A",
    "hook": "The world's price benchmark, and the top line of India's import bill - but not the grade India actually buys.",
    "trade": {
-    "venue": "ICE (Brent) · CME (WTI) · DME/Gulf Mercantile (Oman) · MCX (India)",
+    "venue": "ICE (Brent) · CME (WTI) · DME/Gulf Mercantile (Oman) · MCX and NSE (India)",
     "bench": "ICE Brent futures, cash-settled against the Brent Index; Dated Brent for physical",
     "lot": "1,000 barrels",
     "terms": "USD per barrel",
@@ -3042,7 +3043,7 @@
    },
    "ind": {
     "hedge": 4,
-    "contract": "MCX Crude Oil (100 bbl) and Crude Oil Mini (10 bbl), INR per barrel, cash-settled against NYMEX WTI",
+    "contract": "MCX Crude Oil (100 bbl) and Crude Oil Mini (10 bbl), INR per barrel, cash-settled against NYMEX WTI. NSE Dated Brent futures since 13 Apr 2026, 100 bbl; liquidity unconfirmed",
     "basis": "Here is the trap. The MCX contract settles against WTI, but India's import basket is roughly three-quarters sour, Dubai/Oman-linked crude. Hedging an Indian refiner's feedstock with a WTI-settled instrument leaves the Brent-Dubai (and WTI-Dubai) spread completely unhedged - a spread that has swung several dollars a barrel through the Russian-discount era. Any hedge-effectiveness test under Ind AS 109 has to carry that basis explicitly, and a surprising number of Indian hedge programmes do not.",
     "dep": 89,
     "note": "India imports ~88-89% of its crude. Russia's share of Indian imports has run around 31-35%, which introduces a sanctions and payment-channel risk on top of the price risk."
@@ -4393,12 +4394,12 @@
     "terms": "INR per kWh (paise per unit) on IEX",
     "settle": "Physical delivery through the grid; financially settled contracts are limited in India",
     "curve": "Extreme intraday and seasonal shape; Indian prices are capped at Rs 10/kWh by regulation",
-    "liq": "IEX day-ahead is liquid; Indian electricity derivatives only began listing in 2025 and remain shallow"
+    "liq": "IEX day-ahead is liquid; Indian electricity futures only began listing in 2025 and are usable but thin"
    },
    "ind": {
-    "hedge": 2,
-    "contract": "Electricity futures listed on MCX and NSE from 2025; open interest still building",
-    "basis": "Indian power has just become hedgeable, and almost nobody has adopted it. Most industrial consumers still buy under long-term PPAs or state tariffs where the risk is regulatory, not market - so the first question is whether a client's power cost is even exposed to the exchange price. For open-access and merchant consumers it now is, and the new futures are a genuinely new tool. The Rs 10/kWh price cap truncates the upside distribution, which matters for any VaR calculation: the tail is administratively clipped.",
+    "hedge": 4,
+    "contract": "Electricity futures listed on MCX and NSE from 2025. MCX open interest averaged 76,357 MWh in FY27 to 3 Sep 2026; usable but thin",
+    "basis": "Indian power has just become hedgeable, though the futures are still thin. Most industrial consumers still buy under long-term PPAs or state tariffs where the risk is regulatory, not market - so the first question is whether a client's power cost is even exposed to the exchange price. For open-access and merchant consumers it now is, and the new futures are a genuinely new tool. The Rs 10/kWh price cap truncates the upside distribution, which matters for any VaR calculation: the tail is administratively clipped.",
     "dep": 0,
     "note": "Indian grid is roughly 70% coal-fired, so power price and coal price are tightly linked. Aluminium smelters, ferroalloys and electrolysis-based chemicals are the concentrated exposures."
    },
@@ -6075,13 +6076,13 @@
     "bench": "Bursa Malaysia FCPO crude palm oil future",
     "lot": "25 t (FCPO); 10 t (NCDEX)",
     "terms": "MYR per tonne (Bursa); INR per 10 kg (NCDEX)",
-    "settle": "Bursa physically deliverable in Malaysia; NCDEX contracts have had intermittent suspension",
+    "settle": "Bursa physically deliverable in Malaysia; Indian contracts suspended to 31 Mar 2027",
     "curve": "Seasonal on Malaysian and Indonesian production cycles and the biodiesel mandate calendar",
     "liq": "FCPO is deeply liquid and the world reference; Indian contracts have been repeatedly suspended by regulators"
    },
    "ind": {
-    "hedge": 2,
-    "contract": "NCDEX crude palm oil and refined palmolein - but SEBI suspended agricultural derivatives trading in seven commodities from December 2021, with extensions since",
+    "hedge": 3,
+    "contract": "Bursa FCPO, a deep, direct offshore hedge with a ringgit leg. Onshore contracts suspended by SEBI since December 2021, now to 31 Mar 2027",
     "basis": "This is the sharpest illustration of a risk unique to Indian agri hedging: the regulator can turn the market off. SEBI's suspension of agri derivatives removed the domestic hedging venue for edible oils for years running. That leaves Bursa FCPO, which is offshore, MYR-denominated (not USD - a third currency leg), and prices Malaysian crude palm oil rather than the refined palmolein India actually imports from Indonesia. Currency, grade, origin and regulatory-availability basis all stack. Any client who says 'we hedge palm' should be asked which of those four they are carrying.",
     "dep": 96,
     "note": "HUL, Godrej Consumer, AWL Agri, Marico, Britannia, Nestle India and every soap and biscuit maker carry it. Indonesian export levy changes are a recurring shock."
@@ -6170,8 +6171,8 @@
      "policy"
     ],
     [
-     "Indian agri derivatives",
-     "suspended by SEBI since Dec 2021",
+     "Indian palm derivatives",
+     "suspended by SEBI since Dec 2021, now to 31 Mar 2027",
      "regulatory"
     ]
    ],
@@ -6189,9 +6190,9 @@
    "sym": "CT",
    "fam": "ag",
    "tier": "A",
-   "hook": "India grows more cotton than anyone and still cannot hedge it domestically.",
+   "hook": "India grows more cotton than anyone, but its own futures contract is thin.",
    "trade": {
-    "venue": "ICE (Cotton No. 2, the world benchmark) · ZCE (China) · MCX (India, cotton and Kapas - suspended)",
+    "venue": "ICE (Cotton No. 2, the world benchmark) · ZCE (China) · MCX (India, thin)",
     "bench": "ICE Cotton No. 2 front month; Cotlook A Index for physical",
     "lot": "Contract lot",
     "terms": "US cents per pound; INR per bale in India",
@@ -6200,9 +6201,9 @@
     "liq": "Varies by contract"
    },
    "ind": {
-    "hedge": 2,
-    "contract": "MCX cotton and NCDEX Kapas contracts have been under SEBI's agri-derivative suspension",
-    "basis": "Same regulatory problem as edible oils, and it bites harder because cotton is 55-65% of a spinner's cost. ICE Cotton No. 2 is liquid but prices US upland cotton delivered to US warehouses; Indian Shankar-6 trades at its own basis to Cotlook A, which itself trades at a basis to ICE. Add the MSP floor from the Cotton Corporation of India, which truncates the downside in a way no futures curve reflects, and a naive ICE hedge against an Indian purchase is close to uncorrelated in bad years. For most Indian spinners the honest structure is inventory policy plus back-to-back yarn contracts, not a derivative.",
+    "hedge": 4,
+    "contract": "MCX Cotton - 25 bales; trades, but thin. Not on SEBI's suspension list",
+    "basis": "The onshore contract trades but is thin, which matters because cotton is 55-65% of a spinner's cost. ICE Cotton No. 2 is liquid but prices US upland cotton delivered to US warehouses; Indian Shankar-6 trades at its own basis to Cotlook A, which itself trades at a basis to ICE. Add the MSP floor from the Cotton Corporation of India, which truncates the downside in a way no futures curve reflects, and a naive ICE hedge against an Indian purchase is close to uncorrelated in bad years. For most Indian spinners the honest structure is inventory policy plus back-to-back yarn contracts, not a derivative.",
     "dep": 0,
     "note": "Vardhman, KPR Mill, Arvind, Welspun Living, Trident and Page Industries carry it. India is a net exporter in surplus years, importer in deficit years - the direction flips."
    },
@@ -6278,8 +6279,8 @@
     ],
     [
      "Indian derivatives status",
-     "suspended",
-     "regulatory"
+     "MCX Cotton trades, thin",
+     "2026"
     ]
    ],
    "src": "USDA FAS, Cotton Association of India, ICE contract specification, SEBI circulars",
@@ -6298,7 +6299,7 @@
    "tier": "A",
    "hook": "A commodity whose Indian price is set by policy - MSP, export quotas and ethanol diversion - more than by the world market.",
    "trade": {
-    "venue": "ICE (No. 11 raw, No. 5 white) · NCDEX (suspended)",
+    "venue": "ICE (No. 11 raw, No. 5 white)",
     "bench": "ICE Sugar No. 11 raw",
     "lot": "Contract lot",
     "terms": "US cents per pound",
@@ -6308,7 +6309,7 @@
    },
    "ind": {
     "hedge": 2,
-    "contract": "NCDEX sugar under SEBI suspension",
+    "contract": "ICE raw sugar, a weak proxy because Indian sugar is policy-priced. Not on SEBI's suspension list",
     "basis": "The world price and the Indian price are only loosely connected. India sets a Fair and Remunerative Price for cane, a minimum selling price for sugar, and an export quota - three administered levers that dominate mill economics. On top of that, ethanol diversion policy decides how much cane becomes sugar at all. Hedging ICE No. 11 against an Indian mill's economics would be close to meaningless. The right analysis is policy scenario modelling: what happens to the mill's realisation under each combination of FRP increase, MSP revision, export quota and ethanol procurement price.",
     "dep": 0,
     "note": "Balrampur Chini, Shree Renuka, Triveni, Dalmia Bharat Sugar are the exposures; Varun Beverages, Nestle India, Britannia and Hindustan Unilever are on the buy side."
@@ -6594,7 +6595,7 @@
    "tier": "B",
    "hook": "Feed grain turned ethanol feedstock - India's blending programme changed its demand curve.",
    "trade": {
-    "venue": "CBOT (world benchmark) · NCDEX (suspended)",
+    "venue": "CBOT (world benchmark)",
     "bench": "CBOT corn front month",
     "lot": "Contract lot",
     "terms": "US cents per bushel",
@@ -6604,7 +6605,7 @@
    },
    "ind": {
     "hedge": 1,
-    "contract": "NCDEX maize under SEBI suspension",
+    "contract": "No liquid Indian contract found. Not on SEBI's suspension list",
     "basis": "CBOT corn is the world's most liquid grain contract but prices US Midwest corn. India's maize price is now driven by domestic ethanol distillery demand under the blending programme, which has structurally tightened the feed market and pushed India from exporter to importer in some years. Poultry and starch users feel it directly.",
     "dep": 5,
     "note": "Poultry feed, starch (Gujarat Ambuja Exports), and ethanol distillers."

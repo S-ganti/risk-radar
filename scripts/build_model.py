@@ -479,8 +479,6 @@ def main():
     CLASS = {4: "onshore", 3: "offshore", 2: "proxy", 1: "otc", 0: "none"}
 
     def cls(c):
-        if c in fixes:
-            return fixes[c]["class"]
         return CLASS[(sheet[c].get("ind") or {}).get("hedge", 0)] if c in sheet else "none"
 
     nifty = daily.get(INDEX, [])

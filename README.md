@@ -57,6 +57,7 @@ scripts/build_model.py     fetches everything and writes data/model.json
 data/universe.json         companies and their input shares
 data/contracts.json        contracts, lot sizes, candidates and economic links
 data/calendar.json         dated events shown on the overview
+data/commodities.json      reference sheet. Built by scripts/build_commodities.py: edit that, not this
 data/corrections.json      errors found in earlier versions, with sources
 engine/                    risk maths, standard library only
 scripts/pipeline.py, compute_risk.py    data for the MCP servers

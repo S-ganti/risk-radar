@@ -1,4 +1,5 @@
 """Checks on the maths behind data/model.json.   python -m unittest tests.test_model"""
+import json
 import math
 import random
 import sys
@@ -11,6 +12,15 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from engine import budget, regress  # noqa: E402
 import validate  # noqa: E402
+
+
+class Sheet(unittest.TestCase):
+    def test_corrections_are_in_the_sheet(self):
+        read = lambda f: json.loads((ROOT / "data" / f).read_text(encoding="utf-8"))  # noqa: E731
+        rows = read("commodities.json")["commodities"]
+        level = {"onshore": 4, "offshore": 3, "proxy": 2, "otc": 1, "none": 0}
+        for c in read("corrections.json")["corrections"]:
+            self.assertEqual(rows[c["id"]]["ind"]["hedge"], level[c["class"]], c["id"])
 
 
 class Budget(unittest.TestCase):
