@@ -4,6 +4,7 @@ import math
 import random
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -11,6 +12,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from engine import budget, regress  # noqa: E402
+import build_model  # noqa: E402
 import validate  # noqa: E402
 
 
@@ -21,6 +23,20 @@ class Sheet(unittest.TestCase):
         level = {"onshore": 4, "offshore": 3, "proxy": 2, "otc": 1, "none": 0}
         for c in read("corrections.json")["corrections"]:
             self.assertEqual(rows[c["id"]]["ind"]["hedge"], level[c["class"]], c["id"])
+
+
+class MissingPrices(unittest.TestCase):
+    def test_a_cut_short_history_is_asked_for_again(self):
+        day = lambda i: f"{2000 + i // 336}-{i // 28 % 12 + 1:02d}-{i % 28 + 1:02d}"  # noqa: E731
+        whole = [(day(i), 1.0 + i) for i in range(2500)]
+        with patch.object(build_model, "yahoo", side_effect=[whole[-1:], whole[:1250], whole[1250:]]) as ask, patch("sys.stderr"):
+            self.assertEqual(build_model.ask_again("CC=F", whole[-1:]), whole)
+        self.assertEqual(ask.call_count, 3)
+
+    def test_a_missing_price_is_not_a_missing_contract(self):
+        contracts = json.loads((ROOT / "data" / "contracts.json").read_text(encoding="utf-8"))
+        self.assertEqual(build_model.unpriced("cocoa", contracts), {"name": "ICE cocoa", "how": "untested", "status": "untested"})
+        self.assertEqual(build_model.unpriced("no-such-input", contracts), {"status": "none"})
 
 
 class Budget(unittest.TestCase):

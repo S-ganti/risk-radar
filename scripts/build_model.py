@@ -34,6 +34,7 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; price-fetch/1.0)"}
 FY0, FY1, FY = "2025-04", "2026-03", "FY26"
 PLAIN = {"jet": "Jet fuel", "diesel": "Diesel", "crude": "Crude oil", "dubai": "Dubai crude", "natgas": "Natural gas", "lng": "LNG", "phenol": "Phenol and acetone", "pulp": "Pulp and paper",
          "copra": "Coconut oil", "sulphur": "Sulphur", "apmgas": "Domestic gas (APM)", "bauxite": "Bauxite"}
+MIN_DAYS = 1200           # shortest daily history the engine accepts, about five years
 MAX_STALE = 0.20          # reject a daily feed unchanged on more than 20% of recent days
 STALE_OK = {"HRC=F"}      # thin but real; graded C for that reason
 CR = 1e7
@@ -63,8 +64,8 @@ def get(url, timeout=25, tries=3):
     return None
 
 
-def yahoo(sym, rng="10y", interval="1d"):
-    b = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(sym, safe='')}?range={rng}&interval={interval}")
+def yahoo(sym, span="range=10y", host="query1"):
+    b = get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{quote(sym, safe='')}?{span}&interval=1d")
     try:
         r = json.loads(b)["chart"]["result"][0]
         q = r["indicators"]
@@ -79,6 +80,22 @@ def yahoo(sym, rng="10y", interval="1d"):
         return sorted(out.items())
     except Exception:  # noqa: BLE001
         return []
+
+
+def ask_again(sym, rows):
+    """Yahoo sometimes cuts ten years to one day (ICE cocoa, every night from 24 Dec 2026).
+
+    Ask its other server by date, then in two halves. The log says which ask worked.
+    """
+    now, year = int(time.time()), 31557600
+    for cuts in ([now - 10 * year, now], [now - 10 * year, now - 5 * year, now]):
+        got = dict(rows)
+        for a, b in zip(cuts, cuts[1:]):
+            got.update(yahoo(sym, f"period1={a}&period2={b}", "query2"))
+        print(f"  ! {sym}: {len(rows)} days at first, {len(got)} when asked again in {len(cuts) - 1} part(s)", file=sys.stderr)
+        if len(got) >= MIN_DAYS:
+            return sorted(got.items())
+    return rows
 
 
 def fred(ids):
@@ -159,7 +176,7 @@ def fetch_all(universe):
     monthly = sorted({m["s"] for m in MARKETS.values() if m["p"] == "f"} | {RATES["inr3m"]})
     with ThreadPoolExecutor(8) as ex:
         fd = {s: ex.submit(yahoo, s) for s in daily}
-        fe = {s: ex.submit(yahoo, s, "5y", "1d") for s in tick}
+        fe = {s: ex.submit(yahoo, s, "range=5y") for s in tick}
         fi = {s: ex.submit(income, s) for s in tick}
         # FRED zips the reply when frequencies are mixed, so the one daily rate goes alone
         chunks = [[RATES["usd3m"]]] + [monthly[i:i + 8] for i in range(0, len(monthly), 8)]
@@ -171,6 +188,9 @@ def fetch_all(universe):
                "income": {k: v.result() for k, v in fi.items()}, "monthly": {}, "wpi": fw.result()}
         for f in ff:
             raw["monthly"].update(f.result())
+    for s, rows in raw["daily"].items():
+        if len(rows) < MIN_DAYS:
+            raw["daily"][s] = ask_again(s, rows)
     print(f"fetched in {time.time() - t:.0f}s")
     return raw
 
@@ -191,6 +211,13 @@ def at(rows, day):
 
 def sig(x, n=4):
     return None if x is None else float(f"{x:.{n}g}")
+
+
+def unpriced(c, contracts):
+    """No price to test with is not the same as no contract. Say 'none' only when nothing is listed."""
+    listed = [contracts["instruments"][i][0] for i in contracts["candidates"].get(c, []) if i in contracts["instruments"]]
+    name = contracts["untested"].get(c) or (listed[0] if listed else None)
+    return {"name": name, "how": "untested", "status": "untested"} if name else {"status": "none"}
 
 
 def year_backtest(args):
@@ -254,7 +281,7 @@ def main():
     # 1. quality gate -----------------------------------------------------------
     rejected, daily = [], {}
     for s, rows in raw["daily"].items():
-        if len(rows) < 1200:
+        if len(rows) < MIN_DAYS:
             rejected.append({"feed": s, "why": f"only {len(rows)} days returned"})
             continue
         tail = rows[-750:]
@@ -434,10 +461,8 @@ def main():
             o.update({"how": "index", "ratio": 1, "status": "works"} if f == "same" else
                      {"how": "measured", "ratio": f[0], "oos": f[1], "lag": f[2], "oos3": f[4],
                       "status": "works" if f[1] >= WORKS else "partly" if f[1] >= PARTLY else "barely"})
-        elif c in contracts["untested"]:
-            o = {"name": contracts["untested"][c], "how": "untested", "status": "untested"}
         else:
-            o = {"status": "none"}
+            o = unpriced(c, contracts)
         if best and c in contracts["links"]:
             o["link"] = contracts["links"][c]
         hedge[c] = o
