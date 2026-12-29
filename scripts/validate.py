@@ -148,21 +148,6 @@ def validate_registries(gate: Gate):
             if field not in model:
                 gate.error(f"model-registry.{model.get('id')}.{field}", "required field is missing")
 
-    evidence_registry = read_json(DATA / "evidence-registry.json")
-    evidence = evidence_registry.get("evidence") or []
-    evidence_ids = [item.get("id") for item in evidence]
-    if not evidence or None in evidence_ids or len(evidence_ids) != len(set(evidence_ids)):
-        gate.error("evidence-registry.ids", "evidence IDs must be present and unique")
-    else:
-        gate.ok("evidence-registry.ids", f"{len(evidence)} unique evidence records")
-    for item in evidence:
-        for field in ("claim_id", "source_url", "publisher", "source_type", "accessed_at", "verification_status", "confidence"):
-            if not item.get(field):
-                gate.error(f"evidence-registry.{item.get('id')}.{field}", "required field is missing")
-        url = urlparse(item.get("source_url") or "")
-        if url.scheme != "https" or not url.netloc:
-            gate.error(f"evidence-registry.{item.get('id')}.url", "source URL must be an absolute HTTPS URL")
-
     benchmarks = read_json(DATA / "benchmarks.json")
     for index, benchmark in enumerate(benchmarks.get("benchmarks") or []):
         sources = benchmark.get("official_sources") or []

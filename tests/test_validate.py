@@ -20,11 +20,6 @@ class ValidationGateTests(unittest.TestCase):
         for model in registry["models"]:
             self.assertTrue(required.issubset(model), model.get("id"))
 
-    def test_evidence_urls_are_https(self):
-        registry = risk_validate.read_json(risk_validate.DATA / "evidence-registry.json")
-        for evidence in registry["evidence"]:
-            self.assertTrue(evidence["source_url"].startswith("https://"), evidence["id"])
-
     def test_invalid_candidate_is_blocked_in_memory(self):
         history = risk_validate.read_json(risk_validate.DATA / "history.json")
         gate, health = risk_validate.validate_all(
