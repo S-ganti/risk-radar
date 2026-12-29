@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:36:32+00:00",
+ "generated": "2026-12-29T20:39:56+00:00",
  "spot": {
   "usdinr": {
    "v": 93.53,
@@ -27,7 +27,7 @@
    "src": "open.er-api.com"
   },
   "gold": {
-   "v": 3595.8,
+   "v": 3542.5,
    "asof": "2026-12-29",
    "src": "gold-api.com"
   },
@@ -50,7 +50,7 @@
    "src": "EC official CBAM certificate price via cbamguide.com (manual mark)"
   },
   "gold_inr_10g": {
-   "v": 108128,
+   "v": 106525,
    "asof": "2026-12-29",
    "src": "derived: XAUUSD x USDINR (MCX feed TODO)"
   }
@@ -58,11 +58,11 @@
  "vols": {
   "usdinr": {
    "freq": "D",
-   "monthly": 0.015,
-   "annual": 0.0521,
-   "pct5y": 78.6,
-   "asof": "2026-12-28",
-   "n": 1355,
+   "monthly": 0.0146,
+   "annual": 0.0506,
+   "pct5y": 76.3,
+   "asof": "2026-12-29",
+   "n": 1356,
    "src": "USD/INR (ECB via frankfurter)",
    "method": "EWMA(0.94) daily"
   },
@@ -98,9 +98,9 @@
   },
   "gold": {
    "freq": "D",
-   "monthly": 0.0699,
-   "annual": 0.242,
-   "pct5y": 82.8,
+   "monthly": 0.0714,
+   "annual": 0.2474,
+   "pct5y": 83.8,
    "asof": "2026-12-29",
    "n": 1297,
    "src": "COMEX gold front month (Yahoo)",
@@ -208,11 +208,11 @@
   }
  },
  "moves": {
-  "usdinr": 0.54,
+  "usdinr": 1.38,
   "crude": 1.36,
   "wti": 6.41,
   "natgas": -17.68,
-  "gold": -1.69,
+  "gold": -3.0,
   "copper": -9.65,
   "alum": 1.01,
   "wheat": -9.72,
@@ -285,7 +285,7 @@
   "copper|usdinr": -0.02,
   "copper|wheat": 0.38,
   "copper|wti": 0.11,
-  "crude|gold": -0.17,
+  "crude|gold": -0.16,
   "crude|ironore": 0.19,
   "crude|natgas": 0.02,
   "crude|natrub": 0.17,
@@ -299,7 +299,7 @@
   "gold|natrub": 0.06,
   "gold|palm": 0.23,
   "gold|sugar": -0.1,
-  "gold|usdinr": -0.21,
+  "gold|usdinr": -0.22,
   "gold|wheat": 0.08,
   "gold|wti": -0.11,
   "ironore|natgas": -0.11,
@@ -332,23 +332,23 @@
   "wheat|wti": 0.28
  },
  "inr": {
-  "mom20": 0.54,
-  "mom60": -2.93
+  "mom20": 1.38,
+  "mom60": -2.82
  },
  "breadth": 53.3,
  "regime": {
-  "label": "elevated",
-  "score": 54.6,
+  "label": "stressed",
+  "score": 62.8,
   "components": {
-   "avg_vol_pct5y": 77.1,
-   "inr_mom20_component": 18.0,
+   "avg_vol_pct5y": 76.8,
+   "inr_mom20_component": 46.0,
    "breadth": 53.3
   }
  },
  "velocity": {
   "oil": 9,
-  "gold": 11,
-  "usdinr": 14
+  "gold": 20,
+  "usdinr": 34
  },
  "history": {
   "dates": [
